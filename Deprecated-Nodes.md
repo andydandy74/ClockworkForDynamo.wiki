@@ -1,3 +1,16 @@
+##Nodes deprecated in Clockwork for Dynamo 0.8.x
+Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been deprecated yet, but all of the following nodes will definitely get deprecated as they are no longer needed:
+- Centimeters.ToFeet
+- CubicFeet.ToCubicMeters
+- CubicMeters.ToCubicFeet
+- Feet.ToCentimeters
+- Feet.ToMeters
+- Feet.ToMillimeters
+- Meters.ToFeet
+- Millimeters.ToFeet
+- SquareFeet.ToSquareMeters
+- SquareMeters.ToSquareFeet
+
 ##Nodes deprecated in Clockwork for Dynamo 0.7.x
 
 ##Nodes not migrated to Clockwork for Dynamo 0.7.x
