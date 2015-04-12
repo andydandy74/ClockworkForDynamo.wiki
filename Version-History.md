@@ -1,5 +1,3 @@
-#Clockwork for Dynamo - Version History
-
 ##0.75.20
 
 ###New node:
