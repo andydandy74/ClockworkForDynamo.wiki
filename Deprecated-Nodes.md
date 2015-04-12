@@ -1,15 +1,8 @@
+Quite a few of the nodes developed for the Clockwork package have over time found their way into built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
+
 ##Candidates for deprecation in Clockwork for Dynamo 0.8.x
 Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been deprecated yet, but all of the following nodes will definitely get deprecated as they are no longer needed:
-- Centimeters.ToFeet
-- CubicFeet.ToCubicMeters
-- CubicMeters.ToCubicFeet
-- Feet.ToCentimeters
-- Feet.ToMeters
-- Feet.ToMillimeters
-- Meters.ToFeet
-- Millimeters.ToFeet
-- SquareFeet.ToSquareMeters
-- SquareMeters.ToSquareFeet
+- **Centimeters.ToFeet**, **CubicFeet.ToCubicMeters**, **CubicMeters.ToCubicFeet**, **Feet.ToCentimeters**, **Feet.ToMeters**, **Feet.ToMillimeters**, **Meters.ToFeet**, **Millimeters.ToFeet**, **SquareFeet.ToSquareMeters** & **SquareMeters.ToSquareFeet**: Use built-in node ```Convert Between Units``` instead
 
 ##Nodes deprecated in Clockwork for Dynamo 0.7.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x:
