@@ -13,7 +13,7 @@ Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been dep
 
 ##Nodes deprecated in Clockwork for Dynamo 0.7.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x:
-- **CurtainSystem.Type**, **Dimension.Type**, **Floor.Type**, **Roof.Type**, **StructuralFoundation.FootingType** && **Wall.Type** (aka Get Curtain System Type, Get Dimension Type, Get Floor Type, Get Roof Type, Get Wall Type & Get Footing Type in 0.6.3): Use Clockwork's ```Element.Type``` instead
+- **CurtainSystem.Type**, **Dimension.Type**, **Floor.Type**, **Roof.Type**, **StructuralFoundation.FootingType** & **Wall.Type** (aka Get Curtain System Type, Get Dimension Type, Get Floor Type, Get Roof Type, Get Wall Type & Get Footing Type in 0.6.3): Use Clockwork's ```Element.Type``` instead
 - **Directory.FromFilePath**: Use built-in node ```Directory.FromPath``` instead
 - **Document.Phases** (aka List Phases in 0.6.3): Use built-in nodes ```All Elements Of Type``` and ```Element Types``` (set to ```Phase```) instead
 - **Elements.RemoveDuplicates** (aka Duplicate Revit Elements From List in 0.6.3): Use built-in node ``` List.UniqueItems``` instead
