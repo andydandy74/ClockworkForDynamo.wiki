@@ -7,6 +7,17 @@ The following nodes were not migrated to the 0.7.x version of the package (and t
 - **Combine Two Nested Lists**: Use built-in node ```List.Combine``` instead
 - **Count True And False**: Use built-in nodes ```CountTrue``` & ```CountFalse``` instead
 - **Curve Array**: Curve arrays now need to be created inside the python nodes that will use them, so a separate node is useless
+- **Filter List By Regular Expression Matches**: Use Clockwork's ```String.MatchRegularExpression``` in conjunction with the built-in node ```List.Filter``` instead
+- **Filter Roofs By Creation Method**: This node was split up into several nodes: 
+    - Roof.CreationMethod
+    - Roof.CreationMethodIsByExtrusion
+    - Roof.CreationMethodIsByFace
+    - Roof.CreationMethodIsByFootprint
+    - Roof.CreationMethodIsInPlace
+- **Filter Roofs By Kind**: This node was split up into several nodes: 
+    - Roof.Kind
+    - Roof.KindIsBasic
+    - Roof.KindIsGlazed
 - **Filter Structural Foundations By Kind**: This node was split up into several nodes: 
     - StructuralFoundation.Kind
     - StructuralFoundation.KindIsIsolated
@@ -23,6 +34,11 @@ The following nodes were not migrated to the 0.7.x version of the package (and t
 - **LibG Vector Components**: Use built-in nodes ```Vector.X```, ```Vector.Y``` & ```Vector.Z``` instead
 - **Mesh From Face**: This was a Revit-specific method. Meshes now use ASM geometry so this node no longer serves a purpose
 - **Plane By Reference Or Sketch Plane**: Use built-in nodes ```ReferencePlane.Plane``` & ```SketchPlane.Plane``` instead
+- **Plane Properties**: Use built-in nodes ```Plane.Normal```, ```Plane.Origin```, ```Plane.Xaxis``` & ```Plane.Yaxis``` instead
+- **Recursive Boolean Difference**: Use built-in node ```Solid.DifferenceAll``` instead
+- **Remove Duplicates From List**: Use built-in node ```List.UniqueItems``` instead
+- **Remove Duplicate Uvs Or XYZ From List**: Use built-in nodes ```Point.PruneDuplicates``` & ```List.UniqueItems``` instead
+- **Replace Substring**: Use built-in node ```String.Replace``` instead
 - **Triangles From Mesh**: This node was replaced by ```Mesh.FaceVertices```
 - **UV Or XYZ Is In List**: Use built-in node ```List.ContainsItem``` instead
 - **XYZs Almost Equal**: Use built-in node ```Geometry.IsAlmostEqualTo``` instead
