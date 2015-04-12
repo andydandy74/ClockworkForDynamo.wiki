@@ -10,8 +10,18 @@ The following nodes were not migrated to the 0.7.x version of the package (and t
     - StructuralFoundation.KindIsIsolated
     - StructuralFoundation.KindIsSlab
     - StructuralFoundation.KindIsWallFooting
+- **Get Faces From Solid**: Use built-in node ```Geometry.Explode``` instead
 - **Get Family From Family Type**: Use built-in node ```FamilySymbol.Family``` instead
 - **Get Family Symbols From Family**: Use built-in node ```Family.Symbols``` instead
+- **Get Family Type**: Use built-in node ```FamilyInstance.Symbol``` instead
+- **Get Highest And Lowest From List**: Use built-in nodes ```List.MaximumItem``` & ```List.MinimumItem``` instead
 - **If Empty Replace With New Value**: ```<Empty>``` items do not appear anymore in 0.7.x
+- **If X Equal**: Use code block node instead - ```condition ? val_if_true : val_if_false```
+- **If X Greater Than**: Use code block node instead - ```condition ? val_if_true : val_if_false```
+- **If X Greater Than Or Equal**: Use code block node instead - ```condition ? val_if_true : val_if_false```
+- **If X Less Than**: Use code block node instead - ```condition ? val_if_true : val_if_false```
+- **If X Less Than Or Equal**: Use code block node instead - ```condition ? val_if_true : val_if_false```
+- **Is Empty**: ```<Empty>``` items do not appear anymore in 0.7.x
+- **LibG Vector Components**: Use built-in nodes ```Vector.X```, ```Vector.Y``` & ```Vector.Z``` instead
 - **UV Or XYZ Is In List**: Use built-in node ```List.ContainsItem``` instead
 - **XYZs Almost Equal**: Use built-in node ```Geometry.IsAlmostEqualTo``` instead
