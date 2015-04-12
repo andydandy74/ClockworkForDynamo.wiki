@@ -12,6 +12,11 @@ Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been dep
 - SquareMeters.ToSquareFeet
 
 ##Nodes deprecated in Clockwork for Dynamo 0.7.x
+The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x:
+- **Elements.RemoveDuplicates** (aka Duplicate Revit Elements From List in 0.6.3): Use built-in node ``` List.UniqueItems``` instead
+- **Floor.Type** (aka Get Floor Type in 0.6.3): Use Clockwork's ```Element.Type``` instead
+- **Roof.Type** (aka Get Roof Type in 0.6.3): Use Clockwork's ```Element.Type``` instead
+- **StructuralFoundation.FootingType** (aka Get Footing Type in 0.6.3): Use Clockwork's ```Element.Type``` instead
 
 ##Nodes not migrated to Clockwork for Dynamo 0.7.x
 The following nodes were not migrated to the 0.7.x version of the package (and the respective reason):
