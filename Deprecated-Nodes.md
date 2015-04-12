@@ -11,20 +11,20 @@ The following nodes were not migrated to the 0.7.x version of the package (and t
 - **Filter List By Category**: Use Clockwork's ```Element.IsOfCategory``` in conjunction with the built-in node ```List.FilterByBoolMask``` instead
 - **Filter List By Regular Expression Matches**: Use Clockwork's ```String.MatchRegularExpression``` in conjunction with the built-in node ```List.Filter``` instead
 - **Filter Roofs By Creation Method**: This node was split up into several nodes: 
-    - Roof.CreationMethod
-    - Roof.CreationMethodIsByExtrusion
-    - Roof.CreationMethodIsByFace
-    - Roof.CreationMethodIsByFootprint
-    - Roof.CreationMethodIsInPlace
+    - ```Roof.CreationMethod```
+    - ```Roof.CreationMethodIsByExtrusion```
+    - ```Roof.CreationMethodIsByFace```
+    - ```Roof.CreationMethodIsByFootprint```
+    - ```Roof.CreationMethodIsInPlace```
 - **Filter Roofs By Kind**: This node was split up into several nodes: 
-    - Roof.Kind
-    - Roof.KindIsBasic
-    - Roof.KindIsGlazed
+    - ```Roof.Kind```
+    - ```Roof.KindIsBasic```
+    - ```Roof.KindIsGlazed```
 - **Filter Structural Foundations By Kind**: This node was split up into several nodes: 
-    - StructuralFoundation.Kind
-    - StructuralFoundation.KindIsIsolated
-    - StructuralFoundation.KindIsSlab
-    - StructuralFoundation.KindIsWallFooting
+    - ```StructuralFoundation.Kind```
+    - ```StructuralFoundation.KindIsIsolated```
+    - ```StructuralFoundation.KindIsSlab```
+    - ```StructuralFoundation.KindIsWallFooting```
 - **Get Faces From Solid**: Use built-in node ```Geometry.Explode``` instead
 - **Get Family From Family Type**: Use built-in node ```FamilySymbol.Family``` instead
 - **Get Family Instances By Category**: Use built-in node ```All Elements Of Category``` instead
