@@ -22,8 +22,8 @@ The following nodes were not migrated to the 0.7.x version of the package (and t
 - **Is Empty**: ```<Empty>``` items do not appear anymore in 0.7.x
 - **LibG Vector Components**: Use built-in nodes ```Vector.X```, ```Vector.Y``` & ```Vector.Z``` instead
 - **Mesh From Face**: This was a Revit-specific method. Meshes now use ASM geometry so this node no longer serves a purpose
-- **Plane By Reference Or Sketch Plane**: Use ReferencePlane.Plane & SketchPlane.Plane instead
-- **Triangles From Mesh**: Use built-in node ```Mesh.FaceVertices``` instead
+- **Plane By Reference Or Sketch Plane**: Use built-in nodes ```ReferencePlane.Plane``` & ```SketchPlane.Plane``` instead
+- **Triangles From Mesh**: This node was replaced by ```Mesh.FaceVertices```
 - **UV Or XYZ Is In List**: Use built-in node ```List.ContainsItem``` instead
 - **XYZs Almost Equal**: Use built-in node ```Geometry.IsAlmostEqualTo``` instead
-- **XYZs From MeshTriangle**: Use built-in node ```Mesh.FaceVertices``` instead
+- **XYZs From MeshTriangle**: This node was replaced by ```Mesh.FaceVertices```
