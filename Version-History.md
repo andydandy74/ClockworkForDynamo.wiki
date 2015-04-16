@@ -1,6 +1,6 @@
 ##0.75.21
 
-###New node:
+###New nodes:
 - Element.ExternalFileReferencePath
 - Family.IsInPlace
 
