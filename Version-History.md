@@ -1,3 +1,9 @@
+##0.75.21
+
+###New node:
+- Element.ExternalFileReferencePath
+- Family.IsInPlace
+
 ##0.75.20
 
 ###New node:
