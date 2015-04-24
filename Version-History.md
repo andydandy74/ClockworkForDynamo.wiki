@@ -1,3 +1,12 @@
+##0.75.22
+
+###New nodes:
+- CurtainPanel.HostPanel
+- DetailComponent.ByCurve
+
+###Changes:
+- Fixed a bug in List.ReplaceEmptyLists where it would return null in some cases
+
 ##0.75.21
 
 ###New nodes:
