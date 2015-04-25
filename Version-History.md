@@ -1,3 +1,10 @@
+##0.75.23 (as yet unpublished)
+
+###New nodes:
+- Document.Phases (reactivated from deprecation)
+- View.Phase
+- View.SetPhase
+
 ##0.75.22
 
 ###New nodes:
