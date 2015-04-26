@@ -1,7 +1,8 @@
-##0.75.23 (as yet unpublished)
+##0.75.23
 
 ###New nodes:
 - Document.Phases (reactivated from deprecation)
+- FamilyType.SetCompoundLayerMaterials
 - View.Phase
 - View.SetPhase
 
