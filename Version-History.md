@@ -1,3 +1,8 @@
+##0.75.24
+
+###New nodes:
+- FamilyInstance.ByCurve
+
 ##0.75.23
 
 ###New nodes:
