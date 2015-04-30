@@ -1,13 +1,14 @@
-##0.75.24 (not yet published)
+##0.75.24
 
 ###New nodes:
+- Element.ParameterIsReadOnly
 - FamilyInstance.ByCurve
 
 ##0.75.23
 
 ###New nodes:
 - Document.Phases (reactivated from deprecation)
-- FamilyType.SetCompoundLayerMaterials
+- FamilyType.SetCompoundLayerMaterial
 - View.Phase
 - View.SetPhase
 
