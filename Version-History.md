@@ -4,7 +4,7 @@
 - List.FibonacciFromList (contribution from [redinkinc](https://github.com/redinkinc))
 - List.FibonacciFromValues (contribution from [redinkinc](https://github.com/redinkinc))
 
-###Changes:
+###Renamed nodes:
 - Renamed PerspectiveView.SetOrientationByEyeAndTargetPosition to PerspectiveView.OrientToEyeAndTargetPosition
 
 ##0.75.24
