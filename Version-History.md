@@ -6,6 +6,7 @@
 - All Placed System Family Types of Category
 - Element.AllInstances
 - Element.AllInstancesAtLevel
+- Element.AllViewDependentInstancesInView
 - List.FibonacciFromList (contribution from [redinkinc](https://github.com/redinkinc))
 - List.FibonacciFromValues (contribution from [redinkinc](https://github.com/redinkinc))
 - SelectionSet.Elements
