@@ -10,6 +10,7 @@
 
 ###Changes:
 - Changed inputs of All Intersecting Elements Of Category from base point / vector to start point / end point
+- Element.FromDynamoSurface now returns a list of unique elements
 
 ###Renamed nodes:
 - Renamed PerspectiveView.SetOrientationByEyeAndTargetPosition to PerspectiveView.OrientToEyeAndTargetPosition
