@@ -1,8 +1,14 @@
 ##0.75.25 (not yet published)
 
 ###New nodes:
+- All Elements of System Family Type
+- All Placed Loadable Family Types of Category
+- All Placed System Family Types of Category
 - List.FibonacciFromList (contribution from [redinkinc](https://github.com/redinkinc))
 - List.FibonacciFromValues (contribution from [redinkinc](https://github.com/redinkinc))
+
+###Changes:
+- Changed inputs of All Intersecting Elements Of Category from base point / vector to start point / end point
 
 ###Renamed nodes:
 - Renamed PerspectiveView.SetOrientationByEyeAndTargetPosition to PerspectiveView.OrientToEyeAndTargetPosition
