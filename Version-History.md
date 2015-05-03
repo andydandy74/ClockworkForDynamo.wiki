@@ -4,6 +4,7 @@
 - All Elements of System Family Type
 - All Placed Loadable Family Types of Category
 - All Placed System Family Types of Category
+- Element.AllInstances
 - List.FibonacciFromList (contribution from [redinkinc](https://github.com/redinkinc))
 - List.FibonacciFromValues (contribution from [redinkinc](https://github.com/redinkinc))
 - SelectionSet.Elements
