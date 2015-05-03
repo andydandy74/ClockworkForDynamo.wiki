@@ -7,8 +7,8 @@
 - Element.AllInstances
 - Element.AllInstancesAtLevel
 - Element.AllViewDependentInstancesInView
-- List.FibonacciFromList (contribution from [redinkinc](https://github.com/redinkinc))
-- List.FibonacciFromValues (contribution from [redinkinc](https://github.com/redinkinc))
+- List.FibonacciFromList (based on contribution from [redinkinc](https://github.com/redinkinc))
+- List.FibonacciFromValues (based on contribution from [redinkinc](https://github.com/redinkinc))
 - SelectionSet.Elements
 
 ###Changes:
