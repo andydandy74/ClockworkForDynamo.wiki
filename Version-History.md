@@ -6,6 +6,7 @@
 - All Placed System Family Types of Category
 - List.FibonacciFromList (contribution from [redinkinc](https://github.com/redinkinc))
 - List.FibonacciFromValues (contribution from [redinkinc](https://github.com/redinkinc))
+- SelectionSet.Elements
 
 ###Changes:
 - Changed inputs of All Intersecting Elements Of Category from base point / vector to start point / end point
