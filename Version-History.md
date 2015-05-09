@@ -1,4 +1,4 @@
-##0.75.26 (not yet published)
+##0.75.26
 
 ###Deprecated nodes:
 - All Placed Loadable Family Types of Category
