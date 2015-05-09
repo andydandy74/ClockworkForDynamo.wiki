@@ -1,4 +1,4 @@
-Over time, parts of the functionality developed for the Clockwork package have become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
+Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
 ##Candidates for deprecation in Clockwork for Dynamo 0.8.x
 Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been deprecated yet, but all of the following nodes will definitely get deprecated as they are no longer needed:
