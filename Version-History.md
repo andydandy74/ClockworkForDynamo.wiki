@@ -1,9 +1,15 @@
+##0.75.27
+
+###New nodes:
+- DetailCurve.FromCurve
+- FamilyInstance.ByPointInView
+
 ##0.75.26
 
 ###Deprecated nodes:
 - All Placed Loadable Family Types of Category
 
-###Renamed nodes
+###Renamed nodes:
 - Renamed All Elements of System Family Type to All Elements of Family Type (Universal)
 - Renamed All Placed System Family Types of Category to All Placed Family Types of Category
 
