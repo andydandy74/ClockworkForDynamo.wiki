@@ -1,3 +1,10 @@
+##0.75.28
+
+###New nodes:
+- DesignOption.DesignOptionSet
+- Document.DesignOptions
+- View.SetDesignOption
+
 ##0.75.27
 
 ###New nodes:
