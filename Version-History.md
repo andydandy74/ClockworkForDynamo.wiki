@@ -1,3 +1,9 @@
+##0.75.29
+
+###New nodes:
+- View.SetSolarStudyActiveFrameNumber
+- View.SolarStudyTotalFrames
+
 ##0.75.28
 
 ###New nodes:
