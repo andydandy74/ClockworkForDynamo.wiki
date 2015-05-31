@@ -1,5 +1,9 @@
 ##0.75.30 (not yet published)
 
+###Changes:
+- Recategorized some nodes
+- Changed some node descriptions
+
 ###Improvements:
 - Document.DesignOptions will now return null if there are no design options present in the model
 - List.ChopByLengths will now accept a single element argument for its lengths input
