@@ -2,6 +2,7 @@
 
 ###New nodes:
 - Color.ByWebColor
+- Math.DecimalToBinary
 - Math.DecimalToHex
 - String.HexToDecimal
 
