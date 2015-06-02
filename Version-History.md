@@ -1,4 +1,4 @@
-##0.75.30 (not yet published)
+##0.75.30
 
 ###New nodes:
 - Color.ByWebColor
