@@ -1,5 +1,13 @@
 ##0.75.30 (not yet published)
 
+###New nodes:
+- Color.ByWebColor
+- Math.DecimalToHex
+- String.HexToDecimal
+
+###Deprecated nodes:
+- List.BinaryToDecimal - Use String.BinaryToDecimal instead
+
 ###Changes:
 - Recategorized some nodes
 - Changed some node descriptions
@@ -7,6 +15,7 @@
 ###Improvements:
 - Document.DesignOptions will now return null if there are no design options present in the model
 - List.ChopByLengths will now accept a single element argument for its lengths input
+- String.BinaryToDecimal should be a lot faster now
 
 ##0.75.29
 
