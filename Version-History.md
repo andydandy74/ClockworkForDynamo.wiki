@@ -1,3 +1,11 @@
+##0.75.33
+
+###New nodes:
+- DisplayUnit.ToInternalUnit
+- InternalUnit.ToDisplayUnit
+- UnitType.DisplayUnitType
+- UnitType.FromDynamoUnitType
+
 ##0.75.30
 
 ###New nodes:
