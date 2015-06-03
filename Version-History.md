@@ -1,3 +1,8 @@
+##0.75.34
+
+###Fixes:
+- Fixed a problem where UnitType.DisplayUnitType would fail when dealing with unit types that have no unit symbol associated
+
 ##0.75.33
 
 ###New nodes:
