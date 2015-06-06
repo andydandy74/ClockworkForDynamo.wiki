@@ -1,6 +1,7 @@
-##0.75.35 (not yet published)
+##0.75.35
 
 ###New nodes:
+- SpaceSeparator.FromCurve
 - Surface.FilterByOrientation (based on contribution from [redinkinc](https://github.com/redinkinc))
 
 ##0.75.34
