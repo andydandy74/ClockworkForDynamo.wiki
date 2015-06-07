@@ -4,6 +4,7 @@
 - Fixed filter for horizontal surfaces in Surface.FilterByOrientation
 
 ###Changes/Improvements:
+- FamilyInstance.SetType can nowset the same family type for multiple family instances
 - Room.DoorsOrWindows can now process lists of rooms 
 
 ##0.75.35
