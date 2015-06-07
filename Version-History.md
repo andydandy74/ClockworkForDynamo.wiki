@@ -1,3 +1,11 @@
+##0.75.36 (not yet published)
+
+###Fixes:
+- Fixed filter for horizontal surfaces in Surface.FilterByOrientation
+
+###Changes/Improvements:
+- Room.DoorsOrWindows can now process lists of rooms 
+
 ##0.75.35
 
 ###New nodes:
