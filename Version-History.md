@@ -1,4 +1,4 @@
-##0.75.36 (not yet published)
+##0.75.36
 
 ###Fixes:
 - Fixed filter for horizontal surfaces in Surface.FilterByOrientation
