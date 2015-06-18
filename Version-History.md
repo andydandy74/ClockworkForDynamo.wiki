@@ -1,3 +1,12 @@
+##0.75.37
+
+###New nodes:
+- String.AlphanumericToMorse
+- String.MorseToAlphanumeric
+
+###Improvements:
+- ListFromCSV will now automatically trim whitespaces in each cell
+
 ##0.75.36
 
 ###Fixes:
