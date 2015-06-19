@@ -1,3 +1,8 @@
+##0.75.38
+
+###Fixes:
+- Fixed a bug that caused List.ReplaceEmptyLists to return null
+
 ##0.75.37
 
 ###New nodes:
