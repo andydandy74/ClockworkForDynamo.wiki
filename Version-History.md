@@ -1,3 +1,8 @@
+##0.75.41
+
+###New nodes:
+- Sheet.Scale
+
 ##0.75.40
 
 ###New nodes:
