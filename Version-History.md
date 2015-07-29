@@ -1,3 +1,12 @@
+##0.75.42
+
+###New nodes:
+- Paneling.MakeTriangles (finally migrated from 0.6.3)
+- Paneling.TriangularFlatMirrored (finally migrated from 0.6.3)
+
+###Improvements
+- List.ReplaceItemAtIndex is now able to handle lists of replacements (contribution from [ksobon](https://github.com/ksobon))
+
 ##0.75.41
 
 ###New nodes:
