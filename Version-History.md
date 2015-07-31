@@ -1,3 +1,8 @@
+##0.75.43
+
+###New nodes:
+- Paneling.Hexagonal
+
 ##0.75.42
 
 ###New nodes:
