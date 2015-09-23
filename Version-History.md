@@ -1,3 +1,8 @@
+##0.75.46
+
+###New nodes:
+- Directory.ContentsAll
+
 ##0.75.45
 
 ###New nodes:
