@@ -1,3 +1,14 @@
+##0.75.48 (not yet released)
+
+###Fixes:
+- Element.Name (Universal) now works for *all* family types as well (contribution from [dimven](https://github.com/dimven))
+- Element.ParameterExists now works with Revit 2016 (contribution from [ksobon](https://github.com/ksobon))
+
+##0.75.47
+
+###New nodes:
+- CustomNode.Info
+
 ##0.75.46
 
 ###New nodes:
