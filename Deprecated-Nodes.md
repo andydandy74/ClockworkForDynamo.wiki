@@ -3,9 +3,9 @@ Over time, some of the functionality developed for the Clockwork package has bec
 ##Candidates for deprecation in Clockwork for Dynamo 0.8.x
 Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been deprecated yet, but all of the following nodes will definitely get deprecated as they are no longer needed:
 - **Buckyball.Coordinates**, **Buckyball.Struts** & **Buckyball.Surfaces**: These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed.
-- **Document.DimensionTypes**: Use the built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
-- **Document.Path**: Use the built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
-- **Surface.Vertices**: Use the built-in nodes ```Face.Vertices``` and ```Vertex.Point.Geometry``` instead
+- **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
+- **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
+- **Surface.Vertices**: Use built-in nodes ```Face.Vertices``` and ```Vertex.Point.Geometry``` instead
 - **Centimeters.ToFeet**, **CubicFeet.ToCubicMeters**, **CubicMeters.ToCubicFeet**, **Feet.ToCentimeters**, **Feet.ToMeters**, **Feet.ToMillimeters**, **Meters.ToFeet**, **Millimeters.ToFeet**, **SquareFeet.ToSquareMeters** & **SquareMeters.ToSquareFeet**: Use built-in node ```Convert Between Units``` instead
 
 
