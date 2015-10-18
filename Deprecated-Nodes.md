@@ -1,7 +1,7 @@
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
-##Nodes deprecated in Clockwork for Dynamo 0.8.x (not yet released)
-The following nodes were at some point deprecated in Clockwork for Dynamo 0.8.x:
+##Nodes not migrated to Clockwork for Dynamo 0.8.x (not yet released)
+The following nodes were not migrated to the 0.8.x version of the package:
 - **Buckyball.Coordinates**, **Buckyball.Struts** & **Buckyball.Surfaces**: These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed.
 - **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
 - **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
@@ -33,7 +33,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x:
 - **True For All (Booleans)**: Use built-in node ```AllTrue``` instead
 
 ##Nodes not migrated to Clockwork for Dynamo 0.7.x
-The following nodes were not migrated to the 0.7.x version of the package (and the respective reason):
+The following nodes were not migrated to the 0.7.x version of the package:
 - **Accumulate List**: Use ```LunchBox Mass Addition``` in package ```LunchBox``` instead
 - **Angle Between Vectors**: Use ```LunchBox Vector Angle``` in package ```LunchBox``` instead
 - **Combine List With Nested List** & **Combine Two Nested Lists**: Use built-in node ```List.Combine``` instead
