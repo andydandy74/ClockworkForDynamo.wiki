@@ -8,6 +8,7 @@ Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been dep
 - **DoorOrWindow.ExitsToOneRoomOnly**: Functionality is now more or less integrated into Clockwork's ```Door.Rooms```
  and ```Window.Rooms``` nodes (```roomCount``` output)
 - **HostedObject.FacingOrientation**: Use built-in node ```FamilyInstance.FacingOrientation``` instead.
+- **Roof.CreationMethodIsByExtrusion**, **Roof.CreationMethodIsByFace**, **Roof.CreationMethodIsByFootprint** & **Roof.CreationMethodIsInPlace**: Use Clockwork's ```Roof.CreationMethod``` and string comparison instead
 - **StructuralFoundation.KindIsIsolated**, **StructuralFoundation.KindIsSlab** & **StructuralFoundation.KindIsWallFooting**: Use Clockwork's ```StructuralFoundation.Kind``` and string comparison instead
 - **Surface.Vertices**: Use built-in nodes ```Face.Vertices``` and ```Vertex.PointGeometry``` instead
 - **UnitType.FromDynamoUnitType**: Functionality is now integrated into Clockwork's ```UnitType.DisplayUnitType```
