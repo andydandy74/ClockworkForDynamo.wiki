@@ -5,6 +5,8 @@ Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been dep
 - **Buckyball.Coordinates**, **Buckyball.Struts** & **Buckyball.Surfaces**: These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed.
 - **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
 - **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
+- **DoorOrWindow.ExitsToOneRoomOnly**: Functionality is now more or less integrated into Clockwork's ```Door.Rooms```
+ and ```Window.Rooms``` nodes (```roomCount``` output)
 - **HostedObject.FacingOrientation**: Use built-in node ```FamilyInstance.FacingOrientation``` instead.
 - **Surface.Vertices**: Use built-in nodes ```Face.Vertices``` and ```Vertex.PointGeometry``` instead
 - **UnitType.FromDynamoUnitType**: Functionality is now integrated into Clockwork's ```UnitType.DisplayUnitType```
