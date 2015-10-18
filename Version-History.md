@@ -1,3 +1,12 @@
+##0.82.1 (not yet released)
+
+###Changes:
+- Renamed and recategorized some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/blob/master/NodeList.xls)
+- Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes)
+- Separated DoorOrWindow.FromRoomAndToRoom into Door.Rooms and Window.Rooms
+- Added support for default input types and default input values
+- Added package icon
+
 ##0.75.48 (not yet released)
 
 ###Fixes:
