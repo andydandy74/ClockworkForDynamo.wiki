@@ -11,6 +11,8 @@ Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been dep
 - **Surface.Vertices**: Use built-in nodes ```Face.Vertices``` and ```Vertex.PointGeometry``` instead
 - **UnitType.FromDynamoUnitType**: Functionality is now integrated into Clockwork's ```UnitType.DisplayUnitType```
 - **Centimeters.ToFeet**, **CubicFeet.ToCubicMeters**, **CubicMeters.ToCubicFeet**, **Feet.ToCentimeters**, **Feet.ToMeters**, **Feet.ToMillimeters**, **Meters.ToFeet**, **Millimeters.ToFeet**, **SquareFeet.ToSquareMeters** & **SquareMeters.ToSquareFeet**: Use built-in node ```Convert Between Units``` instead
+- **View.TypeIs3D**, **View.TypeIsAreaPlan**, **View.TypeIsCeilingPlan**, **View.TypeIsDetail**, **View.TypeIsDraftingView**, **View.TypeIsElevation**, **View.TypeIsFloorPlan**, **View.TypeIsLegend**, **View.TypeIsRendering**, **View.TypeIsSchedule**, **View.TypeIsSection** & **View.TypeIsWalkthrough**: Use Clockwork's ```View.Type``` and string comparison instead
+
 
 
 ##Nodes deprecated in Clockwork for Dynamo 0.7.x
