@@ -13,6 +13,7 @@ Since there is no Clockwork package for Dynamo 0.8.x yet, no nodes have been dep
 - **Centimeters.ToFeet**, **CubicFeet.ToCubicMeters**, **CubicMeters.ToCubicFeet**, **Feet.ToCentimeters**, **Feet.ToMeters**, **Feet.ToMillimeters**, **Meters.ToFeet**, **Millimeters.ToFeet**, **SquareFeet.ToSquareMeters** & **SquareMeters.ToSquareFeet**: Use built-in node ```Convert Between Units``` instead
 - **View.DetailLevelIsCoarse**, **View.DetailLevelIsFine** & **View.DetailLevelIsMedium**: Use Clockwork's ```View.DetailLevel``` and string comparison instead
 - **View.TypeIs3D**, **View.TypeIsAreaPlan**, **View.TypeIsCeilingPlan**, **View.TypeIsDetail**, **View.TypeIsDraftingView**, **View.TypeIsElevation**, **View.TypeIsFloorPlan**, **View.TypeIsLegend**, **View.TypeIsRendering**, **View.TypeIsSchedule**, **View.TypeIsSection** & **View.TypeIsWalkthrough**: Use Clockwork's ```View.Type``` and string comparison instead
+- **Wall.CreationMethodIsByFace**, **Wall.CreationMethodIsInPlace** & **Wall.CreationMethodIsStandard**: Use Clockwork's ```Wall.CreationMethod``` and string comparison instead
 - **WallType.FunctionIsCoreShaft**, **WallType.FunctionIsExterior**, **WallType.FunctionIsFoundation**, **WallType.FunctionIsInterior**, **WallType.FunctionIsRetaining** & **WallType.FunctionIsSoffit**: Use Clockwork's ```WallType.Function``` and string comparison instead
 - **WallType.KindIsBasicWall**, **WallType.KindIsCurtainWall** & **WallType.KindIsStackedWall**: Use Clockwork's ```WallType.Kind``` and string comparison instead
 
