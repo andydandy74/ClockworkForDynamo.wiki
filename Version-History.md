@@ -9,6 +9,7 @@
 - Renamed and recategorized some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/blob/master/NodeList.xls)
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes)
 - Separated DoorOrWindow.FromRoomAndToRoom into Door.Rooms and Window.Rooms
+- Separated RoofOrFloor.SlabShapeByPoints into Floor.SlabShapeByPoints and Roof.SlabShapeByPoints
 
 ##0.75.48 (not yet released)
 
