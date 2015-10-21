@@ -1,6 +1,6 @@
 ##0.82.1 (not yet released)
 
-###New Features:
+###New features:
 - Added support for default input data types
 - Added support for default input values
 - Added package icon
