@@ -5,6 +5,10 @@
 - Added support for default input values
 - Added package icon
 
+###New nodes:
+- Document.LoadFamily
+- List.DropLastItem
+
 ###Changes:
 - Renamed and recategorized some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/blob/master/NodeList.xls)
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes)
