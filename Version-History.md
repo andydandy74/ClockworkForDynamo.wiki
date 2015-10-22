@@ -7,7 +7,9 @@
 
 ###New nodes:
 - Document.LoadFamily
+- Document.Worksets
 - List.DropLastItem
+- Workset.Kind
 
 ###Changes:
 - Renamed and recategorized some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/blob/master/NodeList.xls)
