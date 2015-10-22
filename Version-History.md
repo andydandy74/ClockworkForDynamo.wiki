@@ -17,6 +17,8 @@
 - Separated DoorOrWindow.FromRoomAndToRoom into Door.Rooms and Window.Rooms
 - Separated RoofOrFloor.SlabShapeByPoints into Floor.SlabShapeByPoints and Roof.SlabShapeByPoints
 - Separated RoofOrFloor.SlabShapeHasBeenModified into Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified
+- BoundingBox.ByNestedListOfElements is now called BoundingBox.ByElements and no longer processes nested lists of elements. For creating multiple bounding boxes use with List.Map instead.
+- RevisionCloud.FromCurves no longer processes nested lists of curves. For creating multiple revision clouds use with List.Map instead.
 
 ##0.75.48 (not yet released)
 
