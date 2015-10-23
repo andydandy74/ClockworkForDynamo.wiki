@@ -26,11 +26,11 @@
 - RevisionCloud.FromNestedListOfElements is now called RevisionCloud.FromElements and no longer processes nested lists of elements. For creating multiple revision clouds use with List.Map instead.
 - RevisionCloud.FromCurves no longer processes nested lists of curves. For creating multiple revision clouds use with List.Map instead.
 
-##0.75.48 (not yet released)
-
-###Fixes:
+###Improvements:
 - Element.Name (Universal) now works for *all* family types as well (contribution from [dimven](https://github.com/dimven))
 - Element.ParameterExists now works with Revit 2016 (contribution from [ksobon](https://github.com/ksobon))
+- Element.ParameterIsReadOnly now works with Revit 2016
+- Element.SetMaterialParameterByCategory now works with Revit 2016
 
 ##0.75.47
 
