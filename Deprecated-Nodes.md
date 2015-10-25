@@ -3,6 +3,7 @@ Over time, some of the functionality developed for the Clockwork package has bec
 ##Nodes not migrated to Clockwork for Dynamo 0.9.x (not yet released)
 The following nodes were not migrated to the 0.9.x version of the package:
 - **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
+- **List.ChopByLengths**: Use built-in node ```List.Chop``` instead.
 
 ##Nodes not migrated to Clockwork for Dynamo 0.8.x (not yet released)
 The following nodes were not migrated to the 0.8.x version of the package:
