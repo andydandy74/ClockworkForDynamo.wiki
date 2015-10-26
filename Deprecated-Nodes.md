@@ -11,6 +11,7 @@ The following nodes were not migrated to the 0.8.x version of the package:
 - **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
 - **DoorOrWindow.ExitsToOneRoomOnly**: Functionality is now more or less integrated into Clockwork's ```Door.Rooms```
  and ```Window.Rooms``` nodes (```roomCount``` output)
+- **Element.Type (LinkedFile)**: Use Clockwork's ```Element.Type``` instead
 - **HostedObject.FacingOrientation**: Use built-in node ```FamilyInstance.FacingOrientation``` instead.
 - **Roof.CreationMethodIsByExtrusion**, **Roof.CreationMethodIsByFace**, **Roof.CreationMethodIsByFootprint** & **Roof.CreationMethodIsInPlace**: Use Clockwork's ```Roof.CreationMethod``` and string comparison instead
 - **Roof.KindIsBasic** & **Roof.KindIsGlazed**: Use Clockwork's ```Roof.Kind``` and string comparison instead
