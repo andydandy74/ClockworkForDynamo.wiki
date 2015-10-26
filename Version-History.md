@@ -14,6 +14,12 @@
 - Document.LoadFamily
 - Document.Worksets
 - List.DropLastItem
+- TextAlignFlags.Bottom
+- TextAlignFlags.Center
+- TextAlignFlags.Left
+- TextAlignFlags.Middle
+- TextAlignFlags.Right
+- TextAlignFlags.Top
 - Workset.Kind
 
 ###Changes:
