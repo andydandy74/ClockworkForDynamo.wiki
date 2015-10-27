@@ -3,6 +3,11 @@
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
+##0.82.3
+
+###Changes:
+- Removed dependency on package Ampersand
+
 ##0.82.2
 
 ###New features:
