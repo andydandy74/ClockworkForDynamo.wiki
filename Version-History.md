@@ -1,4 +1,4 @@
-##0.90.2 (not yet released)
+##0.90.2
 
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
