@@ -29,7 +29,7 @@
 
 ###Changes:
 - Renamed and recategorized some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/blob/master/NodeList.xls)
-- Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-08x)
+- Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-082)
 - Separated DoorOrWindow.FromRoomAndToRoom into Door.Rooms and Window.Rooms
 - Separated RoofOrFloor.SlabShapeByPoints into Floor.SlabShapeByPoints and Roof.SlabShapeByPoints
 - Separated RoofOrFloor.SlabShapeHasBeenModified into Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified
