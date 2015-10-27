@@ -3,7 +3,7 @@
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
-##0.82.1 (not yet released)
+##0.82.2
 
 ###New features:
 - Added support for default input data types
@@ -38,6 +38,8 @@
 - Element.ParameterExists now works with Revit 2016 (contribution from [ksobon](https://github.com/ksobon))
 - Element.ParameterIsReadOnly now works with Revit 2016
 - Element.SetMaterialParameterByCategory now works with Revit 2016
+- Element.Type now also retrieves family types for elements from linked files
+- TextNote.ByStringAndPosition now has inputs for rotation and alignment
 
 ##0.75.47
 
