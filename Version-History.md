@@ -7,7 +7,7 @@
 - The following nodes will now work on objects from linked models as well: CurtainPanel.HostPanel, DesignOption.DesignOptionSet, Element.Group, Element.Host, Element.Inserts, Element.Level, Element.Materials, Element.OwnerView, Element.Panels, Element.Phases, FamilyInstance.CopingElements, FamilyInstance.SubComponents, FamilyType.CompoundStructureLayers, Group.Members, MassFloor.Mass, Part.SourceElement, PlanView.Underlay, Room.Boundaries, SelectionSet.Elements, Sheet.Schedules, View.Phase & View.ViewTemplate
 
 ###Fixes:
-- Fixed a bug in List.CountOccurences caused by changes in the built-in GroupByKey node (coincided with a fix provided by [sixtysecondrevit}(https://github.com/sixtysecondrevit))
+- Fixed a bug in List.CountOccurences caused by changes in the built-in GroupByKey node (coincided with a fix provided by [sixtysecondrevit](https://github.com/sixtysecondrevit))
 
 ##0.90.2
 
