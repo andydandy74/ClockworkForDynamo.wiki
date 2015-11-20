@@ -1,4 +1,4 @@
-##0.90.3 (not yet published)
+##0.90.3
 
 ###New nodes:
 - Document.SynchronizeWithCentral
@@ -14,7 +14,7 @@
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
-##0.82.4 (not yet published)
+##0.82.4
 
 ###New nodes:
 - Document.SynchronizeWithCentral
