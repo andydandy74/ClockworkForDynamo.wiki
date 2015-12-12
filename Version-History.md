@@ -1,4 +1,4 @@
-##0.90.4 (not yet released)
+##0.90.4
 
 ###Improvements:
 - Element.Level now supports structural elements
@@ -21,7 +21,7 @@
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
-##0.82.5 (not yet released)
+##0.82.5
 
 ###Improvements:
 - Element.Level now supports structural elements
