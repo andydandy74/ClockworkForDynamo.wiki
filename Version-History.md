@@ -1,3 +1,10 @@
+##0.90.4 (not yet released)
+
+###Improvements:
+- Element.Level now supports structural elements
+- Simplified List.AnyTrue and List.AnyFalse nodes
+- Wall.CreationMethod now works with all wall types
+
 ##0.90.3
 
 ###New nodes:
