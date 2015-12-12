@@ -21,6 +21,13 @@
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
+##0.82.5 (not yet released)
+
+###Improvements:
+- Element.Level now supports structural elements
+- Simplified List.AnyTrue and List.AnyFalse nodes
+- Wall.CreationMethod now works with all wall types
+
 ##0.82.4
 
 ###New nodes:
