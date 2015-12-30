@@ -1,3 +1,11 @@
+##0.90.5 (not yet released)
+
+###Improvements:
+- PlanView.Underlay is now compatible with Revit 2016 R2
+
+###Fixes:
+- All View-Dependent Family Instances Of Category should now work with all view types
+
 ##0.90.4
 
 ###Improvements:
@@ -20,6 +28,14 @@
 
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
+
+##0.82.6 (not yet released)
+
+###Improvements:
+- PlanView.Underlay is now compatible with Revit 2016 R2
+
+###Fixes:
+- All View-Dependent Family Instances Of Category should now work with all view types
 
 ##0.82.5
 
