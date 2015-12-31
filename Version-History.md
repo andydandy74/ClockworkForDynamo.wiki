@@ -1,5 +1,8 @@
 ##0.90.5 (not yet released)
 
+###New nodes:
+- GlobalParameter.GetValue
+
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
 
@@ -30,6 +33,9 @@
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
 ##0.82.6 (not yet released)
+
+###New nodes:
+- GlobalParameter.GetValue
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
