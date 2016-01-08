@@ -6,6 +6,7 @@
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
+- List.SortListOfLists now sorts by the first list index by default
 
 ###Fixes:
 - All View-Dependent Family Instances Of Category should now work with all view types
@@ -42,6 +43,7 @@
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
+- List.SortListOfLists now sorts by the first list index by default
 
 ###Fixes:
 - All View-Dependent Family Instances Of Category should now work with all view types
