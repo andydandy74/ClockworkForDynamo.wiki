@@ -8,6 +8,7 @@
 
 ###Fixes:
 - All View-Dependent Family Instances Of Category should now work with all view types
+- Fixed a bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some cases
 
 ##0.90.4
 
@@ -42,6 +43,7 @@
 
 ###Fixes:
 - All View-Dependent Family Instances Of Category should now work with all view types
+- Fixed a bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some cases
 
 ##0.82.5
 
