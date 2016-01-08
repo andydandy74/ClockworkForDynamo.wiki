@@ -2,6 +2,7 @@
 
 ###New nodes:
 - GlobalParameter.GetValue
+- VersionNumber.ToInteger
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
@@ -37,6 +38,7 @@
 
 ###New nodes:
 - GlobalParameter.GetValue
+- VersionNumber.ToInteger
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
