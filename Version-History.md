@@ -4,6 +4,9 @@
 - GlobalParameter.GetValue
 - VersionNumber.ToInteger
 
+###Migrated nodes:
+- Clipboard.SendTo
+
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
 - List.SortListOfLists now sorts by the first list index by default
@@ -41,6 +44,9 @@
 ###New nodes:
 - GlobalParameter.GetValue
 - VersionNumber.ToInteger
+
+###Migrated nodes:
+- Clipboard.SendTo
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
