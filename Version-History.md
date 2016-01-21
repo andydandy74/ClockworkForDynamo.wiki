@@ -5,7 +5,8 @@
 - VersionNumber.ToInteger
 
 ###Migrated nodes:
-- Clipboard.SendTo
+- Clipboard.GetFrom (fix provided by [dimven](https://github.com/dimven))
+- Clipboard.SendTo (fix provided by [dimven](https://github.com/dimven))
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
@@ -46,7 +47,8 @@
 - VersionNumber.ToInteger
 
 ###Migrated nodes:
-- Clipboard.SendTo
+- Clipboard.GetFrom (fix provided by [dimven](https://github.com/dimven))
+- Clipboard.SendTo (fix provided by [dimven](https://github.com/dimven))
 
 ###Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
