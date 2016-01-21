@@ -1,4 +1,4 @@
-##0.90.5 (not yet released)
+##0.90.5
 
 ###New nodes:
 - GlobalParameter.GetValue
@@ -40,7 +40,7 @@
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
-##0.82.6 (not yet released)
+##0.82.6
 
 ###New nodes:
 - GlobalParameter.GetValue
