@@ -1,3 +1,12 @@
+##0.90.6 (not yet released)
+
+###New nodes:
+- Group.FromElements
+- Group.Ungroup
+
+###Fixes:
+- Fixed another bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some case
+
 ##0.90.5
 
 ###New nodes:
@@ -39,6 +48,15 @@
 
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
+
+##0.82.7 (not yet released)
+
+###New nodes:
+- Group.FromElements
+- Group.Ungroup
+
+###Fixes:
+- Fixed another bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some case
 
 ##0.82.6
 
