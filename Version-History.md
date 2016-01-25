@@ -1,3 +1,5 @@
+#Clockwork for Dynamo 0.9.x
+
 ##0.90.6 (not yet released)
 
 ###New nodes:
@@ -48,6 +50,8 @@
 
 ###Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
+
+#Clockwork for Dynamo 0.8.2
 
 ##0.82.7 (not yet released)
 
@@ -134,6 +138,8 @@
 - Element.SetMaterialParameterByCategory now works with Revit 2016
 - Element.Type now also retrieves family types for elements from linked files
 - TextNote.ByStringAndPosition now has inputs for rotation and alignment
+
+#Clockwork for Dynamo 0.7.x
 
 ##0.75.47
 
@@ -645,6 +651,8 @@
 
 ##0.73.1
 First (more or less) complete edition for Dynamo 0.7.x
+
+#Clockwork for Dynamo 0.6.3
 
 ##0.63.3
 First complete edition for Dynamo 0.6.3
