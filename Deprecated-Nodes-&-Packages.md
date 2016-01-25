@@ -1,12 +1,12 @@
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
 ##Clockwork for Dynamo 0.9.x
-The following nodes were not migrated to the 0.9.x version of the package:
+The following nodes were at some point deprecated in Clockwork for Dynamo 0.9.x or not migrated from the previous package version at all:
 - **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
 - **List.ChopByLengths**: Use built-in node ```List.Chop``` instead.
 
 ##Clockwork for Dynamo 0.8.2
-The following nodes were not migrated to the 0.8.2 version of the package:
+The following nodes were at some point deprecated in Clockwork for Dynamo 0.8.2 or not migrated from the previous package version at all:
 - **Buckyball.Coordinates**, **Buckyball.Struts** & **Buckyball.Surfaces**: These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed.
 - **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
 - **DoorOrWindow.ExitsToOneRoomOnly**: Functionality is now more or less integrated into Clockwork's ```Door.Rooms```
