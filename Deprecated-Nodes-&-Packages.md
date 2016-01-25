@@ -1,11 +1,11 @@
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
-##Nodes not migrated to Clockwork for Dynamo 0.9.x
+##NClockwork for Dynamo 0.9.x
 The following nodes were not migrated to the 0.9.x version of the package:
 - **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
 - **List.ChopByLengths**: Use built-in node ```List.Chop``` instead.
 
-##Nodes not migrated to Clockwork for Dynamo 0.8.2
+##Clockwork for Dynamo 0.8.2
 The following nodes were not migrated to the 0.8.2 version of the package:
 - **Buckyball.Coordinates**, **Buckyball.Struts** & **Buckyball.Surfaces**: These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed.
 - **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
@@ -25,7 +25,7 @@ The following nodes were not migrated to the 0.8.2 version of the package:
 - **WallType.FunctionIsCoreShaft**, **WallType.FunctionIsExterior**, **WallType.FunctionIsFoundation**, **WallType.FunctionIsInterior**, **WallType.FunctionIsRetaining** & **WallType.FunctionIsSoffit**: Use Clockwork's ```WallType.Function``` and string comparison instead
 - **WallType.KindIsBasicWall**, **WallType.KindIsCurtainWall** & **WallType.KindIsStackedWall**: Use Clockwork's ```WallType.Kind``` and string comparison instead
 
-##Nodes deprecated in Clockwork for Dynamo 0.7.x
+##Clockwork for Dynamo 0.7.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x or not migrated from the previous package version at all:
 - **Accumulate List**: Use ```LunchBox Mass Addition``` in package ```LunchBox``` instead
 - **All Placed Loadable Family Types of Category**: Use Clockwork's ```All Placed Family Types of Category``` instead
