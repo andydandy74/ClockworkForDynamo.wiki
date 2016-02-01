@@ -3,6 +3,8 @@
 ##0.90.6 (not yet released)
 
 ###New nodes:
+- Element.CutGeometry
+- Element.JoinGeometry
 - FamilyDocument.FamilyParameters
 - FamilyParameter.Properties
 - Group.FromElements
@@ -58,6 +60,8 @@
 ##0.82.7 (not yet released)
 
 ###New nodes:
+- Element.CutGeometry
+- Element.JoinGeometry
 - FamilyDocument.FamilyParameters
 - FamilyParameter.Properties
 - Group.FromElements
