@@ -3,6 +3,8 @@
 ##0.90.6 (not yet released)
 
 ###New nodes:
+- FamilyDocument.FamilyParameters
+- FamilyParameter.Properties
 - Group.FromElements
 - Group.Ungroup
 
@@ -56,6 +58,8 @@
 ##0.82.7 (not yet released)
 
 ###New nodes:
+- FamilyDocument.FamilyParameters
+- FamilyParameter.Properties
 - Group.FromElements
 - Group.Ungroup
 
