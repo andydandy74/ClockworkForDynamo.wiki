@@ -5,6 +5,7 @@
 ###New nodes:
 - Element.CutGeometry
 - Element.JoinGeometry
+- FamilyDocument.CurrentFamilyType
 - FamilyDocument.FamilyParameters
 - FamilyDocument.FamilyTypes
 - FamilyParameter.Properties
@@ -66,6 +67,7 @@
 ###New nodes:
 - Element.CutGeometry
 - Element.JoinGeometry
+- FamilyDocument.CurrentFamilyType
 - FamilyDocument.FamilyParameters
 - FamilyDocument.FamilyTypes
 - FamilyParameter.Properties
