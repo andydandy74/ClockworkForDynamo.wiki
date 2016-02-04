@@ -12,6 +12,9 @@
 - Group.FromElements
 - Group.Ungroup
 
+###Migrated nodes:
+- Paneling.Hexagonal
+
 ###Changes:
 - Added (optional) boolean toggles to a number of nodes that allow the re-execution of the node: All Elements Of Family Type (Universal), All Families Of Category, All Family Types Of Category, All Intersecting Elements Of Category, Doument.DesignOptions, Document.IsWorkshared, Document.LinksAndImports, Document.Phases, Document.ProjectInfo, Document.ProjectPosition, Document.StartingView, Document.Views & Document.Worksets
 
@@ -73,6 +76,9 @@
 - FamilyParameter.Properties
 - Group.FromElements
 - Group.Ungroup
+
+###Migrated nodes:
+- Paneling.Hexagonal
 
 ###Changes:
 - Added (optional) boolean toggles to a number of nodes that allow the re-execution of the node: All Elements Of Family Type (Universal), All Families Of Category, All Family Types Of Category, All Intersecting Elements Of Category, Doument.DesignOptions, Document.IsWorkshared, Document.LinksAndImports, Document.Phases, Document.ProjectInfo, Document.ProjectPosition, Document.StartingView, Document.Views & Document.Worksets
