@@ -4,6 +4,7 @@ Over time, some of the functionality developed for the Clockwork package has bec
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.9.x or not migrated from the previous package version at all:
 - **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
 - **List.ChopByLengths**: Use built-in node ```List.Chop``` instead.
+- **SolarAnalysisType.Average**, **SolarAnalysisType.Cumulative** & **SolarAnalysisType.Peak**: Not needed anymore due to changes in package ```Solar Analysis for Dynamo```
 
 ##Clockwork for Dynamo 0.8.2
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.8.2 or not migrated from the previous package version at all:
