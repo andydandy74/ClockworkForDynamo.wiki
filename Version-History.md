@@ -14,6 +14,7 @@
 
 ###Migrated nodes:
 - Paneling.Hexagonal
+- Paneling.InvertAndMirrorNormalizedValues
 - PathGraph.AllPaths
 - PathGraph.ByPairs
 - PathGraph.ShortestPath
@@ -83,6 +84,7 @@
 
 ###Migrated nodes:
 - Paneling.Hexagonal
+- Paneling.InvertAndMirrorNormalizedValues
 - PathGraph.AllPaths
 - PathGraph.ByPairs
 - PathGraph.ShortestPath
