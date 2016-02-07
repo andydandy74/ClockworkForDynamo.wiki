@@ -14,6 +14,9 @@
 
 ###Migrated nodes:
 - Paneling.Hexagonal
+- PathGraph.AllPaths
+- PathGraph.ByPairs
+- PathGraph.ShortestPath
 
 ###Changes:
 - Added (optional) boolean toggles to a number of nodes that allow the re-execution of the node: All Elements Of Family Type (Universal), All Families Of Category, All Family Types Of Category, All Intersecting Elements Of Category, All View-Dependent Family Instances Of Category, Document.DesignOptions, Document.IsWorkshared, Document.LinksAndImports, Document.Phases, Document.ProjectInfo, Document.ProjectPosition, Document.StartingView, Document.Views & Document.Worksets
@@ -80,6 +83,9 @@
 
 ###Migrated nodes:
 - Paneling.Hexagonal
+- PathGraph.AllPaths
+- PathGraph.ByPairs
+- PathGraph.ShortestPath
 
 ###Changes:
 - Added (optional) boolean toggles to a number of nodes that allow the re-execution of the node: All Elements Of Family Type (Universal), All Families Of Category, All Family Types Of Category, All Intersecting Elements Of Category, All View-Dependent Family Instances Of Category, Document.DesignOptions, Document.IsWorkshared, Document.LinksAndImports, Document.Phases, Document.ProjectInfo, Document.ProjectPosition, Document.StartingView, Document.Views & Document.Worksets
