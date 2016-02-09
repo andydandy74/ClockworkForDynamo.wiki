@@ -3,6 +3,8 @@
 ##0.90.6 (not yet released)
 
 ###New nodes:
+- Dimension.AssociatedFamilyParameter
+- Element.AssociatedFamilyParameters
 - Element.CutGeometry
 - Element.JoinGeometry
 - FamilyDocument.CurrentFamilyType
@@ -74,6 +76,8 @@
 ##0.82.7 (not yet released)
 
 ###New nodes:
+- Dimension.AssociatedFamilyParameter
+- Element.AssociatedFamilyParameters
 - Element.CutGeometry
 - Element.JoinGeometry
 - FamilyDocument.CurrentFamilyType
