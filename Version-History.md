@@ -28,6 +28,7 @@
 ###Fixes:
 - Fixed another bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some case
 - DetailComponent.ByCurve should now work with all view types
+- Element.Name (Universal) now supports parameter names as well
 
 ##0.90.5
 
@@ -101,6 +102,7 @@
 ###Fixes:
 - Fixed another bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some case
 - DetailComponent.ByCurve should now work with all view types
+- Element.Name (Universal) now supports parameter names as well
 
 ##0.82.6
 
