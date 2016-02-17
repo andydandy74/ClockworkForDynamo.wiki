@@ -1,6 +1,6 @@
 #Clockwork for Dynamo 0.9.x
 
-##0.90.6 (not yet released)
+##0.90.6
 
 ###New nodes:
 - Dimension.AssociatedFamilyParameter
@@ -74,7 +74,7 @@
 
 #Clockwork for Dynamo 0.8.2
 
-##0.82.7 (not yet released)
+##0.82.7
 
 ###New nodes:
 - Dimension.AssociatedFamilyParameter
