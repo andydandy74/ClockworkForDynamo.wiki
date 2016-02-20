@@ -3,6 +3,7 @@
 ##0.90.7 (Not yet released)
 
 ###Changes:
+- DetailLine.FromCurve now works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
 
 ##0.90.6
@@ -82,6 +83,7 @@
 ##0.82.8 (Not yet released)
 
 ###Changes:
+- DetailLine.FromCurve now works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
 
 ##0.82.7
