@@ -1,5 +1,10 @@
 #Clockwork for Dynamo 0.9.x
 
+##0.90.7 (Not yet released)
+
+###Changes:
+- FamilyParameter.Properties now also retrieves a list of parameter names for each formula
+
 ##0.90.6
 
 ###New nodes:
@@ -73,6 +78,11 @@
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
 #Clockwork for Dynamo 0.8.2
+
+##0.82.8 (Not yet released)
+
+###Changes:
+- FamilyParameter.Properties now also retrieves a list of parameter names for each formula
 
 ##0.82.7
 
