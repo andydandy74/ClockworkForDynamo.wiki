@@ -2,9 +2,22 @@
 
 ##0.90.7 (Not yet released)
 
+###New nodes:
+- Assembly.Disassemble
+- Assembly.FromElements
+- Assembly.Members
+- FamilyType.SetCompoundLayerWidth
+
+###Migrated nodes:
+- Surface.IsPlanar
+
 ###Changes:
 - DetailLine.FromCurve now also works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
+
+###Fixes:
+- Element.JoinGeometry & Element.CutGeometry now process multiple elements
+- Element.CutGeometry now utilizes more than one method to attempt cutting
 
 ##0.90.6
 
@@ -82,9 +95,23 @@
 
 ##0.82.8 (Not yet released)
 
+
+###New nodes:
+- Assembly.Disassemble
+- Assembly.FromElements
+- Assembly.Members
+- FamilyType.SetCompoundLayerWidth
+
+###Migrated nodes:
+- Surface.IsPlanar
+
 ###Changes:
 - DetailLine.FromCurve now also works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
+
+###Fixes:
+- Element.JoinGeometry & Element.CutGeometry now process multiple elements
+- Element.CutGeometry now utilizes more than one method to attempt cutting
 
 ##0.82.7
 
