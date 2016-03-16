@@ -3,10 +3,14 @@
 ##0.90.7 (Not yet released)
 
 ###New nodes:
+- Assembly.AddMemebers
 - Assembly.Disassemble
 - Assembly.FromElements
 - Assembly.Members
+- Assembly.RemoveMembers
+- FamilyInstance.FlipFromToRoom
 - FamilyType.SetCompoundLayerWidth
+- Room.AtPointInPhase
 
 ###Migrated nodes:
 - Surface.IsPlanar
@@ -14,6 +18,7 @@
 ###Changes:
 - DetailLine.FromCurve now also works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
+- List.GroupListOfListsByKey now by default uses the first sublist as a key for grouping
 
 ###Fixes:
 - Element.JoinGeometry & Element.CutGeometry now process multiple elements
@@ -95,12 +100,15 @@
 
 ##0.82.8 (Not yet released)
 
-
 ###New nodes:
+- Assembly.AddMemebers
 - Assembly.Disassemble
 - Assembly.FromElements
 - Assembly.Members
+- Assembly.RemoveMembers
+- FamilyInstance.FlipFromToRoom
 - FamilyType.SetCompoundLayerWidth
+- Room.AtPointInPhase
 
 ###Migrated nodes:
 - Surface.IsPlanar
@@ -108,6 +116,7 @@
 ###Changes:
 - DetailLine.FromCurve now also works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
+- List.GroupListOfListsByKey now by default uses the first sublist as a key for grouping
 
 ###Fixes:
 - Element.JoinGeometry & Element.CutGeometry now process multiple elements
