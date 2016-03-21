@@ -1,6 +1,6 @@
 #Clockwork for Dynamo 0.9.x
 
-##0.90.7 (Not yet released)
+##0.90.7
 
 ###New nodes:
 - Assembly.AddMembers
@@ -100,14 +100,15 @@
 
 #Clockwork for Dynamo 0.8.2
 
-##0.82.8 (Not yet released)
+##0.82.8
 
 ###New nodes:
-- Assembly.AddMemebers
+- Assembly.AddMembers
 - Assembly.Disassemble
 - Assembly.FromElements
 - Assembly.Members
 - Assembly.RemoveMembers
+- Character.ToNumber
 - FamilyInstance.FlipFromToRoom
 - FamilyType.SetCompoundLayerWidth
 - Room.AtPointInPhase
@@ -119,10 +120,11 @@
 - DetailLine.FromCurve now also works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
 - List.GroupListOfListsByKey now by default uses the first sublist as a key for grouping
+- Element.CutGeometry now utilizes more than one method to attempt cutting
 
 ###Fixes:
 - Element.JoinGeometry & Element.CutGeometry now process multiple elements
-- Element.CutGeometry now utilizes more than one method to attempt cutting
+- The following nodes should now work with all view types (unless the Revit API says otherwise): BoundingBox.ByElement, BoundingBox.ByElements, DetailComponent.ByCurve, DetailLine.FromCurve, Element.AllViewDependentInstances, Element.OverrideTransparencyInView, Element.PermanentlyIsolateInView, Element.ResetOverridesInView, Element.TemporarilyIsolateInView, FamilyInstance.ByPointInView, RevisionCloud.FromCurves, RevisionCloud.FromElements, RoomSeparator.FromCurve, SpaceSeparator.FromCurve, TextNote.ByStringAndPosition, View.ConvertTemporaryHideIsolateToPermanent, View.DisableTemporaryHideIsolate, View.Duplicate, View.DuplicateAsDependent, View.DuplicateWithDetailing, View.ResizeCropBox, View.SetDesignOption, View.SetPhase, View.SetSolarStudyActiveFrameNumber & View.ViewTemplate.
 
 ##0.82.7
 
