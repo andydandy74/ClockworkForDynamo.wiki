@@ -3,11 +3,12 @@
 ##0.90.7 (Not yet released)
 
 ###New nodes:
-- Assembly.AddMemebers
+- Assembly.AddMembers
 - Assembly.Disassemble
 - Assembly.FromElements
 - Assembly.Members
 - Assembly.RemoveMembers
+- Character.ToNumber
 - FamilyInstance.FlipFromToRoom
 - FamilyType.SetCompoundLayerWidth
 - Room.AtPointInPhase
