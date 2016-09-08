@@ -6,13 +6,75 @@
 
 #Clockwork for Dynamo 1.x
 
-##1.0.1
-Coming very, very soon!
+##1.0.1 (not yet released)
+
+###New nodes:
+- Array.AssociatedFamilyParameter
+- Document.AddLink
+- Element.CopyByVector
+- Element.CopyToLevel
+- FamilyInstanceSetLevel
+- Level.Views
+- Passthrough
+- RoomTag.Room
+- RoomTag.SetType
+
+###Fixes:
+- Fixed a bug in Switch node that prevented returning the default value correctly for multiple case mismatches
+- Fixed a bug in String.AlphanumericToMorse and String.MorseToAlphanumeric that caused those nodes to return null
+- Fixed a bug in Dimension.AssociatedFamilyParameter where sometimes the lengths of the output lists would not match
+- Fixed a bug in TextElement.SetTest that would prevent supplying a single string for altering multiple text elements
+- Fixed a bug in StructuralFoundation.Kind that prevented the correct identification of wall footings
+- Fixed a bug in FamilyInstance.SetType that prevented applying multiple types
+
+###Changes:
+- Renamed, relabeled and recategorized some nodes
+- Document.BuiltInParameters and Document.BuiltInCategories now also return ElementIDs
+- Element.Name (Universal) will now return parameter names as well
+- Element.ID will now return a list of booleans that indicate whether an ID could be retrieved (for subsequent filtering)
+- Object.Members now works for non-Revit elements as well (e.g. Dynamo geometry)
+- Application.Version now also returns app language (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit))
+- Element.Location now also returns an element's rotation if any (contribution by [dimven](https://github.com/dimven))
+- List.DropLastItem now works with replication. The old behaviour can still be achieved by combining it with List.Map (contribution by [dimven](https://github.com/dimven))
+- FamilyType.Duplicate now works more robustly with duplicate type names(contribution by [dimven](https://github.com/dimven))
+
+###Nodes updated for Revit 2017 compatibility
+- View.CategoryIsVisible
 
 #Clockwork for Dynamo 0.9.x
 
-##0.90.8
-Coming very, very soon!
+##0.90.8 (not yet released)
+
+###New nodes:
+- Array.AssociatedFamilyParameter
+- Document.AddLink
+- Element.CopyByVector
+- Element.CopyToLevel
+- FamilyInstanceSetLevel
+- Level.Views
+- Passthrough
+- RoomTag.Room
+- RoomTag.SetType
+
+###Fixes:
+- Fixed a bug in Switch node that prevented returning the default value correctly for multiple case mismatches
+- Fixed a bug in String.AlphanumericToMorse and String.MorseToAlphanumeric that caused those nodes to return null
+- Fixed a bug in Dimension.AssociatedFamilyParameter where sometimes the lengths of the output lists would not match
+- Fixed a bug in TextElement.SetTest that would prevent supplying a single string for altering multiple text elements
+- Fixed a bug in StructuralFoundation.Kind that prevented the correct identification of wall footings
+- Fixed a bug in FamilyInstance.SetType that prevented applying multiple types
+
+###Changes:
+- Renamed, relabeled and recategorized some nodes
+- Document.BuiltInParameters and Document.BuiltInCategories now also return ElementIDs
+- Element.Name (Universal) will now return parameter names as well
+- Element.ID will now return a list of booleans that indicate whether an ID could be retrieved (for subsequent filtering)
+- Object.Members now works for non-Revit elements as well (e.g. Dynamo geometry)
+- Application.Version now also returns app language (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit))
+- Element.Location now also returns an element's rotation if any (contribution by [dimven](https://github.com/dimven))
+- List.DropLastItem now works with replication. The old behaviour can still be achieved by combining it with List.Map (contribution by [dimven](https://github.com/dimven))
+- FamilyType.Duplicate now works more robustly with duplicate type names(contribution by [dimven](https://github.com/dimven))
+
 ##0.90.7
 
 ###New nodes:
