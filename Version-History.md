@@ -39,6 +39,7 @@
 - FamilyType.Duplicate now works more robustly with duplicate type names(contribution by [dimven](https://github.com/dimven))
 
 ###Nodes updated for Revit 2017 compatibility
+- TextNote.ByStringAndPosition
 - View.CategoryIsVisible
 
 #Clockwork for Dynamo 0.9.x
