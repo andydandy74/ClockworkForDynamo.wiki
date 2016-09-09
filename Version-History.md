@@ -27,6 +27,7 @@
 - Fixed a bug in StructuralFoundation.Kind that prevented the correct identification of wall footings
 - Fixed a bug in FamilyInstance.SetType that prevented applying multiple types
 - Fixed a bug in View.ConvertTemporaryHideIsolateToPermanent where the node would not return the view
+- Fixed a bug in Element.Group that caused the node to return null
 
 ###Changes:
 - Renamed, relabeled and recategorized some nodes
