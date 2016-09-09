@@ -75,7 +75,8 @@
 - Application.Version now also returns app language (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit))
 - Element.Location now also returns an element's rotation if any (contribution by [dimven](https://github.com/dimven))
 - List.DropLastItem now works with replication. The old behaviour can still be achieved by combining it with List.Map (contribution by [dimven](https://github.com/dimven))
-- FamilyType.Duplicate now works more robustly with duplicate type names(contribution by [dimven](https://github.com/dimven))
+- FamilyType.Duplicate now works more robustly with duplicate type names (contribution by [dimven](https://github.com/dimven))
+- Room.Boundaries updated to reflect changes in the Revit 2016 API (contribution by [ksobon](https://github.com/ksobon))
 
 ##0.90.7
 
