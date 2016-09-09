@@ -40,6 +40,7 @@
 
 ###Nodes updated for Revit 2017 compatibility
 - TextNote.ByStringAndPosition
+- Room.Boundaries
 - View.CategoryIsVisible
 
 #Clockwork for Dynamo 0.9.x
