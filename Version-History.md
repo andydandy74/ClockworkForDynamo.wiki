@@ -26,6 +26,7 @@
 - Fixed a bug in TextElement.SetTest that would prevent supplying a single string for altering multiple text elements
 - Fixed a bug in StructuralFoundation.Kind that prevented the correct identification of wall footings
 - Fixed a bug in FamilyInstance.SetType that prevented applying multiple types
+- Fixed a bug in View.ConvertTemporaryHideIsolateToPermanent where the node would not return the view
 
 ###Changes:
 - Renamed, relabeled and recategorized some nodes
@@ -65,6 +66,7 @@
 - Fixed a bug in TextElement.SetTest that would prevent supplying a single string for altering multiple text elements
 - Fixed a bug in StructuralFoundation.Kind that prevented the correct identification of wall footings
 - Fixed a bug in FamilyInstance.SetType that prevented applying multiple types
+- Fixed a bug in View.ConvertTemporaryHideIsolateToPermanent where the node would not return the view
 
 ###Changes:
 - Renamed, relabeled and recategorized some nodes
