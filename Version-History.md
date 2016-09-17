@@ -6,7 +6,7 @@
 
 #Clockwork for Dynamo 1.x
 
-##1.0.1 (not yet released)
+##1.0.1
 
 ###New nodes:
 - Array.AssociatedFamilyParameter
@@ -47,7 +47,7 @@
 
 #Clockwork for Dynamo 0.9.x
 
-##0.90.8 (not yet released)
+##0.90.8
 
 ###New nodes:
 - Array.AssociatedFamilyParameter
