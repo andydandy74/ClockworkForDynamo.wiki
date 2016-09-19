@@ -6,6 +6,11 @@
 
 #Clockwork for Dynamo 1.x
 
+##1.0.2 (not yet released)
+###Changes: 
+- Added a boolean toggle to Time.LapTime to (optionally) force re-execution
+- Wall.Location now returns a more meaningful result for curved walls (contribution by [ksobon](https://github.com/ksobon))
+
 ##1.0.1
 
 ###New nodes:
