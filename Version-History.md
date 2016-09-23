@@ -7,6 +7,13 @@
 #Clockwork for Dynamo 1.x
 
 ##1.0.2 (not yet released)
+###New nodes:
+- DetailLevel.Coarse
+- DetailLevel.Fine
+- DetailLevel.Medium
+- DirectShape.FromRevitGeometry
+- Element.Geometry+
+
 ###Changes: 
 - Added a boolean toggle to Time.LapTime to (optionally) force re-execution
 - Wall.Location now returns a more meaningful result for curved walls (contribution by [ksobon](https://github.com/ksobon))
