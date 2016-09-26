@@ -18,6 +18,9 @@
 - Added a boolean toggle to Time.LapTime to (optionally) force re-execution
 - Wall.Location now returns a more meaningful result for curved walls (contribution by [ksobon](https://github.com/ksobon))
 
+###Bug fixes:
+- Fixed a bug where Element.Location in some cases would not return a boolean for the hasRotation output port
+
 ##1.0.1
 
 ###New nodes:
