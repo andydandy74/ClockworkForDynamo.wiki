@@ -6,6 +6,10 @@
 
 #Clockwork for Dynamo 1.x
 
+##1.0.3
+###New nodes:
+- ViewSheetSet.Views
+
 ##1.0.2
 ###New nodes:
 - DetailLevel.Coarse
