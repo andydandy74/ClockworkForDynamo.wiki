@@ -32,7 +32,7 @@
 - Document.AddLink
 - Element.CopyByVector
 - Element.CopyToLevel
-- FamilyInstanceSetLevel
+- FamilyInstance.SetLevel
 - Level.Views
 - Passthrough
 - RoomTag.Room
@@ -73,7 +73,7 @@
 - Document.AddLink
 - Element.CopyByVector
 - Element.CopyToLevel
-- FamilyInstanceSetLevel
+- FamilyInstance.SetLevel
 - Level.Views
 - Passthrough
 - RoomTag.Room
