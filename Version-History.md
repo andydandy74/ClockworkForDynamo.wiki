@@ -8,6 +8,7 @@
 
 ##1.0.3
 ###New nodes:
+- View.SetDetailLevel
 - ViewSheetSet.Views
 
 ##1.0.2
