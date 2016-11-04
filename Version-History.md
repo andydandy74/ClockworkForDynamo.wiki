@@ -10,6 +10,7 @@
 ###New nodes:
 - View.SetDetailLevel
 - ViewSheetSet.Views
+- Revision.Create
 
 ##1.0.2
 ###New nodes:
