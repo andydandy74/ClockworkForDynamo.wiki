@@ -6,7 +6,7 @@
 
 #Clockwork for Dynamo 1.x
 
-##1.0.3
+##1.0.3 (not yet released)
 ###New nodes:
 - View.SetDetailLevel
 - ViewSheetSet.Views
@@ -16,6 +16,7 @@
 
 ###Bug fixes:
 - Fixed a bug where Element.SetMaterialParameterByCategory would not return unchanged elements
+- Fixed a bug where Wall.Orientation would return a Revit XYZ instaed of a Dynamo Vector
 
 ##1.0.2
 ###New nodes:
