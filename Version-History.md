@@ -10,12 +10,6 @@
 ###New nodes:
 - View.SetDetailLevel
 - ViewSheetSet.Views
-- Revision.Create
-- Revision.SetVisibility
-- Revision.Visibility
-- RevisionVisibility.CloudAndTagVisible
-- RevisionVisibility.Hidden
-- RevisionVisibility.TagVisible
 
 ###Changes:
 - Renamed a few nodes
