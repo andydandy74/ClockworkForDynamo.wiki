@@ -11,6 +11,10 @@
 - View.SetDetailLevel
 - ViewSheetSet.Views
 - Revision.Create
+- Revision.Visibility
+
+###Bug fixes:
+- Fixed a bug where Element.SetMaterialParameterByCategory would not return unchanged elements
 
 ##1.0.2
 ###New nodes:
