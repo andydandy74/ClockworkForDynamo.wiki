@@ -13,6 +13,9 @@
 - Revision.Create
 - Revision.Visibility
 
+###Changes:
+- Renamed a few nodes
+
 ###Bug fixes:
 - Fixed a bug where Element.SetMaterialParameterByCategory would not return unchanged elements
 
