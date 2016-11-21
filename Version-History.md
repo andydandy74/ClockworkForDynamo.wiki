@@ -17,6 +17,7 @@
 ###Bug fixes:
 - Fixed a bug where Element.SetMaterialParameterByCategory would not return unchanged elements
 - Fixed a bug where Wall.Orientation would return a Revit XYZ instaed of a Dynamo Vector
+- Fixed a bug where Material.Duplicate would not duplicate materials
 
 ##1.0.2
 ###New nodes:
