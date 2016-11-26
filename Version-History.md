@@ -8,11 +8,13 @@
 
 ##1.0.3 (not yet released)
 ###New nodes:
+- String.CompileRegularExpression
 - View.SetDetailLevel
 - ViewSheetSet.Views
 
 ###Changes:
 - Renamed a few nodes
+- Added various flags to the regular expression nodes
 
 ###Bug fixes:
 - Fixed a bug where Element.SetMaterialParameterByCategory would not return unchanged elements
