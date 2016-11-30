@@ -17,9 +17,10 @@
 - Added various flags to the regular expression nodes
 
 ###Bug fixes:
-- Fixed a bug where Element.SetMaterialParameterByCategory would not return unchanged elements
-- Fixed a bug where Wall.Orientation would return a Revit XYZ instaed of a Dynamo Vector
-- Fixed a bug where Material.Duplicate would not duplicate materials
+- Element.SetMaterialParameterByCategory will now return unchanged elements
+- Wall.Orientation will nowd return a Dynamo vector instead of a Revit XYZ
+- Material.Duplicate will now duplicate materials again - as it should
+- Element.ByID now also accepts IDs as integers
 
 ##1.0.2
 ###New nodes:
