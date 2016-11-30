@@ -18,7 +18,7 @@
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
-- Wall.Orientation will nowd return a Dynamo vector instead of a Revit XYZ
+- Wall.Orientation will now return a Dynamo vector instead of a Revit XYZ
 - Material.Duplicate will now duplicate materials again - as it should
 - Element.ByID now also accepts IDs as integers
 
