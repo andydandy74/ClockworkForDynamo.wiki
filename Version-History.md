@@ -8,6 +8,7 @@
 
 ##1.0.3 (not yet released)
 ###New nodes:
+- Grid.Plane
 - String.CompileRegularExpression
 - View.SetDetailLevel
 - ViewSheetSet.Views
