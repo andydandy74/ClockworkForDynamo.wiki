@@ -17,7 +17,7 @@
 ###Changes:
 - Renamed a few nodes
 - Added various flags to the regular expression nodes
-- Element.Host now also retrieves host walls for wall foundations
+- Element.Host now also retrieves host objects of wall foundations, railings, building pads and topo subregions
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
