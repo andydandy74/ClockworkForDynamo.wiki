@@ -24,6 +24,7 @@
 - Wall.Orientation will now return a Dynamo vector instead of a Revit XYZ
 - Material.Duplicate will now duplicate materials again - as it should
 - Element.ByID now also accepts IDs as integers
+- Element.Location will now report correct booleans when processing rooms
 
 ##1.0.2
 ###New nodes:
