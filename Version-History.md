@@ -9,6 +9,7 @@
 ##1.0.3 (not yet released)
 ###New nodes:
 - Grid.Plane
+- List.ChopByLengths (re-added to package due to a bug in built-in node List.Chop)
 - String.CompileRegularExpression
 - View.SetDetailLevel
 - ViewSheetSet.Views
