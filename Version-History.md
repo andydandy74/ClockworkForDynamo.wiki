@@ -16,6 +16,7 @@
 ###Changes:
 - Renamed a few nodes
 - Added various flags to the regular expression nodes
+- Element.Host now also retrieves host walls for wall foundations
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
