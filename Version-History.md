@@ -8,8 +8,10 @@
 
 ##1.0.3 (not yet released)
 ###New nodes:
+- FamilyType.FamilyName
 - Grid.Plane
 - List.ChopByLengths (re-added to package due to a bug in built-in node List.Chop)
+- ModelCurve.Type
 - String.CompileRegularExpression
 - View.SetDetailLevel
 - ViewSheetSet.Views
