@@ -10,10 +10,11 @@
 ###New nodes:
 - FamilyType.FamilyName
 - Grid.Plane
-- List.ChopByLengths (re-added to package due to a bug in built-in node List.Chop)
+- List.Chop+ (re-added to package due to a bug in built-in node List.Chop)
 - List.JoinByKeys
 - ModelCurve.Type
 - String.CompileRegularExpression
+- String.Replace+
 - View.SetDetailLevel
 - ViewSheetSet.Views
 
