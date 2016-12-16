@@ -1,7 +1,8 @@
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
 ##Clockwork for Dynamo 1.x
-No deprecated nodes yet, but a lot of new nodes have been added to [DynamoRevit](https://github.com/DynamoDS/DynamoRevit) that overlap with Clockwork features - which means the respective Clockwork nodes will soon be deprecated (presumably once Dynamo 1.2 is released).
+No deprecated nodes yet, but I have an active task for looking at a couple of new built-in nodes that could potentially replace some Clockwork nodes. More info here:
+https://github.com/andydandy74/ClockworkForDynamo/issues/123
 
 ##Clockwork for Dynamo 0.9.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.9.x or not migrated from the previous package version at all:
