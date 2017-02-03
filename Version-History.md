@@ -29,6 +29,7 @@
 - Material.Duplicate will now duplicate materials again - as it should
 - Element.ByID now also accepts IDs as integers
 - Element.Location will now report correct booleans when processing rooms
+- List.FromCSV will now also return the last line of the CSV file
 
 ##1.0.2
 ###New nodes:
