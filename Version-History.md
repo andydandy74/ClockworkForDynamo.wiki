@@ -15,6 +15,7 @@
 - ModelCurve.Type
 - String.CompileRegularExpression
 - String.Replace+
+- View.Direction
 - View.SetDetailLevel
 - ViewSheetSet.Views
 
