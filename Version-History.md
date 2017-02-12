@@ -14,6 +14,7 @@
 - List.Chop+ (re-added to package due to a bug in built-in node List.Chop)
 - List.JoinByKeys
 - ModelCurve.Type
+- SpotElevation.ByFloorPlanAndPoint
 - String.CompileRegularExpression
 - String.Replace+
 - View.Direction
