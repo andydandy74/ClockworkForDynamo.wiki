@@ -8,6 +8,7 @@
 
 ##1.0.3 (not yet released)
 ###New nodes:
+- Document.Default3DView
 - FamilyType.FamilyName
 - Grid.Plane
 - List.Chop+ (re-added to package due to a bug in built-in node List.Chop)
