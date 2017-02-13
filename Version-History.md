@@ -25,6 +25,7 @@
 - Renamed a few nodes
 - Added various flags to the regular expression nodes
 - Element.Host now also retrieves host objects of wall foundations, railings, building pads and topo subregions
+- Document.SaveAs now includes options to compact the file and save it as a new central file
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
