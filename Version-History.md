@@ -35,6 +35,7 @@
 - Element.Location will now report correct booleans when processing rooms
 - List.FromCSV will now also return the last line of the CSV file
 - Application.Version will now return Language as a string
+- Room.UnplacedByNameAndNumber will now correctly number created rooms again
 
 ##1.0.2
 ###New nodes:
