@@ -29,11 +29,11 @@
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
-- Wall.Orientation will now return a Dynamo vector instead of a Revit XYZ
-- Material.Duplicate will now duplicate materials again - as it should
+- Wall.Orientation will now return a Dynamo vector again instead of a Revit XYZ
+- Material.Duplicate will now duplicate materials again
 - Element.ByID now also accepts IDs as integers
-- Element.Location will now report correct booleans when processing rooms
-- List.FromCSV will now also return the last line of the CSV file
+- Element.Location will now report correct booleans when processing rooms again
+- List.FromCSV will now also return the last line of the CSV file again
 - Application.Version will now return Language as a string
 - Room.UnplacedByNameAndNumber will now correctly number created rooms again
 
