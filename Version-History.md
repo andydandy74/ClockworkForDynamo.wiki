@@ -9,11 +9,13 @@
 ##1.0.3 (not yet released)
 ###New nodes:
 - Document.Default3DView
+- Element.Category
 - FamilyType.FamilyName
 - Grid.Plane
 - List.Chop+ (re-added to package due to a bug in built-in node List.Chop)
 - List.JoinByKeys
 - ModelCurve.Type
+- Schedule.KeyScheduleParameterName
 - SpotElevation.ByFloorPlanAndPoint
 - String.CompileRegularExpression
 - String.Replace+
@@ -26,6 +28,7 @@
 - Added various flags to the regular expression nodes
 - Element.Host now also retrieves host objects of wall foundations, railings, building pads and topo subregions
 - Document.SaveAs now includes options to compact the file and save it as a new central file
+- Document.BuiltInCategories and BuiltInCategory.ByName will now return Dynamo-compatible category objects as well
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
