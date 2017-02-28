@@ -29,6 +29,7 @@
 - Element.Host now also retrieves host objects of wall foundations, railings, building pads and topo subregions
 - Document.SaveAs now includes options to compact the file and save it as a new central file
 - Document.BuiltInCategories and BuiltInCategory.ByName will now return Dynamo-compatible category objects as well
+- Element.Location now reports boundaries of floors, roofs, ceilings etc.
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
