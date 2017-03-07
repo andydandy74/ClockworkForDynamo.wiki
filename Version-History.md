@@ -40,6 +40,7 @@
 - List.FromCSV will now also return the last line of the CSV file again
 - Application.Version will now return Language as a string
 - Room.UnplacedByNameAndNumber will now correctly number created rooms again
+- List.DropLastItem will now work for deeper list structures again
 
 ##1.0.2
 ###New nodes:
