@@ -9,6 +9,8 @@
 ##1.0.3 (not yet released)
 ###New nodes:
 - Document.Default3DView
+- Document.ProjectParameters
+- Document.ProjectParametersByCategory
 - Element.Category
 - FamilyType.FamilyName
 - Grid.Plane
