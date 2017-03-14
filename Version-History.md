@@ -32,6 +32,7 @@
 - Document.SaveAs now includes options to compact the file and save it as a new central file
 - Document.BuiltInCategories and BuiltInCategory.ByName will now return Dynamo-compatible category objects as well
 - Element.Location now reports boundaries of floors, roofs, ceilings etc.
+- Element.Geometry+ can now retrieve an object's geometry without openings
 
 ###Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
