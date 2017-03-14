@@ -6,8 +6,8 @@
 
 # Clockwork for Dynamo 1.x
 
-##1.0.3 (not yet released)
-###New nodes:
+## 1.0.3 (not yet released)
+### New nodes:
 - Document.Default3DView
 - Document.ProjectParameters
 - Document.ProjectParametersByCategory
@@ -25,7 +25,7 @@
 - View.SetDetailLevel
 - ViewSheetSet.Views
 
-###Changes:
+### Changes:
 - Renamed a few nodes
 - Added various flags to the regular expression nodes
 - Element.Host now also retrieves host objects of wall foundations, railings, building pads and topo subregions
@@ -34,7 +34,7 @@
 - Element.Location now reports boundaries of floors, roofs, ceilings etc.
 - Element.Geometry+ can now (optionally) retrieve an object's geometry without openings
 
-###Bug fixes:
+### Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
 - Wall.Orientation will now return a Dynamo vector again instead of a Revit XYZ
 - Material.Duplicate will now duplicate materials again
@@ -45,24 +45,24 @@
 - Room.UnplacedByNameAndNumber will now correctly number created rooms again
 - List.DropLastItem will now work for deeper list structures again
 
-##1.0.2
-###New nodes:
+## 1.0.2
+### New nodes:
 - DetailLevel.Coarse
 - DetailLevel.Fine
 - DetailLevel.Medium
 - DirectShape.FromRevitGeometry
 - Element.Geometry+
 
-###Changes: 
+### Changes: 
 - Added a boolean toggle to Time.LapTime to (optionally) force re-execution
 - Wall.Location now returns a more meaningful result for curved walls (contribution by [ksobon](https://github.com/ksobon))
 
-###Bug fixes:
+### Bug fixes:
 - Fixed a bug where Element.Location in some cases would not return a boolean for the hasRotation output port
 
-##1.0.1
+## 1.0.1
 
-###New nodes:
+### New nodes:
 - Array.AssociatedFamilyParameter
 - Document.AddLink
 - Element.CopyByVector
@@ -73,7 +73,7 @@
 - RoomTag.Room
 - RoomTag.SetType
 
-###Fixes:
+### Fixes:
 - Fixed a bug in Switch node that prevented returning the default value correctly for multiple case mismatches
 - Fixed a bug in String.AlphanumericToMorse and String.MorseToAlphanumeric that caused those nodes to return null
 - Fixed a bug in Dimension.AssociatedFamilyParameter where sometimes the lengths of the output lists would not match
@@ -83,7 +83,7 @@
 - Fixed a bug in View.ConvertTemporaryHideIsolateToPermanent where the node would not return the view
 - Fixed a bug in Element.Group that caused the node to return null
 
-###Changes:
+### Changes:
 - Renamed, relabeled and recategorized some nodes
 - Document.BuiltInParameters and Document.BuiltInCategories now also return ElementIDs
 - Element.Name (Universal) will now return parameter names as well
@@ -94,16 +94,16 @@
 - List.DropLastItem now works with replication. The old behaviour can still be achieved by combining it with List.Map (contribution by [dimven](https://github.com/dimven))
 - FamilyType.Duplicate now works more robustly with duplicate type names(contribution by [dimven](https://github.com/dimven))
 
-###Nodes updated for Revit 2017 compatibility
+### Nodes updated for Revit 2017 compatibility
 - TextNote.ByStringAndPosition
 - Room.Boundaries
 - View.CategoryIsVisible
 
-#Clockwork for Dynamo 0.9.x
+# Clockwork for Dynamo 0.9.x
 
-##0.90.8
+## 0.90.8
 
-###New nodes:
+### New nodes:
 - Array.AssociatedFamilyParameter
 - Document.AddLink
 - Element.CopyByVector
@@ -114,7 +114,7 @@
 - RoomTag.Room
 - RoomTag.SetType
 
-###Fixes:
+### Fixes:
 - Fixed a bug in Switch node that prevented returning the default value correctly for multiple case mismatches
 - Fixed a bug in String.AlphanumericToMorse and String.MorseToAlphanumeric that caused those nodes to return null
 - Fixed a bug in Dimension.AssociatedFamilyParameter where sometimes the lengths of the output lists would not match
@@ -124,7 +124,7 @@
 - Fixed a bug in View.ConvertTemporaryHideIsolateToPermanent where the node would not return the view
 - Fixed a bug in Element.Group that caused the node to return null
 
-###Changes:
+### Changes:
 - Renamed, relabeled and recategorized some nodes
 - Document.BuiltInParameters and Document.BuiltInCategories now also return ElementIDs
 - Element.Name (Universal) will now return parameter names as well
@@ -136,9 +136,9 @@
 - FamilyType.Duplicate now works more robustly with duplicate type names (contribution by [dimven](https://github.com/dimven))
 - Room.Boundaries updated to reflect changes in the Revit 2016 API (contribution by [ksobon](https://github.com/ksobon))
 
-##0.90.7
+## 0.90.7
 
-###New nodes:
+### New nodes:
 - Assembly.AddMembers
 - Assembly.Disassemble
 - Assembly.FromElements
@@ -149,22 +149,22 @@
 - FamilyType.SetCompoundLayerWidth
 - Room.AtPointInPhase
 
-###Migrated nodes:
+### Migrated nodes:
 - Surface.IsPlanar
 
-###Changes:
+### Changes:
 - DetailLine.FromCurve now also works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
 - List.GroupListOfListsByKey now by default uses the first sublist as a key for grouping
 - Element.CutGeometry now utilizes more than one method to attempt cutting
 
-###Fixes:
+### Fixes:
 - Element.JoinGeometry & Element.CutGeometry now process multiple elements
 - The following nodes should now work with all view types (unless the Revit API says otherwise): BoundingBox.ByElement, BoundingBox.ByElements, DetailComponent.ByCurve, DetailLine.FromCurve, Element.AllViewDependentInstances, Element.OverrideTransparencyInView, Element.PermanentlyIsolateInView, Element.ResetOverridesInView, Element.TemporarilyIsolateInView, FamilyInstance.ByPointInView, RevisionCloud.FromCurves, RevisionCloud.FromElements, RoomSeparator.FromCurve, SpaceSeparator.FromCurve, TextNote.ByStringAndPosition, View.ConvertTemporaryHideIsolateToPermanent, View.DisableTemporaryHideIsolate, View.Duplicate, View.DuplicateAsDependent, View.DuplicateWithDetailing, View.ResizeCropBox, View.SetDesignOption, View.SetPhase, View.SetSolarStudyActiveFrameNumber & View.ViewTemplate.
 
-##0.90.6
+## 0.90.6
 
-###New nodes:
+### New nodes:
 - Dimension.AssociatedFamilyParameter
 - Element.AssociatedFamilyParameters
 - Element.CutGeometry
@@ -176,7 +176,7 @@
 - Group.FromElements
 - Group.Ungroup
 
-###Migrated nodes:
+### Migrated nodes:
 - Paneling.Hexagonal
 - Paneling.InvertAndMirrorNormalizedValues
 - Paneling.TriangularFlatMirrored
@@ -184,61 +184,61 @@
 - PathGraph.ByPairs
 - PathGraph.ShortestPath
 
-###Changes:
+### Changes:
 - Added (optional) boolean toggles to a number of nodes that allow the re-execution of the node: All Elements Of Family Type (Universal), All Families Of Category, All Family Types Of Category, All Intersecting Elements Of Category, All View-Dependent Family Instances Of Category, Document.DesignOptions, Document.IsWorkshared, Document.LinksAndImports, Document.Phases, Document.ProjectInfo, Document.ProjectPosition, Document.StartingView, Document.Views & Document.Worksets
 
-###Fixes:
+### Fixes:
 - Fixed another bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some case
 - DetailComponent.ByCurve should now work with all view types
 - Element.Name (Universal) now supports parameter names as well
 
-##0.90.5
+## 0.90.5
 
-###New nodes:
+### New nodes:
 - GlobalParameter.GetValue
 - VersionNumber.ToInteger
 
-###Migrated nodes:
+### Migrated nodes:
 - Clipboard.GetFrom (fix provided by [dimven](https://github.com/dimven))
 - Clipboard.SendTo (fix provided by [dimven](https://github.com/dimven))
 
-###Improvements:
+### Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
 - List.SortListOfLists now sorts by the first list index by default
 - Recategorized and relabeled some nodes
 
-###Fixes:
+### Fixes:
 - All View-Dependent Family Instances Of Category should now work with all view types
 - Fixed a bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some cases
 
-##0.90.4
+## 0.90.4
 
-###Improvements:
+### Improvements:
 - Element.Level now supports structural elements
 - Simplified List.AnyTrue and List.AnyFalse nodes
 - Wall.CreationMethod now works with all wall types
 
-##0.90.3
+## 0.90.3
 
-###New nodes:
+### New nodes:
 - Document.SynchronizeWithCentral
 
-###New features:
+### New features:
 - The following nodes will now work on objects from linked models as well: CurtainPanel.HostPanel, DesignOption.DesignOptionSet, Element.Group, Element.Host, Element.Inserts, Element.Level, Element.Materials, Element.OwnerView, Element.Panels, Element.Phases, FamilyInstance.CopingElements, FamilyInstance.SubComponents, FamilyType.CompoundStructureLayers, Group.Members, MassFloor.Mass, Part.SourceElement, PlanView.Underlay, Room.Boundaries, SelectionSet.Elements, Sheet.Schedules, View.Phase & View.ViewTemplate
 
-###Fixes:
+### Fixes:
 - Fixed a bug in List.CountOccurences caused by changes in the built-in GroupByKey node (coincided with a fix provided by [sixtysecondrevit](https://github.com/sixtysecondrevit))
 
-##0.90.2
+## 0.90.2
 
-###Changes:
+### Changes:
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-09x)
 
-#Clockwork for Dynamo 0.8.2
+# Clockwork for Dynamo 0.8.2
 
-##0.82.8
+## 0.82.8
 
-###New nodes:
+### New nodes:
 - Assembly.AddMembers
 - Assembly.Disassemble
 - Assembly.FromElements
@@ -249,22 +249,22 @@
 - FamilyType.SetCompoundLayerWidth
 - Room.AtPointInPhase
 
-###Migrated nodes:
+### Migrated nodes:
 - Surface.IsPlanar
 
-###Changes:
+### Changes:
 - DetailLine.FromCurve now also works in some family documents, e.g. detail items (contribution by [sixtysecondrevit](https://github.com/sixtysecondrevit) & [dimven](https://github.com/dimven))
 - FamilyParameter.Properties now also retrieves a list of parameter names for each formula
 - List.GroupListOfListsByKey now by default uses the first sublist as a key for grouping
 - Element.CutGeometry now utilizes more than one method to attempt cutting
 
-###Fixes:
+### Fixes:
 - Element.JoinGeometry & Element.CutGeometry now process multiple elements
 - The following nodes should now work with all view types (unless the Revit API says otherwise): BoundingBox.ByElement, BoundingBox.ByElements, DetailComponent.ByCurve, DetailLine.FromCurve, Element.AllViewDependentInstances, Element.OverrideTransparencyInView, Element.PermanentlyIsolateInView, Element.ResetOverridesInView, Element.TemporarilyIsolateInView, FamilyInstance.ByPointInView, RevisionCloud.FromCurves, RevisionCloud.FromElements, RoomSeparator.FromCurve, SpaceSeparator.FromCurve, TextNote.ByStringAndPosition, View.ConvertTemporaryHideIsolateToPermanent, View.DisableTemporaryHideIsolate, View.Duplicate, View.DuplicateAsDependent, View.DuplicateWithDetailing, View.ResizeCropBox, View.SetDesignOption, View.SetPhase, View.SetSolarStudyActiveFrameNumber & View.ViewTemplate.
 
-##0.82.7
+## 0.82.7
 
-###New nodes:
+### New nodes:
 - Dimension.AssociatedFamilyParameter
 - Element.AssociatedFamilyParameters
 - Element.CutGeometry
@@ -276,7 +276,7 @@
 - Group.FromElements
 - Group.Ungroup
 
-###Migrated nodes:
+### Migrated nodes:
 - Paneling.Hexagonal
 - Paneling.InvertAndMirrorNormalizedValues
 - Paneling.TriangularFlatMirrored
@@ -284,61 +284,61 @@
 - PathGraph.ByPairs
 - PathGraph.ShortestPath
 
-###Changes:
+### Changes:
 - Added (optional) boolean toggles to a number of nodes that allow the re-execution of the node: All Elements Of Family Type (Universal), All Families Of Category, All Family Types Of Category, All Intersecting Elements Of Category, All View-Dependent Family Instances Of Category, Document.DesignOptions, Document.IsWorkshared, Document.LinksAndImports, Document.Phases, Document.ProjectInfo, Document.ProjectPosition, Document.StartingView, Document.Views & Document.Worksets
 
-###Fixes:
+### Fixes:
 - Fixed another bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some case
 - DetailComponent.ByCurve should now work with all view types
 - Element.Name (Universal) now supports parameter names as well
 
-##0.82.6
+## 0.82.6
 
-###New nodes:
+### New nodes:
 - GlobalParameter.GetValue
 - VersionNumber.ToInteger
 
-###Migrated nodes:
+### Migrated nodes:
 - Clipboard.GetFrom (fix provided by [dimven](https://github.com/dimven))
 - Clipboard.SendTo (fix provided by [dimven](https://github.com/dimven))
 
-###Improvements:
+### Improvements:
 - PlanView.Underlay is now compatible with Revit 2016 R2
 - List.SortListOfLists now sorts by the first list index by default
 - Recategorized and relabeled some nodes
 
-###Fixes:
+### Fixes:
 - All View-Dependent Family Instances Of Category should now work with all view types
 - Fixed a bug in CustomNode.Info that prevented the correct extraction of inputs and outputs in some cases
 
-##0.82.5
+## 0.82.5
 
-###Improvements:
+### Improvements:
 - Element.Level now supports structural elements
 - Simplified List.AnyTrue and List.AnyFalse nodes
 - Wall.CreationMethod now works with all wall types
 
-##0.82.4
+## 0.82.4
 
-###New nodes:
+### New nodes:
 - Document.SynchronizeWithCentral
 
-###New features:
+### New features:
 - The following nodes will now work on objects from linked models as well: CurtainPanel.HostPanel, DesignOption.DesignOptionSet, Element.Group, Element.Host, Element.Inserts, Element.Level, Element.Materials, Element.OwnerView, Element.Panels, Element.Phases, FamilyInstance.CopingElements, FamilyInstance.SubComponents, FamilyType.CompoundStructureLayers, Group.Members, MassFloor.Mass, Part.SourceElement, PlanView.Underlay, Room.Boundaries, SelectionSet.Elements, Sheet.Schedules, View.Phase & View.ViewTemplate
 
-##0.82.3
+## 0.82.3
 
-###Changes:
+### Changes:
 - Removed dependency on package Ampersand
 
-##0.82.2
+## 0.82.2
 
-###New features:
+### New features:
 - Added support for default input data types
 - Added support for default input values
 - Added package icon
 
-###New nodes:
+### New nodes:
 - Document.LoadFamily
 - Document.Worksets
 - List.DropLastItem
@@ -350,7 +350,7 @@
 - TextAlignFlags.Top
 - Workset.Kind
 
-###Changes:
+### Changes:
 - Renamed and recategorized some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/blob/master/NodeList.xls)
 - Deprecated some nodes (see https://github.com/CAAD-RWTH/ClockworkForDynamo/wiki/Deprecated-Nodes#nodes-not-migrated-to-clockwork-for-dynamo-082)
 - Separated DoorOrWindow.FromRoomAndToRoom into Door.Rooms and Window.Rooms
@@ -361,7 +361,7 @@
 - RevisionCloud.FromNestedListOfElements is now called RevisionCloud.FromElements and no longer processes nested lists of elements. For creating multiple revision clouds use with List.Map instead.
 - RevisionCloud.FromCurves no longer processes nested lists of curves. For creating multiple revision clouds use with List.Map instead.
 
-###Improvements:
+### Improvements:
 - Element.Name (Universal) now works for *all* family types as well (contribution from [dimven](https://github.com/dimven))
 - Element.ParameterExists now works with Revit 2016 (contribution from [ksobon](https://github.com/ksobon))
 - Element.ParameterIsReadOnly now works with Revit 2016
@@ -369,153 +369,153 @@
 - Element.Type now also retrieves family types for elements from linked files
 - TextNote.ByStringAndPosition now has inputs for rotation and alignment
 
-#Clockwork for Dynamo 0.7.x
+# Clockwork for Dynamo 0.7.x
 
-##0.75.47
+## 0.75.47
 
-###New nodes:
+### New nodes:
 - CustomNode.Info
 
-##0.75.46
+## 0.75.46
 
-###New nodes:
+### New nodes:
 - Directory.ContentsAll
 
-##0.75.45
+## 0.75.45
 
-###New nodes:
+### New nodes:
 - Paneling.Quadrilateral2byX
 
-##0.75.44
+## 0.75.44
 
-###Changes:
+### Changes:
 - Changes some node descriptions
 
-##0.75.43
+## 0.75.43
 
-###New nodes:
+### New nodes:
 - Paneling.Hexagonal
 
-##0.75.42
+## 0.75.42
 
-###New nodes:
+### New nodes:
 - Paneling.MakeTriangles (finally migrated from 0.6.3)
 - Paneling.TriangularFlatMirrored (finally migrated from 0.6.3)
 
-###Improvements
+### Improvements
 - List.ReplaceItemAtIndex is now able to handle lists of replacements (contribution from [ksobon](https://github.com/ksobon))
 
-##0.75.41
+## 0.75.41
 
-###New nodes:
+### New nodes:
 - Sheet.Scale
 
-##0.75.40
+## 0.75.40
 
-###New nodes:
+### New nodes:
 - File.WriteToCSV
 
-##0.75.39
+## 0.75.39
 
-###New nodes:
+### New nodes:
 - MassFloor.Mass
 
-###Changes:
+### Changes:
 - Converted all nodes to code blocks (where possible)
 
-##0.75.38
+## 0.75.38
 
-###Fixes:
+### Fixes:
 - Fixed a bug that caused List.ReplaceEmptyLists to return null
 
-##0.75.37
+## 0.75.37
 
-###New nodes:
+### New nodes:
 - String.AlphanumericToMorse
 - String.MorseToAlphanumeric
 
-###Improvements:
+### Improvements:
 - ListFromCSV will now automatically trim whitespaces in each cell
 
-##0.75.36
+## 0.75.36
 
-###Fixes:
+### Fixes:
 - Fixed filter for horizontal surfaces in Surface.FilterByOrientation
 
-###Changes/Improvements:
+### Changes/Improvements:
 - FamilyInstance.SetType can now set the same family type for multiple family instances
 - Room.DoorsOrWindows can now process lists of rooms 
 
-##0.75.35
+## 0.75.35
 
-###New nodes:
+### New nodes:
 - SpaceSeparator.FromCurve
 - Surface.FilterByOrientation (based on contribution from [redinkinc](https://github.com/redinkinc))
 
-##0.75.34
+## 0.75.34
 
-###Fixes:
+### Fixes:
 - Fixed a problem where UnitType.DisplayUnitType would fail when dealing with unit types that have no unit symbol associated
 
-##0.75.33
+## 0.75.33
 
-###New nodes:
+### New nodes:
 - DisplayUnit.ToInternalUnit
 - InternalUnit.ToDisplayUnit
 - UnitType.DisplayUnitType
 - UnitType.FromDynamoUnitType
 
-##0.75.30
+## 0.75.30
 
-###New nodes:
+### New nodes:
 - Color.ByWebColor
 - Math.DecimalToBinary
 - Math.DecimalToHex
 - String.HexToDecimal
 
-###Deprecated nodes:
+### Deprecated nodes:
 - List.BinaryToDecimal - Use String.BinaryToDecimal instead
 
-###Changes:
+### Changes:
 - Recategorized some nodes
 - Changed some node descriptions
 
-###Improvements:
+### Improvements:
 - Document.DesignOptions will now return null if there are no design options present in the model
 - List.ChopByLengths will now accept a single element argument for its lengths input
 - String.BinaryToDecimal should be a lot faster now
 
-##0.75.29
+## 0.75.29
 
-###New nodes:
+### New nodes:
 - View.SetSolarStudyActiveFrameNumber
 - View.SolarStudyTotalFrames
 
-##0.75.28
+## 0.75.28
 
-###New nodes:
+### New nodes:
 - DesignOption.DesignOptionSet
 - Document.DesignOptions
 - View.SetDesignOption
 
-##0.75.27
+## 0.75.27
 
-###New nodes:
+### New nodes:
 - DetailCurve.FromCurve
 - FamilyInstance.ByPointInView
 
-##0.75.26
+## 0.75.26
 
-###Deprecated nodes:
+### Deprecated nodes:
 - All Placed Loadable Family Types of Category
 
-###Renamed nodes:
+### Renamed nodes:
 - Renamed All Elements of System Family Type to All Elements of Family Type (Universal)
 - Renamed All Placed System Family Types of Category to All Placed Family Types of Category
 
-##0.75.25
+## 0.75.25
 
-###New nodes:
+### New nodes:
 - All Elements of System Family Type
 - All Placed Loadable Family Types of Category
 - All Placed System Family Types of Category
@@ -526,77 +526,77 @@
 - List.FibonacciFromValues (based on contribution from [redinkinc](https://github.com/redinkinc))
 - SelectionSet.Elements
 
-###Changes:
+### Changes:
 - Changed inputs of All Intersecting Elements Of Category from base point / vector to start point / end point
 - Element.FromDynamoSurface now returns a list of unique elements
 - List.MatchWithKeyValues now returns an empty list for unmatchable items
 
-###Renamed nodes:
+### Renamed nodes:
 - Renamed PerspectiveView.SetOrientationByEyeAndTargetPosition to PerspectiveView.OrientToEyeAndTargetPosition
 
-##0.75.24
+## 0.75.24
 
-###New nodes:
+### New nodes:
 - Element.ParameterIsReadOnly
 - FamilyInstance.ByCurve
 
-##0.75.23
+## 0.75.23
 
-###New nodes:
+### New nodes:
 - Document.Phases (reactivated from deprecation)
 - FamilyType.SetCompoundLayerMaterial
 - View.Phase
 - View.SetPhase
 
-##0.75.22
+## 0.75.22
 
-###New nodes:
+### New nodes:
 - CurtainPanel.HostPanel
 - DetailComponent.ByCurve
 
-###Changes:
+### Changes:
 - Fixed a bug in List.ReplaceEmptyLists where it would return null in some cases
 
-##0.75.21
+## 0.75.21
 
-###New nodes:
+### New nodes:
 - Element.ExternalFileReferencePath
 - Family.IsInPlace
 
-##0.75.20
+## 0.75.20
 
-###New node:
+### New node:
 - Document.StartingView
 
-##0.75.19
+## 0.75.19
 
-###New node:
+### New node:
 - Element.Panels
 
-###Changes:
+### Changes:
 - List.AnyTrue & List.AnyFalse now work well with *empty* lists, too
 
-##0.75.18
+## 0.75.18
 
-###New nodes:
+### New nodes:
 - Clipboard.SendTo
 - Clipboard.GetFrom
 - Document.Views
 
-###Changes:
+### Changes:
 - Reverted Point.Average to node-based workflow (CBN-based returns null)
 - Fixed Point.IsInsideRoom so it actually checks more than one point
 - Made descriptions for Wall.ByFace and CurtainSystem.ByFace more precise
 - Fixed conditional statements in XYZAxis.FromVector
 
-##0.75.17
+## 0.75.17
 
-###New nodes:
+### New nodes:
 - Color.GreyscaleByNormalizedValue
 - Elements.FilterByParameterValueAndCondition
 - Room.UnplacedByNameAndNumber
 
-###Improvements/Changes
+### Improvements/Changes
 - Recategorized some nodes for better compatibility with 0.7.6's iconized node browser
 - Fixed UV.PruneDuplicates
 - Vector.AltitudeAndAzimuth now processes lists of vectors again
@@ -606,38 +606,38 @@
 - Added integer outputs to all WallLocationLine nodes
 - Adapted Paneling.InvertAndMirrorNormalizedValues to the new nested list structure of Image.Pixels
 
-###Deprecated nodes:
+### Deprecated nodes:
 - False for All (Booleans) - Use AllFalse instead
 - True for All (Booleans) - Use AllTrue instead
 - Document.Phases - Use All Elements Of Type and Element Types set to "Phase" instead
 - StructuralFoundation.Type - use Element.Type instead
 
-###Renamed nodes:
+### Renamed nodes:
 - Renamed All Elements Of Name to Elements.FilterByName
 - Renamed List.FalseForAny (Booleans) to List.AnyFalse
 - Renamed List.TrueforAny (Booleans) to List.AnyTrue
 - Renamed Similar to Math.Similar
 - Renamed Room.FromDoorOrWindow to DoorOrWindow.FromRoomAndToRoom
 
-##0.75.16
+## 0.75.16
 
-###New nodes:
+### New nodes:
 - FamilyInstance.SubComponents
 - FamilyInstance.SuperComponent
 
-###Improvements/Changes:
+### Improvements/Changes:
 - Recategorized and relabeled some nodes
 - Material.Properties now returns single outputs for single inputs
 
-##0.75.15
+## 0.75.15
 
-###New nodes:
+### New nodes:
 - Element.ResetOverridesInView
 - List.ReplaceEmptyLists
 - List.ReplaceNull
 - Plane.ByBestFitFromFace
 
-###Improvements:
+### Improvements:
 - All Elements Of Name now has a separate outport for the first result in the list
 - List.GroupListOfListsByKey now returns transposed sublists for better readability
 - PlaceholderSheet.ByNumberAndName now accepts strings *or* numbers as sheet numbers
@@ -645,28 +645,28 @@
 - Fixed StructuralFoundation.KindIsSlab
 - Element.OverrideTransparencyInView now returns the list of elements
 
-###Deprecated nodes:
+### Deprecated nodes:
 - Dispatch - Use List.FilterByBoolMask instead
 - StructuralFoundation.FootingType - Use Element.Type instead
 
-###Renamed nodes:
+### Renamed nodes:
 - Renamed List.ContainsOutOfPlanePoints to PointSequence.ContainsOutOfPlanePoints
 - Renamed Point.GreatestDistanceInSequence to PointSequence.GreatestDistanceToPoint
 
-##0.75.14
+## 0.75.14
 
-###New nodes:
+### New nodes:
 - Element.Type (LinkedFile)
 - String.BinaryToDecimal
 - List.CountOccurences
 - List.FromString
 
-###Improvements/Changes:
+### Improvements/Changes:
 - List.GroupListOfListsByKey now first sorts by key before grouping
 - List.CountBooleanSequences now counts sequences of true *and* false at the same time
 - Recategorized some nodes
 
-###Renamed nodes:
+### Renamed nodes:
 - Renamed List.FilterSublistsByLength to List.FilterBySublistLength
 - Renamed List.SublistByLengths to List.ChopByLengths
 - Renamed List.FillSublist to List.RepeatItemsByLengths
@@ -674,9 +674,9 @@
 - Renamed Line.ClosedLoopThroughPoints to Curve.ClosedLoopThroughPoints
 - Renamed List.FindInSublists to List.SublistsContain
 
-##0.75.13
+## 0.75.13
 
-###New nodes:
+### New nodes:
 - All Intersecting Elements of Category
 - BoundingBox.PerimeterCurvesByNormal
 - BoundingBox.PerimeterCurvesOnPlane
@@ -686,60 +686,60 @@
 - RevitBoundingBox.FromDynamoBoundingBox
 - View.Plane
 
-###Improvements/Changes:
+### Improvements/Changes:
 - Renamed Element.BoundingBox to BoundingBox.ByElement
 - BoundingBox.ByElement now also returns a Dynamo bounding box
 - BoundingBox.ByElement now takes a view as an input (previously only active view possible)
 
-##0.75.12
+## 0.75.12
 
-###Improvements:
+### Improvements:
 - Small correction in TextElement.SetText
 
-##0.75.11
+## 0.75.11
 
-###New nodes:
+### New nodes:
 - TextElement.SetText
 - TextElement.Text
 
-###Improvements:
+### Improvements:
 - Element.Location now also returns the location of TextNotes and Revit XYZs
 
-##0.75.10
+## 0.75.10
 
-###New nodes:
+### New nodes:
 - Time.EvaluateLapTimes
 - Time.LapTime
 - Wall.Flip
 
-###Deprecated nodes:
+### Deprecated nodes:
 - CurtainSystem.Type - use Element.Type instead
 - Dimension.Type - use Element.Type instead
 - Floor.Type - use Element.Type instead
 - Roof.Type - use Element.Type instead
 
-##0.75.9
+## 0.75.9
 
-###New nodes:
+### New nodes:
 - Element.Name (Universal)
 - Element.SetWorkset
 - Element.Workset
 
-###Improvements/Changes:
+### Improvements/Changes:
 - Renamed Element.MaterialParameterByCategory to Element.SetMaterialParameterByCategory
 - All Elements Of Name now uses the Element.Name (Universal) node
 - Room.Boundaries now retrieves the boundaries based on the area computation settings of the current document
 
-##0.75.8
+## 0.75.8
 
-###New nodes:
+### New nodes:
 - Element.Group
 - Element.MaterialParameterByCategory
 - Group.Members
 
-##0.75.7
+## 0.75.7
 
-###New nodes:
+### New nodes:
 - Level.Plane
 - Point.RoundDownToPrecision
 - Point.RoundToPrecision
@@ -748,17 +748,17 @@
 - UV.RoundToPrecision
 - UV.RoundUpToPrecision
 
-##0.75.6
+## 0.75.6
 
-###New nodes:
+### New nodes:
 - Element.ElevationOfHostLevel
 
-###Improvements:
+### Improvements:
 - Element.Inserts now also returns correct list structure when no inserts are present
 
-##0.75.5
+## 0.75.5
 
-###New nodes:
+### New nodes:
 - AreaSeparator.FromCurve
 - CurtainSystem.ByFace
 - RevitFaceReference.FromDynamoSurface
@@ -770,19 +770,19 @@
 - WallLocationLine.FinishFaceInterior
 - WallLocationLine.WallCenterline
 
-###Improvements:
+### Improvements:
 - Document.ProjectPosition now outputs lengths instead of doubles
 - List.ReplaceItemAtIndex now takes a list of indices
 - Buckyball.ByOriginAndRadius now returns separate lists for hexagonal and pentagonal surfaces
 - Recategorized and relabeled some nodes (plus some changes in node descriptions)
 
-###Fixes:
+### Fixes:
 - Repaired StructuralFoundation.KindIsIsolated, StructuralFoundation.KindIsSlab & StructuralFoundation.KindIsWallFooting
 - Buckyball.ByOriginAndRadius now returns correct list of up vectors
 
-##0.75.4
+## 0.75.4
 
-###New nodes:
+### New nodes:
 - Buckyball.ByOriginAndRadius
 - Buckyball.Coordinates
 - Buckyball.Struts
@@ -791,30 +791,30 @@
 - Geometry.FurthestFrom
 - RevitColor.FromDynamoColor
 
-###Improvements:
+### Improvements:
 - Element.Level now also retrieves the levels of plan views
 
-###Fixes:
+### Fixes:
 - DoorOrWindow.ExitsToOneRoomOnly now actually works properly...
 
-##0.75.3
+## 0.75.3
 
-###Improvements:
+### Improvements:
 - Room.Boundaries now outputs Dynamo curves instead of Revit curves
 
-##0.75.2
+## 0.75.2
 
-###New nodes:
+### New nodes:
 - String.FindRegularExpression
 - String.ReplaceRegularExpression
 - String.SplitByRegularExpression
 
-###Improvements:
+### Improvements:
 - Element.Host will now also find hosts of WallSweeps
 
-##0.75.1
+## 0.75.1
 
-###New nodes:
+### New nodes:
 - Element.OverrideTransparencyInView
 - ElementType.Duplicate
 - Material.Duplicate
@@ -824,29 +824,29 @@
 - SolarAnalysisType.Cumulative
 - SolarAnalysisType.Peak
 
-###Improvements/changes:
+### Improvements/changes:
 - Migrated several node-based custom nodes to CBN-based in order to improve performance
 - Relabeled some of the custom nodes
 - Renamed Element.CompoundStructureLayers to FamilyType.CompoundStructureLayers
 
-###Deprecated nodes:
+### Deprecated nodes:
 - SolarRadiationCSV.Parse
 
-##0.74.3
+## 0.74.3
 
-###New nodes:
+### New nodes:
 - Element.CompoundStructureLayers
 - UV.Average
 
-##0.74.2
+## 0.74.2
 
-###New nodes:
+### New nodes:
 - Point.Average
 - Vector.Average
 
-##0.74.1
+## 0.74.1
 
-###New nodes:
+### New nodes:
 - DividedSurface.HorizontalIntersectsByEndpoints
 - DividedSurface.HorizontalIntersectsByEndpointsAnd Function
 - DividedSurface.VerticalIntersectsByEndpoints
@@ -862,27 +862,27 @@
 - Vector.PruneDuplicates
 - View3D.IsLocked
 
-###Deprecated nodes:
+### Deprecated nodes:
 - Directory.FromFilePath - Use Directory.FromPath instead
 - Elements.RemoveDuplicates - Use List.UniqueItems instead (it will now remove duplicate Revit elements from a list as well)
 
-##0.73.2
+## 0.73.2
 
-###New nodes:
+### New nodes:
 - Document.DimensionTypes
 - List.RandomElements
 - Math.RandomIntegerList
 - SelectionSet.ByElements
 - TextNote.ByStringAndPosition
 
-###Fixes:
+### Fixes:
 - Element.Inserts now returns a single list of elements when fed a single element
 - FamilyInstance.SetType now takes a list of types 
 
-##0.73.1
+## 0.73.1
 First (more or less) complete edition for Dynamo 0.7.x
 
-#Clockwork for Dynamo 0.6.3
+# Clockwork for Dynamo 0.6.3
 
-##0.63.3
+## 0.63.3
 First complete edition for Dynamo 0.6.3
