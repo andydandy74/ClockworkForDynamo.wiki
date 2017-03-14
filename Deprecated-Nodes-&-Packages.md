@@ -1,16 +1,16 @@
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
-##Clockwork for Dynamo 1.x
+## Clockwork for Dynamo 1.x
 No deprecated nodes yet, but I have an active task for looking at a couple of new built-in nodes that could potentially replace some Clockwork nodes. More info here:
 https://github.com/andydandy74/ClockworkForDynamo/issues/123
 
-##Clockwork for Dynamo 0.9.x
+## Clockwork for Dynamo 0.9.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.9.x or not migrated from the previous package version at all:
 - **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
 - ~~**List.ChopByLengths**: Use built-in node ```List.Chop``` instead.~~ (This was re-added in Clockwork 1.0.3 due to a bug in the built-in node List.Chop ...
 - **SolarAnalysisType.Average**, **SolarAnalysisType.Cumulative** & **SolarAnalysisType.Peak**: Not needed anymore due to changes in package ```Solar Analysis for Dynamo```
 
-##Clockwork for Dynamo 0.8.2
+## Clockwork for Dynamo 0.8.2
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.8.2 or not migrated from the previous package version at all:
 - **Buckyball.Coordinates**, **Buckyball.Struts** & **Buckyball.Surfaces**: These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed.
 - **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
@@ -30,7 +30,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 0.8.2 
 - **WallType.FunctionIsCoreShaft**, **WallType.FunctionIsExterior**, **WallType.FunctionIsFoundation**, **WallType.FunctionIsInterior**, **WallType.FunctionIsRetaining** & **WallType.FunctionIsSoffit**: Use Clockwork's ```WallType.Function``` and string comparison instead
 - **WallType.KindIsBasicWall**, **WallType.KindIsCurtainWall** & **WallType.KindIsStackedWall**: Use Clockwork's ```WallType.Kind``` and string comparison instead
 
-##Clockwork for Dynamo 0.7.x
+## Clockwork for Dynamo 0.7.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x or not migrated from the previous package version at all:
 - **Accumulate List**: Use ```LunchBox Mass Addition``` in package ```LunchBox``` instead
 - **All Placed Loadable Family Types of Category**: Use Clockwork's ```All Placed Family Types of Category``` instead
@@ -119,7 +119,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x 
 - **XYZs Almost Equal**: Use built-in node ```Geometry.IsAlmostEqualTo``` instead
 - **XYZs From MeshTriangle**: This node was replaced by ```Mesh.FaceVertices```
 
-##Pre-Clockwork Packages
+## Pre-Clockwork Packages
 If you have installed Clockwork or are planning to do so, you should uninstall *all* of my previous 0.6.3 packages (that is if you had those installed at all, of course). As a rule of thumb, uninstall everything that is organized in the ```CAAD_RWTH``` category in the node browser. Here's a (hopefully) complete list of all deprecated 0.6.3 packages:
 - Accumulate List
 - Almost Zero
