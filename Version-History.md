@@ -4,7 +4,7 @@
 - [Clockwork for Dynamo 0.7.x](#clockwork-for-dynamo-07x)
 - [Clockwork for Dynamo 0.6.3](#clockwork-for-dynamo-063)
 
-#Clockwork for Dynamo 1.x#
+=Clockwork for Dynamo 1.x=
 
 ##1.0.3 (not yet released)
 ###New nodes:
