@@ -33,6 +33,7 @@
 - Document.BuiltInCategories and BuiltInCategory.ByName will now return Dynamo-compatible category objects as well
 - Element.Location now reports boundaries of floors, roofs, ceilings etc.
 - Element.Geometry+ can now (optionally) retrieve an object's geometry without openings
+- RoomTag.Room will now retrieve rooms in linked models, too (Revit 2017+ only)
 
 ### Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
