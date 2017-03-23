@@ -46,6 +46,7 @@
 - Application.Version will now return Language as a string
 - Room.UnplacedByNameAndNumber will now correctly number created rooms again
 - List.DropLastItem will now work for deeper list structures again
+- Element.Geometry+ will now correctly retrieve the geometry of most in-place families
 
 ## 1.0.2
 ### New nodes:
