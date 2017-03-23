@@ -34,6 +34,7 @@
 - Element.Location now reports boundaries of floors, roofs, ceilings etc.
 - Element.Geometry+ can now (optionally) retrieve an object's geometry without openings
 - RoomTag.Room will now retrieve rooms in linked models, too (Revit 2017+ only)
+- Various minor improvements
 
 ### Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
