@@ -27,7 +27,6 @@
 - ViewSheetSet.Views
 
 ### Changes:
-- Renamed a few nodes
 - Added various flags to the regular expression nodes
 - Element.Host now also retrieves host objects of wall foundations, railings, building pads and topo subregions
 - Document.SaveAs now includes options to compact the file and save it as a new central file
@@ -36,6 +35,7 @@
 - Element.Geometry+ can now (optionally) retrieve an object's geometry without openings
 - RoomTag.Room will now retrieve rooms in linked models, too (Revit 2017+ only)
 - Various minor improvements
+- Renamed a few nodes
 
 ### Bug fixes:
 - Element.SetMaterialParameterByCategory will now return unchanged elements
