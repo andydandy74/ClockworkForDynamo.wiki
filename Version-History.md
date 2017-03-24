@@ -31,7 +31,7 @@
 - Added various flags to the regular expression nodes
 - Element.Host now also retrieves host objects of wall foundations, railings, building pads and topo subregions
 - Document.SaveAs now includes options to compact the file and save it as a new central file
-- Document.BuiltInCategories, BuiltInCategory.ByName, Category.Subcategories and Subcategory.ByName will now return Dynamo-compatible category objects as well
+- Document.BuiltInCategories, BuiltInCategory.ByName, Category.Subcategories and Subcategory.ByName will now return Dynamo-compatible category objects
 - Element.Location now reports boundaries of floors, roofs, ceilings etc.
 - Element.Geometry+ can now (optionally) retrieve an object's geometry without openings
 - RoomTag.Room will now retrieve rooms in linked models, too (Revit 2017+ only)
