@@ -20,6 +20,7 @@
 - Schedule.KeyScheduleParameterName
 - SpotElevation.ByFloorPlanAndPoint
 - String.CompileRegularExpression
+- String.ReplaceIllegalFilenameCharacters
 - String.Replace+
 - View.Direction
 - View.SetDetailLevel
