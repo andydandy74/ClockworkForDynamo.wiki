@@ -6,7 +6,7 @@
 
 # Clockwork for Dynamo 1.x
 
-## 1.0.3 (not yet released)
+## 1.0.3
 ### New nodes:
 - Document.Default3DView
 - Document.ProjectParameters
