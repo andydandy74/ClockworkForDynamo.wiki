@@ -14,7 +14,7 @@
 - Element.Category
 - FamilyType.FamilyName
 - Grid.Plane
-- List.Chop+ (re-added to package due to a bug in built-in node List.Chop)
+- List.Chop+ (re-added to package due to a bug in OOTB node List.Chop)
 - List.JoinByKeys
 - ModelCurve.Type
 - Schedule.KeyScheduleParameterName
