@@ -6,6 +6,10 @@
 
 # Clockwork for Dynamo 1.x
 
+## 1.3.0
+### Bug fixes:
+- Wall Orientation will now return vectors correctly again
+
 ## 1.0.3
 ### New nodes:
 - Document.Default3DView
