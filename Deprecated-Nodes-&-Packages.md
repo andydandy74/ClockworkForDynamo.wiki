@@ -1,8 +1,10 @@
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
 ## Clockwork for Dynamo 1.x
-No deprecated nodes yet, but I have an active task for looking at a couple of new built-in nodes that could potentially replace some Clockwork nodes. More info here:
-https://github.com/andydandy74/ClockworkForDynamo/issues/123
+The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or not migrated from the previous package version at all:
+- **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
+- **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
+- **WallLocationLine.CoreCenterline**, **WallLocationLine.CoreExterior**, **WallLocationLine.CoreInterior**, **WallLocationLine.FinishFaceExterior**, **WallLocationLine.FinishFaceInterior** & **WallLocationLine.WallCenterline**: Use built-in node ```Wall Location``` instead.
 
 ## Clockwork for Dynamo 0.9.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.9.x or not migrated from the previous package version at all:
