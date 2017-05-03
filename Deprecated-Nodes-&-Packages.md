@@ -4,6 +4,7 @@ Over time, some of the functionality developed for the Clockwork package has bec
 The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or not migrated from the previous package version at all:
 - **DetailLevel.Coarse**, **DetailLevel.Fine** & **DetailLevel.Medium**: Use built-in node ```Detail Level``` instead.
 - **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
+- **TextElement.Text**: Use built-in node ```TextNote.Text``` instead.
 - **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
 - **WallLocationLine.CoreCenterline**, **WallLocationLine.CoreExterior**, **WallLocationLine.CoreInterior**, **WallLocationLine.FinishFaceExterior**, **WallLocationLine.FinishFaceInterior** & **WallLocationLine.WallCenterline**: Use built-in node ```Wall Location``` instead.
 
