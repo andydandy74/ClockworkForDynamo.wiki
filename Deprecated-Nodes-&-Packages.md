@@ -6,6 +6,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
 - **GlobalParameter.GetValue**: Use built-in node ```GlobalParameter.Value``` instead.
 - **TextElement.Text**: Use built-in node ```TextNote.Text``` instead.
+- **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
 - **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
 - **WallLocationLine.CoreCenterline**, **WallLocationLine.CoreExterior**, **WallLocationLine.CoreInterior**, **WallLocationLine.FinishFaceExterior**, **WallLocationLine.FinishFaceInterior** & **WallLocationLine.WallCenterline**: Use built-in node ```Wall Location``` instead.
 
