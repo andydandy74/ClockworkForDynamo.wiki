@@ -5,6 +5,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **DetailLevel.Coarse**, **DetailLevel.Fine** & **DetailLevel.Medium**: Use built-in node ```Detail Level``` instead.
 - **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
 - **GlobalParameter.GetValue**: Use built-in node ```GlobalParameter.Value``` instead.
+- **RevisionCloud.FromCurves**: Use built-in node ```RevisionCloud.ByCurve``` instead.
 - **TextElement.Text**: Use built-in node ```TextNote.Text``` instead.
 - **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
 - **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
