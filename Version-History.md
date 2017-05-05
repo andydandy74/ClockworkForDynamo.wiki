@@ -7,8 +7,13 @@
 # Clockwork for Dynamo 1.x
 
 ## 1.3.0 (not yet released)
+### New nodes:
+- RevitLinkType.Reload
+- RevitLinkType.Unload
+
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
+
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
 
