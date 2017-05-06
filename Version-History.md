@@ -13,6 +13,7 @@
 
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
+- Altered several nodes to make use of List@Level functionality
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
