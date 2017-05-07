@@ -7,6 +7,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **DetailLine.FromCurve**: Use built-in node ```DetailCurve.ByCurve``` instead.
 - **GlobalParameter.GetValue**: Use built-in node ```GlobalParameter.Value``` instead.
 - **List.RepeatItemsByLengths**: Use built-in node ```List.OfRepeatedItem``` instead with both inputs set to ```@L1```.
+- **List.SublistLengths**: Use built-in node ```List.Count``` with input set to ```@L2```.
 - **RevisionCloud.FromCurves**: Use built-in node ```RevisionCloud.ByCurve``` instead.
 - **TextElement.Text**: Use built-in node ```TextNote.Text``` instead.
 - **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
