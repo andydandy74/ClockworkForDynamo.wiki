@@ -10,6 +10,7 @@
 ### New nodes:
 - RevitLinkType.Reload
 - RevitLinkType.Unload
+- ScopeIf+
 
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
