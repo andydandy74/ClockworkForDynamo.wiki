@@ -8,6 +8,7 @@
 
 ## 1.3.0 (not yet released)
 ### New nodes:
+- Element.SetSubCategory
 - RevitLinkType.Reload
 - RevitLinkType.Unload
 - ScopeIf+
