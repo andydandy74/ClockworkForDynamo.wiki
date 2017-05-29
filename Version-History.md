@@ -8,6 +8,7 @@
 
 ## 1.3.0 (not yet released)
 ### New nodes:
+- Document.PerformanceAdviserRules
 - Element.SetSubCategory
 - Family.HostingBehavior
 - RevitLinkType.Reload
