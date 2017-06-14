@@ -14,6 +14,7 @@
 - RevitLinkType.Reload
 - RevitLinkType.Unload
 - ScopeIf+
+- String.BinaryFromBooleans
 
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
