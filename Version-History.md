@@ -9,6 +9,7 @@
 ## 1.3.0 (not yet released)
 ### New nodes:
 - BoundingBox.Centroid
+- DesignOption.IsPrimary
 - Document.PerformanceAdviserRules
 - Element.SetSubCategory
 - Family.HostingBehavior
