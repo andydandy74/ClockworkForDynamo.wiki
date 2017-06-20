@@ -8,7 +8,7 @@
 
 ## 1.3.0 (not yet released)
 ### New nodes:
-- BoundingBox.Centroid
+- BoundingBox.Properties
 - DesignOption.IsPrimary
 - Document.PerformanceAdviserRules
 - Element.SetSubCategory
