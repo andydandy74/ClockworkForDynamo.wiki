@@ -23,6 +23,8 @@
 - Altered several nodes to make use of List@Level functionality
 - Removed DesignScript from most nodes
 - Changed WallType.Function to FamilyType.Function - not limited to wall types any more
+- Element.Geometry+ now also returns the subcategories of geometry objects
+- Element.Geometry+ now returns inconvertible geometry objects as null
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
