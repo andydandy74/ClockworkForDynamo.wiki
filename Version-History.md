@@ -6,7 +6,7 @@
 
 # Clockwork for Dynamo 1.x
 
-## 1.3.0 (not yet released)
+## 1.30.0 (not yet released)
 ### New nodes:
 - BoundingBox.Properties
 - DesignOption.IsPrimary
