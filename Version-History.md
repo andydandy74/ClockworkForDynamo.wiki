@@ -27,6 +27,7 @@
 - Element.Geometry+ now also returns the subcategories of geometry objects
 - Element.Geometry+ now returns inconvertible geometry objects as null
 - Element.Category now supports families as well
+- CustomNode.Info now supports altered Dynamo 1.3 node definition structure
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
