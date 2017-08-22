@@ -29,6 +29,8 @@
 - Element.Geometry+ now returns inconvertible geometry objects as null
 - Element.Category now supports families as well
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
+- List.RandomElements now has an (optional) seed input
+- Math.RandomIntegerList now has (optional) inputs for minimum number and seed
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
