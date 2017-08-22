@@ -13,6 +13,7 @@
 - Document.PerformanceAdviserRules
 - Element.SetSubCategory
 - Family.HostingBehavior
+- File.Size
 - RevitLinkType.Reload
 - RevitLinkType.Unload
 - ScopeIf+
