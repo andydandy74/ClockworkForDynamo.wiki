@@ -11,6 +11,7 @@
 - BoundingBox.Properties
 - DesignOption.IsPrimary
 - Document.PerformanceAdviserRules
+- Dynamo.Version
 - Element.SetSubCategory
 - Family.HostingBehavior
 - File.Size
