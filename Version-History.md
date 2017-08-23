@@ -19,6 +19,9 @@
 - ScopeIf+
 - String.BinaryFromBooleans
 - String.ReplaceIllegalRevitCharacters
+- System.CPUs
+- System.Memory
+- System.Version
 
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
