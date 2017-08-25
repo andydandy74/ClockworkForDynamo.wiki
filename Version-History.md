@@ -35,6 +35,7 @@
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
 - List.RandomElements now has an (optional) seed input
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
+- Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
