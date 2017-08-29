@@ -36,6 +36,7 @@
 - List.RandomElements now has an (optional) seed input
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
 - Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
+- Element.Panels will now also report all panels hosted on a curtain system (previously: curtain walls only)
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
