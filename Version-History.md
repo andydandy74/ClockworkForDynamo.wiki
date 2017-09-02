@@ -40,6 +40,7 @@
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
+- Document.ProjectParameters will now ignore categories not supported by Dynamo
 
 ## 1.0.3
 ### New nodes:
