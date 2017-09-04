@@ -9,6 +9,7 @@
 ## 1.30.0 (not yet released)
 ### New nodes:
 - BoundingBox.Properties
+- Date.CalendarWeek
 - DesignOption.IsPrimary
 - Document.PerformanceAdviserRules
 - Dynamo.Version
