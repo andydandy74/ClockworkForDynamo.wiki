@@ -16,6 +16,8 @@
 - Element.SetSubCategory
 - Family.HostingBehavior
 - File.Size
+- Group.IsMirrored
+- GroupType.Groups
 - RevitLinkType.Reload
 - RevitLinkType.Unload
 - ScopeIf+
