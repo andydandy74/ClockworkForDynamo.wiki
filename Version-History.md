@@ -8,6 +8,7 @@
 
 ## 1.30.0 (not yet released)
 ### New nodes:
+- All Intersecting Elements Of Category By BoundingBox
 - BoundingBox.Properties
 - Date.CalendarWeek
 - DesignOption.IsPrimary
