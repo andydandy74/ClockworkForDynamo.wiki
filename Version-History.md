@@ -15,6 +15,7 @@
 - Document.PerformanceAdviserRules
 - Dynamo.Version
 - Element.SetSubCategory
+- Family.HasRoomCalculationPoint
 - Family.HostingBehavior
 - File.Size
 - Group.IsMirrored
