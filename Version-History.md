@@ -18,10 +18,12 @@
 - Family.HasRoomCalculationPoint
 - Family.HostingBehavior
 - File.Size
+- Floor.ResetSlapShape
 - Group.IsMirrored
 - GroupType.Groups
 - RevitLinkType.Reload
 - RevitLinkType.Unload
+- Roof.ResetSlabShape
 - ScopeIf+
 - String.BinaryFromBooleans
 - String.ReplaceIllegalRevitCharacters
@@ -42,6 +44,7 @@
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
 - Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
 - Element.Panels will now also report all panels hosted on a curtain systems and glazed roofs (previously: curtain walls only)
+- Floor.SlabShapeByPoints and Roof.SlabShapeByPoints no longer reset the slab shape. Use new Floor.ResetSlapShape and Roof.ResetSlapShape nodes instead.
 
 ### Bug fixes:
 - Wall Orientation will now return vectors correctly again
