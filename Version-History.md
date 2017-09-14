@@ -35,20 +35,21 @@
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
 - Altered several nodes to make use of List@Level functionality
 - Removed DesignScript from most nodes
-- Changed WallType.Function to FamilyType.Function - not limited to wall types any more
+- CustomNode.Info now supports altered Dynamo 1.3 node definition structure
+- Document.AddLink now has an additional input for setting the path type (relative vs. absolute).
+- Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
+- Element.Category now supports families as well
 - Element.Geometry+ now also returns the subcategories of geometry objects
 - Element.Geometry+ now returns inconvertible geometry objects as null
-- Element.Category now supports families as well
-- CustomNode.Info now supports altered Dynamo 1.3 node definition structure
-- List.RandomElements now has an (optional) seed input
-- Math.RandomIntegerList now has (optional) inputs for minimum number and seed
-- Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
 - Element.Panels will now also report all panels hosted on a curtain systems and glazed roofs (previously: curtain walls only)
 - Floor.SlabShapeByPoints and Roof.SlabShapeByPoints no longer reset the slab shape. Use new Floor.ResetSlapShape and Roof.ResetSlapShape nodes instead.
+- List.RandomElements now has an (optional) seed input
+- Math.RandomIntegerList now has (optional) inputs for minimum number and seed
+- Changed WallType.Function to FamilyType.Function - not limited to wall types any more
 
 ### Bug fixes:
-- Wall Orientation will now return vectors correctly again
 - Document.ProjectParameters will now ignore categories not supported by Dynamo
+- Wall.Orientation will now return vectors correctly again
 
 ## 1.0.3
 ### New nodes:
