@@ -6,6 +6,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
 - **DetailLevel.Coarse**, **DetailLevel.Fine** & **DetailLevel.Medium**: Use built-in node ```Detail Level``` instead.
 - **DetailLine.FromCurve**: Use built-in node ```DetailCurve.ByCurve``` instead.
+- **DimensionType.Style**: Use built-in node ```DimensionType.StyleType``` instead.
 - **Document.LinksAndImports**: Use built-in nodes ```Element Types``` (set to ```ImportInstance```) and ```All Elements of Type``` as well as Clockwork's ```ImportInstance.IsLinked``` instead.
 - **GlobalParameter.GetValue**: Use built-in node ```GlobalParameter.Value``` instead.
 - **List.RepeatItemsByLengths**: Use built-in node ```List.OfRepeatedItem``` instead with both inputs set to ```@L1```.
