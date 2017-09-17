@@ -38,6 +38,7 @@
 - Removed DesignScript from most nodes
 - CurtainPanel.HostPanel will now return the original panel if no host panel is found
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
+- Dimension.SetType now returns booleans to indicate success/failure
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute).
 - Document.LoadFamily now additionally reports success/failure
 - Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
