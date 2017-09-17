@@ -21,6 +21,7 @@
 - Floor.ResetSlapShape
 - Group.IsMirrored
 - GroupType.Groups
+- ImportInstance.IsLinked
 - RevitLinkType.Reload
 - RevitLinkType.Unload
 - Roof.ResetSlabShape
