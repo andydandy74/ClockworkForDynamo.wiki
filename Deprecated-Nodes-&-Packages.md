@@ -2,6 +2,7 @@ Over time, some of the functionality developed for the Clockwork package has bec
 
 ## Clockwork for Dynamo 1.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or not migrated from the previous package version at all:
+- **BoundingBox.ByElement**: Use built-in node ```Element.BoundingBox``` instead. If you need a Revit BoundingBox convert with Clockwork's ```RevitBoundingBox.FromDynamoBoundingBox```.
 - **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
 - **DetailLevel.Coarse**, **DetailLevel.Fine** & **DetailLevel.Medium**: Use built-in node ```Detail Level``` instead.
 - **DetailLine.FromCurve**: Use built-in node ```DetailCurve.ByCurve``` instead.
