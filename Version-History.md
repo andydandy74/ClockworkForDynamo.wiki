@@ -50,6 +50,7 @@
 - Changed WallType.Function to FamilyType.Function - not limited to wall types any more
 
 ### Bug fixes:
+- BoundingBox.ByElements will now correctly return a bounding box for each sublist of elements
 - Document.ProjectParameters will now ignore categories not supported by Dynamo
 - Wall.Orientation will now return vectors correctly again
 
