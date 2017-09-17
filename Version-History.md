@@ -36,6 +36,7 @@
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
 - Altered several nodes to make use of List@Level functionality
 - Removed DesignScript from most nodes
+- CurtainPanel.HostPanel will now return the original panel if no host panel is found
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute).
 - Document.LoadFamily now additionally reports success/failure
