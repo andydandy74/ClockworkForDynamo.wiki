@@ -55,8 +55,8 @@
 ### Bug fixes:
 - BoundingBox.ByElements will now correctly return a bounding box for each sublist of elements
 - Document.ProjectParameters will now ignore categories not supported by Dynamo
-- Wall.Orientation will now return vectors correctly again
 - List.AnyTrue and List.AnyFalse will now correctly report for empty lists or lists that contain other object types than booleans
+- Wall.Orientation will now return vectors correctly again
 
 ## 1.0.3
 ### New nodes:
