@@ -10,6 +10,7 @@
 ### New nodes:
 - All Intersecting Elements Of Category By BoundingBox
 - BoundingBox.Properties
+- Category.Type
 - Date.CalendarWeek
 - DesignOption.IsPrimary
 - Document.PerformanceAdviserRules
