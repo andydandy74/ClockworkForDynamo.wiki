@@ -43,7 +43,7 @@
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute).
 - Document.LoadFamily now additionally reports success/failure
 - Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
-- Element.Category now supports families as well
+- Element.Category+ now supports families as well
 - Element.Geometry+ now also returns the subcategories of geometry objects
 - Element.Geometry+ now returns inconvertible geometry objects as null
 - Element.Panels will now also report all panels hosted on a curtain systems and glazed roofs (previously: curtain walls only)
