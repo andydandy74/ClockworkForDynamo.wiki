@@ -43,7 +43,8 @@
 - Dimension.SetType now returns booleans to indicate success/failure
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute).
 - Document.LoadFamily now additionally reports success/failure
-- Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output) 
+- Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output)
+- Element.ByID now supports retrieving elements from linked models
 - Element.Category+ now supports families as well
 - Element.Geometry+ now also returns the subcategories of geometry objects
 - Element.Geometry+ now returns inconvertible geometry objects as null
