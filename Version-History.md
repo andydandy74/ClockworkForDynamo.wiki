@@ -37,7 +37,7 @@
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
 - Altered several nodes to make use of List@Level functionality
 - Removed DesignScript from most nodes
-- Many Revit nodes that previously returned ```Empty List``` when no object was found will now return ```null```. I realize this may likely break existing workflows but it is in closer alignment how Dynamo's OOTB Revit nodes are behaving.
+- Many Revit nodes that previously returned ```Empty List``` when no object was found will now return ```null```. I realize this may likely break existing workflows but it is in closer alignment with how Dynamo's OOTB Revit nodes are behaving.
 - CurtainPanel.HostPanel will now return the original panel if no host panel is found
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
 - Dimension.SetType now returns booleans to indicate success/failure
