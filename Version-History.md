@@ -52,6 +52,7 @@
 - Floor.SlabShapeByPoints and Roof.SlabShapeByPoints no longer reset the slab shape. Use new Floor.ResetSlapShape and Roof.ResetSlapShape nodes instead.
 - List.RandomElements now has an (optional) seed input
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
+- Wall.Flip now additionally returns a boolean to indicate success/failure
 - Changed WallType.Function to FamilyType.Function - not limited to wall types any more
 
 ### Bug fixes:
