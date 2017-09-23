@@ -35,24 +35,20 @@
 
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
-- Altered several nodes to make use of List@Level functionality
+- Altered many nodes to make use of List@Level functionality
 - Removed DesignScript from most nodes
 - Many Revit nodes that previously returned ```Empty List``` when no object was found will now return ```null```. I realize this may likely break existing workflows but it is in closer alignment with how Dynamo's OOTB Revit nodes are behaving.
+- Many Revit Actions nodes (i.e. nodes that alter elements in the model) now return booleans to indicate success/failure
 - CurtainPanel.HostPanel will now return the original panel if no host panel is found
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
-- Dimension.SetType now returns booleans to indicate success/failure
-- Document.AddLink now has an additional input for setting the path type (relative vs. absolute).
-- Document.LoadFamily now additionally reports success/failure
-- Element.ByID now additionally returns a boolean to indicate success/failure (in favour of the previous unmatchedElements output)
+- Document.AddLink now has an additional input for setting the path type (relative vs. absolute)
 - Element.ByID now supports retrieving elements from linked models
 - Element.Category+ now supports families as well
-- Element.Geometry+ now also returns the subcategories of geometry objects
-- Element.Geometry+ now returns inconvertible geometry objects as null
+- Element.Geometry+ now returns inconvertible geometry objects as null and also returns the subcategories of geometry objects
 - Element.Panels will now also report all panels hosted on a curtain systems and glazed roofs (previously: curtain walls only)
 - Floor.SlabShapeByPoints and Roof.SlabShapeByPoints no longer reset the slab shape. Use new Floor.ResetSlapShape and Roof.ResetSlapShape nodes instead.
 - List.RandomElements now has an (optional) seed input
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
-- Wall.Flip now additionally returns a boolean to indicate success/failure
 - Changed WallType.Function to FamilyType.Function - not limited to wall types any more
 
 ### Bug fixes:
