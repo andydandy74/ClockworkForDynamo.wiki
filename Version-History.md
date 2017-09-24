@@ -47,6 +47,7 @@
 - Element.Geometry+ now returns inconvertible geometry objects as null and also returns the subcategories of geometry objects
 - Element.Panels will now also report all panels hosted on a curtain systems and glazed roofs (previously: curtain walls only)
 - Floor.SlabShapeByPoints and Roof.SlabShapeByPoints no longer reset the slab shape. Use new Floor.ResetSlapShape and Roof.ResetSlapShape nodes instead.
+- Grid.Plane now returns null for curved grid lines
 - List.RandomElements now has an (optional) seed input
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
 - Changed WallType.Function to FamilyType.Function - not limited to wall types any more
