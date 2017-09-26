@@ -13,6 +13,7 @@
 - Category.Type
 - Date.CalendarWeek
 - DesignOption.IsPrimary
+- Document.ElementTypes
 - Document.PerformanceAdviserRules
 - Dynamo.Version
 - Element.SetSubCategory
