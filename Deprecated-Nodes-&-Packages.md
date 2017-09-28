@@ -9,7 +9,6 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **DimensionType.Style**: Use built-in node ```DimensionType.StyleType``` instead.
 - **Document.LinksAndImports**: Use built-in nodes ```Element Types``` (set to ```ImportInstance```) and ```All Elements of Type``` as well as Clockwork's ```ImportInstance.IsLinked``` instead.
 - **Element.ParameterIsReadOnly**: Use built-in nodes ```Parameter.ParameterByName``` and ```Parameter.IsReadOnly``` instead.
-- **Element.Type**: Use built-in node ```Element.ElementType``` instead.
 - **GlobalParameter.GetValue**: Use built-in node ```GlobalParameter.Value``` instead.
 - **List.RepeatItemsByLengths**: Use built-in node ```List.OfRepeatedItem``` instead with both inputs set to ```@L1```.
 - **List.SublistLengths**: Use built-in node ```List.Count``` with input set to ```@L2```.
