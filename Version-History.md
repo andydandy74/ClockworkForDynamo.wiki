@@ -40,6 +40,21 @@
 - Removed DesignScript from most nodes
 - Many Revit nodes that previously returned ```Empty List``` when no object was found will now return ```null```. I realize this may likely break existing workflows but it is in closer alignment with how Dynamo's OOTB Revit nodes are behaving.
 - Many Revit Actions nodes (i.e. nodes that alter elements in the model) now return booleans to indicate success/failure
+- The following nodes now have linked model support:
+    - All Elements of Family Type+
+    - All Families of Category
+    - All Family Types of Category
+    - Document.Default3DView
+    - Document.IsWorkshared
+    - Document.Phases
+    - Document.ProjectInfo
+    - Document.ProjectParameters
+    - Document.ProjectParametersByCategory
+    - Document.ProjectPosition
+    - Document.StartingView
+    - Document.Views
+    - Document.Worksets
+    - Element.ByID
 - CurtainPanel.HostPanel will now return the original panel if no host panel is found
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute)
