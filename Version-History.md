@@ -20,6 +20,7 @@
 - Family.HasRoomCalculationPoint
 - Family.HostingBehavior
 - File.Size
+- FillPatternElement.IsSolidFill
 - Floor.ResetSlapShape
 - Group.IsMirrored
 - GroupType.Groups
@@ -33,6 +34,8 @@
 - System.CPUs
 - System.Memory
 - System.Version
+- View.PermanentlyIsolateCategory
+- View.TemporarilyIsolateCategory
 
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
