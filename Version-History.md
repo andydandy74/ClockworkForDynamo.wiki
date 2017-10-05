@@ -64,7 +64,7 @@
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute)
 - Element.ByID now supports retrieving elements from linked models
-- Element.Category+ now supports families as well
+- Element.Category+ now supports families and graphics styles as well
 - Element.Geometry+ now returns inconvertible geometry objects as null and also returns the subcategories of geometry objects
 - Element.Panels will now also report all panels hosted on a curtain systems and glazed roofs (previously: curtain walls only)
 - Floor.SlabShapeByPoints and Roof.SlabShapeByPoints no longer reset the slab shape. Use new Floor.ResetSlapShape and Roof.ResetSlapShape nodes instead.
