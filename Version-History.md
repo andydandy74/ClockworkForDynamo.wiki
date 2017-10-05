@@ -10,6 +10,7 @@
 ### New nodes:
 - All Intersecting Elements Of Category By BoundingBox
 - BoundingBox.Properties
+- Category.Material
 - Category.Type
 - Date.CalendarWeek
 - DesignOption.IsPrimary
@@ -30,6 +31,7 @@
 - Roof.ResetSlabShape
 - ScopeIf+
 - String.BinaryFromBooleans
+- String.BinaryToBooleans
 - String.ReplaceIllegalRevitCharacters
 - System.CPUs
 - System.Memory
