@@ -5,7 +5,6 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **BoundingBox.ByElement**: Use built-in node ```Element.BoundingBox``` instead. If you need a Revit BoundingBox convert with Clockwork's ```RevitBoundingBox.FromDynamoBoundingBox```.
 - **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
 - **DetailLevel.Coarse**, **DetailLevel.Fine** & **DetailLevel.Medium**: Use built-in node ```Detail Level``` instead.
-- **DetailLine.FromCurve**: Use built-in node ```DetailCurve.ByCurve``` instead.
 - **DimensionType.Style**: Use built-in node ```DimensionType.StyleType``` instead.
 - **Document.LinksAndImports**: Use built-in nodes ```Element Types``` (set to ```ImportInstance```) and ```All Elements of Type``` as well as Clockwork's ```ImportInstance.IsLinked``` instead.
 - **Element.ParameterIsReadOnly**: Use built-in nodes ```Parameter.ParameterByName``` and ```Parameter.IsReadOnly``` instead.
@@ -14,6 +13,8 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **List.SublistLengths**: Use built-in node ```List.Count``` with input set to ```@L2```.
 - **List.SublistsContain**: Use built-in node ```List.ContainsItem``` with "list" input set to ```@L2```.
 - **RevisionCloud.FromCurves**: Use built-in node ```RevisionCloud.ByCurve``` instead.
+- **Room.IsPointInside**: Use built-in node ```Room.IsInsideRoom``` instead.
+- **Room.IsUnbounded**: Use new Clockwork node ```Room.State``` instead and check if return value equals "Not enclosed".
 - **TextElement.Text**: Use built-in node ```TextNote.Text``` instead.
 - **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
 - **View.IsViewTemplate**: Use built-in node ```View.IsViewTemplate``` instead.
