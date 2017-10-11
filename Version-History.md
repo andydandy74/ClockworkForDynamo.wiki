@@ -29,6 +29,7 @@
 - RevitLinkType.Reload
 - RevitLinkType.Unload
 - Roof.ResetSlabShape
+- Room.State
 - ScopeIf+
 - String.BinaryFromBooleans
 - String.BinaryToBooleans
