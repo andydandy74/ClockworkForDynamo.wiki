@@ -45,7 +45,7 @@
 - Altered many nodes to make use of List@Level functionality
 - Removed DesignScript from most nodes
 - Checked Revit 2018 API compatibility
-- Most Revit nodes that previously returned ```Empty List``` when no object was found will now return ```null```. I realize this may likely break existing workflows but it is in closer alignment with how Dynamo's OOTB Revit nodes are behaving.
+- Most Revit nodes that previously returned ```Empty List``` when no object was found will now return ```null```. I realize this may likely break existing workflows but it is in closer alignment with how Dynamo's OOTB Revit nodes behave.
 - Most Revit Create nodes (i.e. nodes that create new elements in the model) now return null for elements that could not be created
 - Most Revit Actions nodes (i.e. nodes that alter elements in the model) now return booleans to indicate success/failure
 - Nodes that require a Revit phase as an input will now default to the last phase in the project if no phase input is provided
