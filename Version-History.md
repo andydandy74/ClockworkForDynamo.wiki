@@ -68,6 +68,7 @@
 - CurtainPanel.HostPanel will now return the original panel if no host panel is found
 - CustomNode.Info now supports altered Dynamo 1.3 node definition structure
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute)
+- Document.ProjectParameters and Document.ProjectParametersByCategory will now also report how parameter values are treated for grouped elements
 - Element.ByID now supports retrieving elements from linked models
 - Element.Category+ now supports families and graphics styles as well
 - Element.Geometry+ now returns inconvertible geometry objects as null and also returns the subcategories of geometry objects
