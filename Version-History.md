@@ -76,6 +76,7 @@
 - Grid.Plane now returns null for curved grid lines
 - List.RandomElements now has an (optional) seed input
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
+- Room.Boundaries now also returns the (Revit) faces of room-bounding elements
 - Subcategory.ByName now works in project documents, too
 - Changed WallType.Function to FamilyType.Function - not limited to wall types any more
 
