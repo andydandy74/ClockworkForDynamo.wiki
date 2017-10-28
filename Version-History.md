@@ -26,6 +26,7 @@
 - Group.IsMirrored
 - GroupType.Groups
 - ImportInstance.IsLinked
+- PlanView.Underlay (re-added from previous package version)
 - RevitLinkType.Reload
 - RevitLinkType.Unload
 - Roof.ResetSlabShape
