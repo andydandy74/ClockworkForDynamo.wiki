@@ -42,6 +42,7 @@
 
 ### Changes:
 - Deprecated some nodes (more info [here](Deprecated-Nodes-&-Packages#clockwork-for-dynamo-1x))
+- Renamed and recategorized some nodes (see [node list](https://github.com/andydandy74/ClockworkForDynamo/raw/master/NodeList.xls) for details)
 - Altered many nodes to make use of List@Level functionality
 - Removed DesignScript from most nodes
 - Checked Revit 2018 API compatibility
