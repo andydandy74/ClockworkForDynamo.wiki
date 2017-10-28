@@ -76,12 +76,12 @@
 - Grid.Plane now returns null for curved grid lines
 - List.RandomElements now has an (optional) seed input
 - Math.RandomIntegerList now has (optional) inputs for minimum number and seed
-- Room.Boundaries now also returns the (Revit) faces of room-bounding elements
 - Subcategory.ByName now works in project documents, too
 - Changed WallType.Function to FamilyType.Function - not limited to wall types any more
 
 ### Bug fixes:
 - BoundingBox.ByElements will now correctly return a bounding box for each sublist of elements
+- Clipboard.SendTo will no longer crash Dynamo (and Revit) when handed an empty string
 - Document.ProjectParameters will now ignore categories not supported by Dynamo
 - List.AnyTrue and List.AnyFalse will now correctly report for empty lists or lists that contain other object types than booleans
 - Wall.Orientation will now return vectors correctly again
