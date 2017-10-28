@@ -6,7 +6,7 @@
 
 # Clockwork for Dynamo 1.x
 
-## 1.30.0 (not yet released)
+## 1.31.0 (not yet released)
 ### New nodes:
 - All Intersecting Elements Of Category By BoundingBox
 - BoundingBox.Properties
