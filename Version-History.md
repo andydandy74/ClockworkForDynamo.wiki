@@ -68,7 +68,7 @@
     - Element.ByID
 - Application.Version now also returns the full version number (e.g. 2018.1) in post-2017 Revit
 - CurtainPanel.HostPanel will now return the original panel if no host panel is found
-- CustomNode.Info now supports altered Dynamo 1.3 node definition structure and input descriptions
+- CustomNode.Info now supports input and output descriptions as well as the altered Dynamo 1.3 node definition structure
 - Document.AddLink now has an additional input for setting the path type (relative vs. absolute)
 - Document.ProjectParameters and Document.ProjectParametersByCategory will now also report how parameter values are treated for grouped elements
 - Element.Category+ now supports families and graphics styles as well
