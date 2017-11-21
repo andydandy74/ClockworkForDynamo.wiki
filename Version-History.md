@@ -6,6 +6,13 @@
 
 # Clockwork for Dynamo 1.x
 
+## 1.31.1 (not yet released)
+### Changes:
+- Element.Name+ will now return null if a name cannot be determined
+
+### Bug fixes:
+- System.Version will now also correctly report Windows versions past Windows 7
+
 ## 1.31.0
 ### New nodes:
 - All Intersecting Elements Of Category By BoundingBox
