@@ -9,6 +9,7 @@
 ## 1.31.1 (not yet released)
 ### Changes:
 - Element.Name+ will now return null if a name cannot be determined
+- Document.ProjectParameters will now also retrieve parameter groups, parameter types, unit types, visibility property and GUIDs (if the parameter is shared) of project parameters as well as the ParameterElement itself.
 
 ### Bug fixes:
 - System.Version will now also correctly report Windows versions past Windows 7
