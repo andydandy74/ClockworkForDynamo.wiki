@@ -13,6 +13,7 @@
 
 ### Bug fixes:
 - System.Version will now also correctly report Windows versions past Windows 7
+- Time.LapTime will now work correctly when sending large data sets through passthrough input
 
 ## 1.31.0
 ### New nodes:
