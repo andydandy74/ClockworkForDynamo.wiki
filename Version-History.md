@@ -7,6 +7,9 @@
 # Clockwork for Dynamo 1.x
 
 ## 1.31.1 (not yet released)
+### New nodes:
+- RevitFile.BasicFileInfo
+
 ### Changes:
 - Document.ProjectParameters will now also retrieve parameter groups, parameter types, unit types and GUIDs (if the parameter is shared) of project parameters. It will also return the ParameterElement itself as well as booleans to indicate wether the parameter is visible or an instance parameter.
 - Element.Name+ will now return null if a name cannot be determined. It now also returns the localized name for a number of data types (BuiltInParameters, BuiltInParameterGroups, DisplayUnitTypes, ParameterTypes, UnitSymbolTypes & UnitTypes).
