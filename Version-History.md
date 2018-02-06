@@ -16,6 +16,7 @@
 - Time.LapTime and Time.EvaluateLapTimes now use DateTime and TimeSpan data types instead of Double data type
 
 ### Bug fixes:
+- Clipboard.SendTo will no longer crash Dynamo (and Revit) when handed a null value
 - System.Version will now also correctly report Windows versions past Windows 7
 - Time.LapTime will now work correctly when sending large data sets through passthrough input
 
