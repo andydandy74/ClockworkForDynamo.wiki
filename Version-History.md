@@ -9,6 +9,7 @@
 ## 1.31.1 (not yet released)
 ### New nodes:
 - RevitFile.BasicFileInfo
+- Room.Finishes
 
 ### Changes:
 - Document.ProjectParameters will now also retrieve parameter groups, parameter types, unit types and GUIDs (if the parameter is shared) of project parameters. It will also return the ParameterElement itself as well as booleans to indicate wether the parameter is visible or an instance parameter.
