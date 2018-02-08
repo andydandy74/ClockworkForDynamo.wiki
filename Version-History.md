@@ -13,11 +13,13 @@
 
 ### Changes:
 - Document.ProjectParameters will now also retrieve parameter groups, parameter types, unit types and GUIDs (if the parameter is shared) of project parameters. It will also return the ParameterElement itself as well as booleans to indicate wether the parameter is visible or an instance parameter.
+- Document.SynchronizeWithCentral now has an additional boolean toggle to control whether the node should be run or not.
 - Element.Name+ will now return null if a name cannot be determined. It now also returns the localized name for a number of data types (BuiltInParameters, BuiltInParameterGroups, DisplayUnitTypes, ParameterTypes, UnitSymbolTypes & UnitTypes).
 - Room.Boundaries will now only return room-bounding elements that correspond to one of the room-bounding curves in plan view (i.e. walls, columns & room separation lines). Use the new Room.Finishes node to retrieve top and bottom room-bounding elements (i.e. floor slabs & ceilings).
 - Time.LapTime and Time.EvaluateLapTimes now use DateTime and TimeSpan data types instead of Double data type
 
 ### Bug fixes:
+- All Intersecting Elements Of Category By BoundingBox now handles null value gracefully
 - Clipboard.SendTo will no longer crash Dynamo (and Revit) when handed a null value
 - System.Version will now also correctly report Windows versions past Windows 7
 - Time.LapTime will now work correctly when sending large data sets through passthrough input
