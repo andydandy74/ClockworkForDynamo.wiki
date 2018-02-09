@@ -6,7 +6,7 @@
 
 # Clockwork for Dynamo 1.x
 
-## 1.31.1 (not yet released)
+## 1.31.1
 ### New nodes:
 - RevitFile.BasicFileInfo
 - Room.Finishes
