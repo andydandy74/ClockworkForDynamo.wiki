@@ -7,6 +7,10 @@
 # Clockwork for Dynamo 1.x
 
 ## 1.31.2 (Not yet released)
+### New nodes:
+- DateTime.IsEarlier
+- DateTime.IsLater
+
 ### Bug Fixes:
 - RevitFile.BasicFileInfo will now also run in Revit 2016
 
