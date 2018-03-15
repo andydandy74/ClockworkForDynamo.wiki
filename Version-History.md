@@ -11,8 +11,14 @@
 - DateTime.IsEarlier
 - DateTime.IsLater
 
+### Changes:
+- CustomNode.Info now also reports whether or not a node is visible in the node library
+- Dimension.AssociatedFamilyParameter now returns Null when no associated family parameter is found
+- Document.ProjectParametersBycategory now has the same outputs as Document.ProjectParameters 
+
 ### Bug Fixes:
 - RevitFile.BasicFileInfo will now also run in Revit 2016
+- All Intersecting Elements of Category By BoundingBox is now properly restricted to 3D views
 
 ## 1.31.1
 ### New nodes:
