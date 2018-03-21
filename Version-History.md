@@ -10,6 +10,7 @@
 ### New nodes:
 - DateTime.IsEarlier
 - DateTime.IsLater
+- Material.Assets
 
 ### Changes:
 - CustomNode.Info now also reports whether or not a node is visible in the node library
