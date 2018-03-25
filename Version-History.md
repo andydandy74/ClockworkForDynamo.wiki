@@ -16,6 +16,7 @@
 - CustomNode.Info now also reports whether or not a node is visible in the node library
 - Dimension.AssociatedFamilyParameter now returns Null when no associated family parameter is found
 - Document.ProjectParametersBycategory now has the same outputs as Document.ProjectParameters
+- Element.SetWorkset is now compatible with worksets retrieved by archi-lab nodes
 - SpotElevation.ByPoint (fka SpotElevation.ByFloorPlanAndPoint) now accepts any view (may not work for all view types, though)
 
 ### Bug Fixes:
