@@ -17,6 +17,7 @@
 - Dimension.AssociatedFamilyParameter now returns Null when no associated family parameter is found
 - Document.ProjectParametersBycategory now has the same outputs as Document.ProjectParameters
 - Element.SetWorkset is now compatible with worksets retrieved by archi-lab nodes
+- Level.Views now uses a new API method to determine the associated plan view in Revit 2018 and later
 - RevitLinkType.Reload now has an option to specify a new path for the linked model
 - SpotElevation.ByPoint (fka SpotElevation.ByFloorPlanAndPoint) now accepts any view (may not work for all view types, though)
 
