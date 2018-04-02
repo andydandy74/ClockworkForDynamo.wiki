@@ -11,6 +11,7 @@
 - DateTime.IsEarlier
 - DateTime.IsLater
 - Material.Assets
+- String.StartsWithRegularExpression
 
 ### Changes:
 - CustomNode.Info now also reports whether or not a node is visible in the node library
@@ -20,6 +21,7 @@
 - Level.Views now uses a new API method to determine the associated plan view in Revit 2018 and later
 - RevitLinkType.Reload now has an option to specify a new path for the linked model
 - SpotElevation.ByPoint (fka SpotElevation.ByFloorPlanAndPoint) now accepts any view (may not work for all view types, though)
+- String.MatchRegularExpression has been renamed to String.ContainsRegularExpression in order to differentiate itself clearly from the new String.StartsWithRegularExpression node
 
 ### Bug Fixes:
 - RevitFile.BasicFileInfo will now also run in Revit 2016
