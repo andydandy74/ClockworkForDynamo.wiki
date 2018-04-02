@@ -12,6 +12,8 @@
 - DateTime.IsLater
 - Material.Assets
 - String.StartsWithRegularExpression
+- View.DependentViews
+- View.PrimaryView
 
 ### Changes:
 - All Intersecting Elements of Category By Vector now has an additional output that returns the first intersecting item
