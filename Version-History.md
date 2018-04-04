@@ -16,10 +16,12 @@
 - View.PrimaryView
 
 ### Changes:
+- Several nodes were re-coded and optimized for performance
 - All Intersecting Elements of Category By Vector now has an additional output that returns the first intersecting item
 - CustomNode.Info now also reports whether or not a node is visible in the node library
 - Dimension.AssociatedFamilyParameter now returns Null when no associated family parameter is found
 - Document.ProjectParametersBycategory now has the same outputs as Document.ProjectParameters
+- Element.Panels will now return embedded walls
 - Element.SetWorkset is now compatible with worksets retrieved by archi-lab nodes
 - Level.Views now uses a new API method to determine the associated plan view in Revit 2018 and later
 - RevitLinkType.Reload now has an option to specify a new path for the linked model
