@@ -11,6 +11,7 @@
 - DateTime.IsEarlier
 - DateTime.IsLater
 - Material.Assets
+- String.ReplaceMultiple
 - String.StartsWithRegularExpression
 - View.DependentViews
 - View.PrimaryView
