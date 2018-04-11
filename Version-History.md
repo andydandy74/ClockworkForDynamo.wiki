@@ -22,6 +22,7 @@
 - CustomNode.Info now also reports whether or not a node is visible in the node library
 - Dimension.AssociatedFamilyParameter now returns Null when no associated family parameter is found
 - Document.ProjectParametersBycategory now has the same outputs as Document.ProjectParameters
+- Element.Category+ will now also return the parent category of a subcategory
 - Element.Panels will now return embedded walls
 - Element.SetWorkset is now compatible with worksets retrieved by archi-lab nodes
 - Level.Views now uses a new API method to determine the associated plan view in Revit 2018 and later
