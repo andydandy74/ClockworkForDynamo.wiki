@@ -1,5 +1,9 @@
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
+## Clockwork for Dynamo 2.x
+The following nodes will be deprecated in Clockwork for Dynamo 2.x:
+- **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
+
 ## Clockwork for Dynamo 1.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or not migrated from the previous package version at all:
 - **BoundingBox.ByElement**: Use built-in node ```Element.BoundingBox``` instead. If you need a Revit BoundingBox convert with Clockwork's ```RevitBoundingBox.FromDynamoBoundingBox```.
