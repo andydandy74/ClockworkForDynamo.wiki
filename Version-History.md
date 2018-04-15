@@ -26,6 +26,7 @@
 - Element.Panels will now return embedded walls
 - Element.SetWorkset is now compatible with worksets retrieved by archi-lab nodes
 - Element.Workset now works for elements from linked models as well
+- Family.HostingBehavior will now return Null instaed of an empty string in cases where no hosting behaviour is set
 - Level.Views now uses a new API method to determine the associated plan view in Revit 2018 and later
 - RevitLinkType.Reload now has an option to specify a new path for the linked model
 - SpotElevation.ByPoint (fka SpotElevation.ByFloorPlanAndPoint) now accepts any view (may not work for all view types, though)
