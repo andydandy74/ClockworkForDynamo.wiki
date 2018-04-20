@@ -13,6 +13,8 @@
 - Material.Assets
 - String.ReplaceMultiple
 - String.StartsWithRegularExpression
+- System.MachineName
+- System.UserName
 - View.DependentViews
 - View.PrimaryView
 
