@@ -4,6 +4,14 @@
 - [Clockwork for Dynamo 0.7.x](#clockwork-for-dynamo-07x)
 - [Clockwork for Dynamo 0.6.3](#clockwork-for-dynamo-063)
 
+# Clockwork for Dynamo 2.x
+
+## 2.0.0 (Not yet released)
+
+### Changes:
+- Recategorized all nodes to reflect Dynamo's new library structure
+- Deprecated some nodes that are now available OOTB
+
 # Clockwork for Dynamo 1.x
 
 ## 1.31.2 (Not yet released)
