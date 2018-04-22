@@ -28,7 +28,7 @@
 - View.PrimaryView
 
 ### Changes:
-- Several nodes were re-coded and optimized for performance
+- SMany nodes were re-coded and optimized for performance
 - All Family Types of Category now also works for system families
 - All Intersecting Elements of Category By Vector now has an additional output that returns the first intersecting item
 - CustomNode.Info now also reports whether or not a node is visible in the node library
