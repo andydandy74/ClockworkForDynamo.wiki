@@ -28,7 +28,7 @@
 - View.PrimaryView
 
 ### Changes:
-- SMany nodes were re-coded and optimized for performance
+- Many nodes were re-coded and optimized for performance
 - All Family Types of Category now also works for system families
 - All Intersecting Elements of Category By Vector now has an additional output that returns the first intersecting item
 - CustomNode.Info now also reports whether or not a node is visible in the node library
@@ -42,14 +42,14 @@
 - Floor.SlabShapeByPoints and Roof.SlabShapeByPoint can now process multiple floors/roofs
 - Level.Views now uses a new API method to determine the associated plan view in Revit 2018 and later
 - RevitLinkType.Reload now has an option to specify a new path for the linked model
-- Roof.Kind will now correctly evaluate face-based roofs and in-place roofs as well
 - SpotElevation.ByPoint (fka SpotElevation.ByFloorPlanAndPoint) now accepts any view (may not work for all view types, though)
 - String.MatchRegularExpression has been renamed to String.ContainsRegularExpression in order to differentiate itself clearly from the new String.StartsWithRegularExpression node
 - View.Duplicate, View.DuplicateAsDependent and View.DuplicateWithDetailing now all have name inputs
 
 ### Bug Fixes:
-- RevitFile.BasicFileInfo will now also run in Revit 2016
 - All Intersecting Elements of Category By BoundingBox is now properly restricted to 3D views
+- RevitFile.BasicFileInfo will now also run in Revit 2016
+- Roof.Kind will now correctly evaluate face-based roofs and in-place roofs as well
 
 ## 1.31.1
 ### New nodes:
