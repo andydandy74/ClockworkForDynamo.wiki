@@ -41,6 +41,7 @@
 - Family.HostingBehavior will now return Null instead of an empty string in cases where no hosting behaviour is set
 - Level.Views now uses a new API method to determine the associated plan view in Revit 2018 and later
 - RevitLinkType.Reload now has an option to specify a new path for the linked model
+- Roof.Kind will now correctly evaluate face-based roofs and in-place roofs as well
 - SpotElevation.ByPoint (fka SpotElevation.ByFloorPlanAndPoint) now accepts any view (may not work for all view types, though)
 - String.MatchRegularExpression has been renamed to String.ContainsRegularExpression in order to differentiate itself clearly from the new String.StartsWithRegularExpression node
 - View.Duplicate, View.DuplicateAsDependent and View.DuplicateWithDetailing now all have name inputs
