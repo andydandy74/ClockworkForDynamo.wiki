@@ -17,6 +17,7 @@
 
 ## 1.31.2 (Not yet released)
 ### New nodes:
+- CurtainPanel.IsPhantomPanel
 - DateTime.IsEarlier
 - DateTime.IsLater
 - Material.Assets
