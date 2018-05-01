@@ -30,7 +30,6 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **TextElement.Text**: Use built-in node ```TextNote.Text``` instead.
 - **TextNote.ByStringAndPosition**: Use built-in node ```TextNote.ByLocation``` instead.
 - **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
-- **View.IsViewTemplate**: Use built-in node ```View.IsViewTemplate``` instead.
 - **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
 - **WallLocationLine.CoreCenterline**, **WallLocationLine.CoreExterior**, **WallLocationLine.CoreInterior**, **WallLocationLine.FinishFaceExterior**, **WallLocationLine.FinishFaceInterior** & **WallLocationLine.WallCenterline**: Use built-in node ```Wall Location``` instead.
 
