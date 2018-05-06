@@ -15,7 +15,7 @@
 
 # Clockwork for Dynamo 1.x
 
-## 1.31.2 (Not yet released)
+## 1.31.2
 ### New nodes:
 - CurtainPanel.IsPhantomPanel
 - DateTime.IsEarlier
