@@ -34,7 +34,7 @@
 - All Intersecting Elements of Category By Vector now has an additional output that returns the first intersecting item
 - CustomNode.Info now also reports whether or not a node is visible in the node library
 - Dimension.AssociatedFamilyParameter now returns Null when no associated family parameter is found
-- Document.ProjectParametersBycategory now has the same outputs as Document.ProjectParameters
+- Document.ProjectParametersByCategory now has the same outputs as Document.ProjectParameters
 - Element.Category+ will now also return the parent category of a subcategory
 - Element.Panels will now return embedded walls
 - Element.SetWorkset is now compatible with worksets retrieved by archi-lab nodes
