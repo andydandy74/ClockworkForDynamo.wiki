@@ -9,7 +9,7 @@
 
 ## 2.0.0 (Not yet released)
 ### Changes:
-- Recategorized all nodes to reflect Dynamo's new library structure
+- Recategorized and renamed many nodes to reflect Dynamo's new library structure
 - Deprecated some nodes that are now available OOTB
 
 # Clockwork for Dynamo 1.x
