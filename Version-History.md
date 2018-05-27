@@ -12,9 +12,6 @@
 - Recategorized all nodes to reflect Dynamo's new library structure
 - Deprecated some nodes that are now available OOTB
 
-### Bug fixes:
-- Element.Category+ now returns null for unsupported categories
-
 # Clockwork for Dynamo 1.x
 
 ## 1.31.3 (not yet released)
