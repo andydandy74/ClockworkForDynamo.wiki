@@ -10,7 +10,7 @@ Over time, some of the functionality developed for the Clockwork package has bec
 ## Clockwork for Dynamo 2.x
 The following nodes will be deprecated in Clockwork for Dynamo 2.x:
 - **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
-- **Element.IsOfCategory**: Use ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.
+- **Element.IsOfCategory**: Use Clockwork's ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.
 - **Material.Properties**: Use built-in nodes ```Material.Color```, ```Material.MaterialClass```, ```Material.Shininess```, ```Material.Smoothness``` & ```Material.Transparency``` instead.
 
 ## Clockwork for Dynamo 1.x
@@ -21,6 +21,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **DimensionType.Style**: Use built-in node ```DimensionType.StyleType``` instead.
 - **Document.LinksAndImports**: Use built-in nodes ```Element Types``` (set to ```ImportInstance```) and ```All Elements of Type``` as well as Clockwork's ```ImportInstance.IsLinked``` instead.
 - **Element.ParameterIsReadOnly**: Use built-in nodes ```Parameter.ParameterByName``` and ```Parameter.IsReadOnly``` instead.
+- **Elements.GroupByHost**: Use Clockwork's ```Element.Host+```and built-in node ```List.GroupByKey``` instead.
 - **GlobalParameter.GetValue**: Use built-in node ```GlobalParameter.Value``` instead.
 - **List.RepeatItemsByLengths**: Use built-in node ```List.OfRepeatedItem``` instead with both inputs set to ```@L1```.
 - **List.SublistLengths**: Use built-in node ```List.Count``` with input set to ```@L2```.
