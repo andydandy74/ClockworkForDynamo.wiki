@@ -10,6 +10,7 @@ Over time, some of the functionality developed for the Clockwork package has bec
 ## Clockwork for Dynamo 2.x
 The following nodes will be deprecated in Clockwork for Dynamo 2.x:
 - **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
+- **Element.IsOfCategory**: Use ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.
 - **Material.Properties**: Use built-in nodes ```Material.Color```, ```Material.MaterialClass```, ```Material.Shininess```, ```Material.Smoothness``` & ```Material.Transparency``` instead.
 
 ## Clockwork for Dynamo 1.x
