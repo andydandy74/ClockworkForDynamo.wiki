@@ -8,12 +8,18 @@
 # Clockwork for Dynamo 2.x
 
 ## 2.0.0 (Not yet released)
-
 ### Changes:
 - Recategorized all nodes to reflect Dynamo's new library structure
 - Deprecated some nodes that are now available OOTB
 
+### Bug fixes:
+- Element.Category+ now returns null for unsupported categories
+
 # Clockwork for Dynamo 1.x
+
+## 1.31.3 (not yet released)
+### Bug fixes:
+- Element.Category+ now returns null for unsupported categories
 
 ## 1.31.2
 ### New nodes:
