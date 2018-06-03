@@ -22,6 +22,7 @@
 - Deprecated Elements.GroupByHost
 
 ### Bug fixes:
+- Document.SynchronizeWithCentral now returns false (instead of null) if document cannot be synchronized
 - Element.Category+ now returns null for unsupported categories
 
 ## 1.31.2
