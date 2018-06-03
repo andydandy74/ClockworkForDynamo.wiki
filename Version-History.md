@@ -7,8 +7,9 @@
 
 # Clockwork for Dynamo 2.x
 
-## 2.0.0 (Not yet released)
+## 2.1.0 (Not yet released)
 ### Changes:
+- Migrated all nodes from Clockwork v1.31.3
 - Recategorized and renamed many nodes to reflect Dynamo's new library structure
 - Deprecated some nodes that are now available OOTB
 
