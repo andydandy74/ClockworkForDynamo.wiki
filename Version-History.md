@@ -15,7 +15,7 @@
 
 # Clockwork for Dynamo 1.x
 
-## 1.31.3 (not yet released)
+## 1.32.0 (not yet released)
 ### New nodes:
 - Paneling.TriangularFlatMirrored (late migration from 0.9.x package version)
 
