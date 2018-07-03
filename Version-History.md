@@ -26,6 +26,7 @@
 - Document.SynchronizeWithCentral now returns false (instead of null) if document cannot be synchronized
 - Element.Category+ now returns null for unsupported categories
 - Element.Level now returns floor plan levels again
+- List.ReplaceItemAtIndex+ will now return the original list instead of null when handed an empty list of indices
 
 ## 1.31.2
 ### New nodes:
