@@ -21,6 +21,7 @@
 
 ### Changes:
 - Deprecated Elements.GroupByHost
+- List.MatchWithKeyValues now returns null for mismatches
 
 ### Bug fixes:
 - Document.SynchronizeWithCentral now returns false (instead of null) if document cannot be synchronized
@@ -31,6 +32,7 @@
 - FamilyParameter.Properties now correctly returns the list of parameter names in formulas
 - List.ReplaceItemAtIndex+ will now return the original list instead of null when handed an empty list of indices
 - Room.Doors & Room.Windows will now report doors and windows respectively in all Revit versions
+- Switch now returns values correctly again
 
 ## 1.31.2
 ### New nodes:
