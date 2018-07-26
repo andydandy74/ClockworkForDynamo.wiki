@@ -24,6 +24,7 @@
 
 ### Bug fixes:
 - Document.SynchronizeWithCentral now returns false (instead of null) if document cannot be synchronized
+- Door.Rooms / Window.Rooms now returns null for each door / window not existing in a given phase
 - Element.Category+ now returns null for unsupported categories
 - Element.Level now returns floor plan levels again
 - FamilyParameter.Properties now correctly returns the list of parameter names in formulas
