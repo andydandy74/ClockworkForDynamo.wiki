@@ -12,6 +12,7 @@
 - Migrated all nodes from Clockwork v1.31.3
 - Recategorized and renamed many nodes to reflect Dynamo's new library structure
 - Deprecated some nodes that are now available OOTB
+- CustomNode.Info now parses new JSON-based 2.x nodes as well
 
 # Clockwork for Dynamo 1.x
 
