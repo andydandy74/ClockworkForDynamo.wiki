@@ -18,6 +18,7 @@
 ## 1.32.0 (not yet released)
 ### New nodes:
 - Paneling.TriangularFlatMirrored (late migration from 0.9.x package version)
+- TextElement.Text (undeprecated - OOTB node does not work for ModelText)
 
 ### Changes:
 - Deprecated Elements.GroupByHost
