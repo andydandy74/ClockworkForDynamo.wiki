@@ -27,6 +27,7 @@
 - Door.Rooms / Window.Rooms now returns null for each door / window not existing in a given phase
 - Element.Category+ now returns null for unsupported categories
 - Element.Level now returns floor plan levels again
+- Element.Panels now correctly returns empty lists for walls not containing curtain panels
 - FamilyParameter.Properties now correctly returns the list of parameter names in formulas
 - List.ReplaceItemAtIndex+ will now return the original list instead of null when handed an empty list of indices
 - Room.Doors & Room.Windows will now report doors and windows respectively in all Revit versions
