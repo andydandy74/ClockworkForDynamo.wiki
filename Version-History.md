@@ -29,6 +29,7 @@
 - Element.Level now returns floor plan levels again
 - FamilyParameter.Properties now correctly returns the list of parameter names in formulas
 - List.ReplaceItemAtIndex+ will now return the original list instead of null when handed an empty list of indices
+- Room.Doors & Room.Windows will now report doors and windows respectively in all Revit versions
 
 ## 1.31.2
 ### New nodes:
