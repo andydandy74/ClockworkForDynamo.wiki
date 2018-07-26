@@ -30,7 +30,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **Room.IsPointInside**: Use built-in node ```Room.IsInsideRoom``` instead.
 - **Room.IsUnbounded**: Use new Clockwork node ```Room.State``` instead and check if return value equals "Not enclosed".
 - **TextAlignFlags.Bottom**, **TextAlignFlags.Center**, **TextAlignFlags.Left**, **TextAlignFlags.Middle**, **TextAlignFlags.Right** & **TextAlignFlags.Top**: Use built-in nodes ```Select Horizontal Text Alignment``` && ```Select Vertical Text Alignment```instead.
-- **TextElement.Text**: Use built-in node ```TextNote.Text``` instead.
+- ~~**TextElement.Text**: Use built-in node ```TextNote.Text``` instead.~~
 - **TextNote.ByStringAndPosition**: Use built-in node ```TextNote.ByLocation``` instead.
 - **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
 - **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
