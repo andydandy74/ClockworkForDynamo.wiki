@@ -37,6 +37,7 @@
 - List.ReplaceItemAtIndex+ will now return the original list instead of null when handed an empty list of indices
 - Room.Doors & Room.Windows will now report doors and windows respectively in all Revit versions
 - Switch now returns values correctly again
+- Wall.Orientation now reports the correct orientation for flipped walls as well
 
 ## 1.31.2
 ### New nodes:
