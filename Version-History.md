@@ -9,7 +9,7 @@
 
 ## 2.1.0 (Not yet released)
 ### Changes:
-- Migrated all nodes from Clockwork v1.31.3
+- Migrated all nodes from Clockwork v1.32.0
 - Recategorized and renamed many nodes to reflect Dynamo's new library structure
 - Deprecated some nodes that are now available OOTB
 - CustomNode.Info now parses new JSON-based 2.x nodes as well
@@ -23,6 +23,7 @@
 - TextElement.Text (undeprecated - OOTB node does not work for ModelText)
 
 ### Changes:
+- Updated descriptions of many of the Plus nodes to better reflect how they differ from their OOTB counterparts
 - Deprecated Elements.GroupByHost
 - List.MatchWithKeyValues now returns null for mismatches
 
