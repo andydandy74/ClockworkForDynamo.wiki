@@ -7,7 +7,7 @@
 
 # Clockwork for Dynamo 2.x
 
-## 2.1.0 (Not yet released)
+## 2.1.0
 ### Changes:
 - Migrated all nodes from Clockwork v1.32.0
 - Recategorized and renamed many nodes to reflect Dynamo's new library structure
@@ -16,7 +16,7 @@
 
 # Clockwork for Dynamo 1.x
 
-## 1.32.0 (not yet released)
+## 1.32.0
 ### New nodes:
 - Paneling.TriangularFlatMirrored (late migration from 0.9.x package version)
 - Plane.IsCoplanarWithPlane
