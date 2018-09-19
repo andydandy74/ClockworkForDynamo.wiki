@@ -16,6 +16,12 @@
 
 # Clockwork for Dynamo 1.x
 
+## 1.33.0 (not yet published)
+### Changes:
+- Element.Name+ now also returns names of family parameters
+### Bug fixes:
+- Element.Category+ will no longer fail when processing null values
+
 ## 1.32.0
 ### New nodes:
 - Paneling.TriangularFlatMirrored (late migration from 0.9.x package version)
