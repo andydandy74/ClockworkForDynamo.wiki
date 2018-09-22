@@ -17,6 +17,8 @@
 # Clockwork for Dynamo 1.x
 
 ## 1.33.0 (not yet published)
+### New nodes:
+- SharedParameterFile.Parse
 ### Changes:
 - Element.Name+ now also returns names of family parameters
 ### Bug fixes:
