@@ -23,6 +23,7 @@
 - Element.Name+ now also returns names of family parameters
 ### Bug fixes:
 - Element.Category+ will no longer fail when processing null values
+- View.ViewTemplate will no longer fail when processing null values or non-views
 
 ## 1.32.0
 ### New nodes:
