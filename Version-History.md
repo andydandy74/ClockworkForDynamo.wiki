@@ -20,6 +20,7 @@
 ### New nodes:
 - SharedParameterFile.Parse
 ### Changes:
+- Element.Category+ now also returns the category of a family document
 - Element.Name+ now also returns names of family parameters
 ### Bug fixes:
 - Element.Category+ will no longer fail when processing null values
