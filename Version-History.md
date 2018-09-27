@@ -8,7 +8,7 @@
 # Clockwork for Dynamo 2.x
 
 ## 2.1.1 (not yet published)
-See [#1330-not-yet-published](1.33.0)
+See [1.33.0](#1330-not-yet-published)
 
 ## 2.1.0
 ### Changes:
