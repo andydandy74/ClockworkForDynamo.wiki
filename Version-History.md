@@ -18,6 +18,7 @@
 
 ## 1.33.0 (not yet published)
 ### New nodes:
+- ElevationMarker.Views
 - SharedParameterFile.Parse
 ### Changes:
 - Element.Category+ now also returns the category of a family document
