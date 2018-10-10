@@ -21,11 +21,13 @@ See [1.33.0](#1330-not-yet-published)
 
 ## 1.33.0 (not yet published)
 ### New nodes:
+- Dimension.ReferencedElements
 - ElevationMarker.Views
 - SharedParameterFile.Parse
 ### Changes:
 - Element.Category+ now also returns the category of the currently opened family document
 - Element.Name+ now also returns names of family parameters
+- Element.Level now also supports stairs and extruded roofs
 ### Bug fixes:
 - Element.Category+ will no longer fail when processing null values
 - View.ViewTemplate will no longer fail when processing null values or non-views
