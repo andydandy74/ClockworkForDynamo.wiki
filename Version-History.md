@@ -25,6 +25,7 @@ See [1.33.0](#1330-not-yet-published)
 - ElevationMarker.Views
 - SharedParameterFile.Parse
 ### Changes:
+- All Intersecting Elements Of Category By Vector now performs a lot faster and uses a temporarily generated view to perform its query
 - Element.Category+ now also returns the category of the currently opened family document
 - Element.Name+ now also returns names of family parameters
 - Element.Level now also supports stairs, stair runs, stair landings and extruded roofs
