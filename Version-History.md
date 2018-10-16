@@ -29,7 +29,6 @@ See [1.33.0](#1330-not-yet-published)
 - Element.Category+ now also returns the category of the currently opened family document
 - Element.Name+ now also returns names of family parameters
 - Element.Level now also supports stairs, stair runs, stair landings and extruded roofs
-- FamilyInstance.SuperComponent now also supports stair runs and landings
 ### Bug fixes:
 - Element.Category+ will no longer fail when processing null values
 - View.ViewTemplate will no longer fail when processing null values or non-views
