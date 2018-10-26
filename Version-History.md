@@ -23,6 +23,8 @@ See [1.33.0](#1330-not-yet-published)
 ### New nodes:
 - Dimension.ReferencedElements
 - ElevationMarker.Views
+- FamilyParameter.MakeInstance
+- FamilyParameter.MakeType
 - SharedParameterFile.Parse
 ### Changes:
 - All Intersecting Elements Of Category By Vector now performs a lot faster and uses a temporarily generated view to perform its query
