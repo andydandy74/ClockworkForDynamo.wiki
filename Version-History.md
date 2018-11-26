@@ -21,6 +21,7 @@ See [1.33.0](#1330-not-yet-published)
 
 ## 1.33.0 (not yet published)
 ### New nodes:
+- Array.GroupType
 - Dimension.ReferencedElements
 - ElevationMarker.Views
 - FamilyParameter.MakeInstance
