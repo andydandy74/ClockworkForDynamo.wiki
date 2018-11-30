@@ -9,6 +9,7 @@
 
 ## 2.1.1 (not yet published)
 See [1.33.0](#1330-not-yet-published)
+- Fixed an issue that would prevent a number of Clockwork nodes with category inputs from working when archi-lab.net is also installed
 
 ## 2.1.0
 ### Changes:
