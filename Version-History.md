@@ -22,6 +22,7 @@ See [1.33.0](#1330-not-yet-published)
 
 ## 1.33.0 (not yet published)
 ### New nodes:
+- AngularDimension.ByElements
 - Array.GroupType
 - Dimension.ReferencedElements
 - ElevationMarker.Views
