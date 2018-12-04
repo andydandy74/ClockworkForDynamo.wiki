@@ -24,6 +24,7 @@ See [1.33.0](#1330-not-yet-published)
 ### New nodes:
 - AngularDimension.ByElements
 - Array.GroupType
+- Document.UnitTypes
 - Dimension.ReferencedElements
 - ElevationMarker.Views
 - FamilyParameter.MakeInstance
