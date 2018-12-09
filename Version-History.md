@@ -30,6 +30,7 @@ See [1.33.0](#1330-not-yet-published)
 - FamilyParameter.MakeInstance
 - FamilyParameter.MakeType
 - SharedParameterFile.Parse
+- SpotCoordinate.ByPoint
 ### Changes:
 - All Intersecting Elements Of Category By Vector now performs a lot faster and uses a temporarily generated view to perform its query
 - Element.Category+ now also returns the category of the currently opened family document
