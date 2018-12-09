@@ -22,10 +22,10 @@ See [1.33.0](#1330-not-yet-published)
 
 ## 1.33.0 (not yet published)
 ### New nodes:
+- AngularDimension.ByElements
 - Array.GroupType
-- Document.UnitTypes
-- Dimension.AngularByElements
 - Dimension.ReferencedElements
+- Document.UnitTypes
 - ElevationMarker.Views
 - FamilyParameter.MakeInstance
 - FamilyParameter.MakeType
