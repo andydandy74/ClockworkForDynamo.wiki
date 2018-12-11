@@ -34,7 +34,7 @@ See [1.33.0](#1330-not-yet-published)
 ### Changes:
 - All Intersecting Elements Of Category By Vector now performs a lot faster and uses a temporarily generated view to perform its query
 - Element.Category+ now also returns the category of the currently opened family document
-- Element.Location+ now has two additional outputs: HasMultipleCurves (boolean) and MultipleCurves (lists of curves). It will no longer return endpoints for elements with multiple curves. Additionally, the node now supports these additional object types:
+- Element.Location+ now has two additional outputs: "hasMultipleCurves" (boolean) and "multipleCurves" (lists of curves). The existing outputs "curves", "curveEndpoints" and "isCurve" will no longer output curves, points and True respectively for elements with multiple location curves (e.g. floor slabs). Additionally, the node now supports these additional object types:
    - Curtain grid lines
    - Dimensions
    - Grids
