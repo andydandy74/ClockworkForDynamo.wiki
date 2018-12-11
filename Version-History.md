@@ -34,6 +34,13 @@ See [1.33.0](#1330-not-yet-published)
 ### Changes:
 - All Intersecting Elements Of Category By Vector now performs a lot faster and uses a temporarily generated view to perform its query
 - Element.Category+ now also returns the category of the currently opened family document
+- Element.Location+ now has two additional outputs: HasMultipleCurves (boolean) and MultipleCurves (lists of curves). It will no longer return endpoints for elements with multiple curves. Additionally, the node now supports these additional object types:
+   - Curtain grid lines
+   - Dimensions
+   - Grids
+   - Openings (currently only non-rectangular ones, though)
+   - Railings
+   - Top rails
 - Element.Name+ now also returns names of family parameters
 - Element.Level now also supports stairs, stair runs, stair landings and extruded roofs
 - UnitType.DisplayUnitType now also supports native Revit unit types (previously only Dynamo unit types)
