@@ -34,7 +34,7 @@ See [1.33.0](#1330-not-yet-published)
 - SpotCoordinate.ByPoint
 ### Changes:
 - All Intersecting Elements Of Category By Vector now performs a lot faster and uses a temporarily generated view to perform its query
-- Document.ElementTypes now shows all element types that are available in the OOTB dropdown node "Element Types"
+- Document.ElementTypes now shows all element types that are available in the OOTB dropdown node "Element Types". It also has a second output for the type names now.
 - Element.Category+ now also returns the category of the currently opened family document
 - Element.Location+ now has two additional outputs: "hasMultipleCurves" (boolean) and "multipleCurves" (lists of curves). The existing outputs "curves", "curveEndpoints" and "isCurve" will no longer output curves, points and True respectively for elements with multiple location curves (e.g. floor slabs). Additionally, the node now supports these additional object types:
    - Curtain grid lines
