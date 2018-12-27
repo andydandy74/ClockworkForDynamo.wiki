@@ -7,8 +7,10 @@
 
 # Clockwork for Dynamo 2.x
 
-## 2.1.1 (not yet published)
-See [1.33.0](#1330-not-yet-published)
+## 2.1.1 
+(not yet published)
+
+See [1.33.0](#1330)
 - Fixed an issue that would prevent a number of Clockwork nodes with category inputs from working when archi-lab.net is also installed
 
 ## 2.1.0
@@ -20,7 +22,8 @@ See [1.33.0](#1330-not-yet-published)
 
 # Clockwork for Dynamo 1.x
 
-## 1.33.0 (not yet published)
+## 1.33.0
+(not yet published)
 ### New nodes:
 - AngularDimension.ByElements
 - Array.GroupType
@@ -46,6 +49,7 @@ See [1.33.0](#1330-not-yet-published)
    - Top rails
 - Element.Name+ now also returns names of family parameters
 - Element.Level now also supports stairs, stair runs, stair landings and extruded roofs
+- Element.SetName now also supports renaming of family parameters (while in a family document)
 - UnitType.DisplayUnitType now also supports native Revit unit types (previously only Dynamo unit types)
 ### Bug fixes:
 - Element.Category+ will no longer fail when processing null values
