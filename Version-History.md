@@ -51,6 +51,8 @@ See [1.33.0](#1330)
 - Element.Name+ now also returns names of family parameters
 - Element.Level now also supports stairs, stair runs, stair landings and extruded roofs
 - Element.SetName now also supports renaming of family parameters (while in a family document)
+- FamilyInstance.SubComponents was renamed to Element.SubComponents because it now also supports beam systems, stairs and railings.
+- FamilyInstance.SuperComponent was renamed to Element.SuperComponent because it now also supports handrails and stair components.
 - UnitType.DisplayUnitType now also supports native Revit unit types (previously only Dynamo unit types)
 ### Bug fixes:
 - Element.Category+ will no longer fail when processing null values
