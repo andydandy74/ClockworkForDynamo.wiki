@@ -48,12 +48,15 @@ See [1.33.0](#1330)
    - Openings (currently only non-rectangular ones, though)
    - Railings
    - Top rails
+   - Stair landings
+   - Stair runs
 - Element.Name+ now also returns names of family parameters
 - Element.Level now also supports stairs, stair runs, stair landings and extruded roofs
 - Element.SetName now also supports renaming of family parameters (while in a family document)
 - FamilyInstance.SubComponents was renamed to Element.SubComponents because it now also supports beam systems, stairs and railings.
-- FamilyInstance.SuperComponent was renamed to Element.SuperComponent because it now also supports beams in beam systems, stair components and handrails.
+- FamilyInstance.SuperComponent was renamed to Element.SuperComponent because it now also supports beams in beam systems, stair components, hand rails and top rails.
 - UnitType.DisplayUnitType now also supports native Revit unit types (previously only Dynamo unit types)
+- Wall.Flip now reports success/failure as a boolean
 ### Bug fixes:
 - Element.Category+ will no longer fail when processing null values
 - List.ReplaceItemAtIndex+ will no longer fail when processing 2D lists. This should also fix similar issues with List.ReplaceEmptyLists and List.ReplaceNulls.
