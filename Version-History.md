@@ -40,6 +40,7 @@ See [1.33.0](#1330)
 - All View-Dependent Family Instances of Category now works for dependent views as well
 - Document.ElementTypes now shows all element types that are available in the OOTB dropdown node "Element Types". It also has a second output for the type names now.
 - Element.Category+ now also returns the category of the currently opened family document
+- Element.CutGeometry & Element.JoinGeometry now also return the original input elements
 - Element.Inserts now also returns railings hosted on stairs
 - Element.Location+ now has two additional outputs: "hasMultipleCurves" (boolean) and "multipleCurves" (lists of curves). The existing outputs "curves", "curveEndpoints" and "isCurve" will no longer output curves, points and True respectively for elements with multiple location curves (e.g. floor slabs). Additionally, the node now supports these additional object types:
    - Curtain grid lines
