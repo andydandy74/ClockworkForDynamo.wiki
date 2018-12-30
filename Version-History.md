@@ -58,6 +58,7 @@ See [1.33.0](#1330)
 - UnitType.DisplayUnitType now also supports native Revit unit types (previously only Dynamo unit types)
 - Wall.Flip now reports success/failure as a boolean
 ### Bug fixes:
+- Document.SaveAs should work properly again
 - Element.Category+ will no longer fail when processing null values
 - List.ReplaceItemAtIndex+ will no longer fail when processing 2D lists. This should also fix similar issues with List.ReplaceEmptyLists and List.ReplaceNulls.
 - View.ViewTemplate will no longer fail when processing null values or non-views
