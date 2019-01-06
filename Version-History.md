@@ -59,7 +59,6 @@
 # Clockwork for Dynamo 1.x
 
 ## 1.33.0
-(not yet published)
 ### New nodes:
 - AngularDimension.ByElements
 - Array.GroupType
