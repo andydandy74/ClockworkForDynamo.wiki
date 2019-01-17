@@ -7,6 +7,10 @@
 
 # Clockwork for Dynamo 2.x
 
+## 2.1.2
+### Bug fixes:
+- Fixed a bug in Element.SetName
+
 ## 2.1.1 
 ### New nodes:
 - AngularDimension.ByElements
@@ -56,6 +60,10 @@
 - CustomNode.Info now parses new JSON-based 2.x nodes as well
 
 # Clockwork for Dynamo 1.x
+
+## 1.33.1
+### Bug fixes:
+- Fixed a bug in Element.SetName
 
 ## 1.33.0
 ### New nodes:
