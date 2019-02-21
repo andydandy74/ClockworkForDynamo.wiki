@@ -67,6 +67,10 @@ See [1.33.2](#1332)
 
 ## 1.33.2
 (Not yet published)
+###New nodes:
+- Color.ByName
+- Color.Name
+- ParameterElement.SetAllowVaryBetweenGroups
 ### Changes:
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, Returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
