@@ -7,6 +7,7 @@
 
 # Clockwork for Dynamo 2.x
 
+
 ## 2.1.2
 ### Bug fixes:
 - Fixed a bug in Element.SetName
@@ -60,6 +61,12 @@
 - CustomNode.Info now parses new JSON-based 2.x nodes as well
 
 # Clockwork for Dynamo 1.x
+
+## 1.33.2
+### Changes:
+- Group.Ungroup now has a second output that reports success as a boolean. Additionally, Returning the ungrouped elements can now be turned off for two reasons:
+   - Better performance when dealing with large numbers of groups.
+   - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 
 ## 1.33.1
 ### Bug fixes:
