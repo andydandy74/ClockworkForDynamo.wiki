@@ -9,6 +9,7 @@
 
 ## 2.1.3
 (Not yet published)
+
 See [1.33.2](#1332)
 
 ## 2.1.2
@@ -67,7 +68,7 @@ See [1.33.2](#1332)
 
 ## 1.33.2
 (Not yet published)
-###New nodes:
+### New nodes:
 - Color.ByName
 - Color.Name
 - ParameterElement.SetAllowVaryBetweenGroups
