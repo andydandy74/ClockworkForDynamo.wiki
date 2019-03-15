@@ -73,7 +73,7 @@ See [1.33.2](#1332)
 - Color.Name
 - ParameterElement.SetAllowVaryBetweenGroups
 ### Changes:
-- Group.Ungroup now has a second output that reports success as a boolean. Additionally, Returning the ungrouped elements can now be turned off for two reasons:
+- Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 ### Bug fixes:
