@@ -10,7 +10,7 @@
 ## 2.1.3
 (Not yet published)
 
-See [1.33.2](#1332)
+See [1.34.0](#1340)
 
 ## 2.1.2
 ### Bug fixes:
@@ -66,7 +66,7 @@ See [1.33.2](#1332)
 
 # Clockwork for Dynamo 1.x
 
-## 1.33.2
+## 1.34.0
 (Not yet published)
 ### New nodes:
 - Color.ByName
