@@ -73,6 +73,7 @@ See [1.34.0](#1340)
 - Color.Name
 - ParameterElement.SetAllowVaryBetweenGroups
 ### Changes:
+- Element.SetName now supports the renaming of worksets.
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
