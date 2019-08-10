@@ -7,7 +7,7 @@
 
 # Clockwork for Dynamo 2.x
 
-## 2.1.3
+## 2.3.0
 (Not yet published)
 
 See [1.34.0](#1340)
