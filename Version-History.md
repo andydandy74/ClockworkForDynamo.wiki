@@ -79,7 +79,7 @@ See [1.34.0](#1340)
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 ### Bug fixes:
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
-
+- Fixed order of outputs for Document.ProjectParameteryByCategory
 ## 1.33.1
 ### Bug fixes:
 - Fixed a bug in Element.SetName
