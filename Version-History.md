@@ -71,6 +71,9 @@ See [1.34.0](#1340)
 ### New nodes:
 - Color.ByName
 - Color.Name
+- File.Created
+- File.LastAccessed
+- File.LastModified
 - ParameterElement.SetAllowVaryBetweenGroups
 ### Changes:
 - Element.SetName now supports the renaming of worksets.
