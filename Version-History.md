@@ -69,6 +69,7 @@ See [1.34.0](#1340)
 ## 1.34.0
 (Not yet published)
 ### New nodes:
+- All Elements of Category+
 - Color.ByName
 - Color.Name
 - File.Created
