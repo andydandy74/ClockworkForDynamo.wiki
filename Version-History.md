@@ -69,7 +69,7 @@ See [1.34.0](#1340)
 ## 1.34.0
 (Not yet published)
 ### New nodes:
-- All Elements of Category+
+- All Elements Of Category+
 - Color.ByName
 - Color.Name
 - File.Created
@@ -77,6 +77,7 @@ See [1.34.0](#1340)
 - File.LastModified
 - ParameterElement.SetAllowVaryBetweenGroups
 ### Changes:
+- All Placed Element Types Of Category now supports linked documents
 - Element.SetName now supports the renaming of worksets.
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
