@@ -77,6 +77,7 @@ See [1.34.0](#1340)
 - File.LastModified
 - ParameterElement.SetAllowVaryBetweenGroups
 ### Changes:
+- Key feature of this release: Most Clockwork nodes that have category inputs now support categories, BuiltInCategories and BuiltInCategories as strings. That means that you can use them to query categories that are not supported by Dynamo (e.g. Legends, Profiles etc.).
 - All Placed Element Types Of Category now supports linked documents
 - Element.SetName now supports the renaming of worksets.
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
