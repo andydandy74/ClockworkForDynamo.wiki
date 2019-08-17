@@ -77,9 +77,17 @@ See [1.34.0](#1340)
 - File.LastModified
 - ParameterElement.SetAllowVaryBetweenGroups
 ### Changes:
-- Key feature of this release: Most Clockwork nodes that have category inputs now support categories, BuiltInCategories and BuiltInCategories as strings. That means that you can use them to query categories that are not supported by OOTB Dynamo nodes (e.g. Legends, Profiles etc.).
+- Key feature of this release: Most Clockwork nodes that have category inputs now not only support categories but also BuiltInCategories and BuiltInCategories as strings. That means that you can use them to query categories that are not supported by OOTB Dynamo nodes (e.g. Legends, Profiles etc.). Affected nodes:
+   - All Elements Of Category+
+   - All Families Of Category
+   - All Family Types Of Category
+   - All Intersecting Elements Of Category By BoundingBox
+   - All Intersecting Elements Of Category By Vector
+   - All Placed Family Types of Category
+   - All View-Dependent Family Instances Of Category
+   - View.TemporarilyIsolateCategory
 - All Placed Element Types Of Category now supports linked documents
-- BuiltInCategory.ByName now has an option to also return categories that are not supported by OOTB Dynamo nodes
+- BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
 - Element.SetName now supports the renaming of worksets.
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
