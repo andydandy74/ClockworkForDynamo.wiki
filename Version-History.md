@@ -85,6 +85,9 @@ See [1.34.0](#1340)
    - All Intersecting Elements Of Category By Vector
    - All Placed Family Types of Category
    - All View-Dependent Family Instances Of Category
+   - Category.Material
+   - Category.Subcategories
+   - Category.Type
    - View.TemporarilyIsolateCategory
 - All Placed Element Types Of Category now supports linked documents
 - BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
