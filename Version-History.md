@@ -88,9 +88,10 @@ See [1.34.0](#1340)
    - Category.Material
    - Category.Subcategories
    - Category.Type
+   - Document.ContainsElementsOfCategory
    - Element.IsOfCategory
    - View.TemporarilyIsolateCategory
-- All Placed Element Types Of Category now supports linked documents
+- All Placed Element Types Of Category and Document.ContainsElementsOfCategory now support linked documents
 - BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
 - Element.SetName now supports the renaming of worksets.
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
