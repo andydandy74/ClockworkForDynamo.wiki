@@ -88,6 +88,7 @@ See [1.34.0](#1340)
    - Category.Material
    - Category.Subcategories
    - Category.Type
+   - Element.IsOfCategory
    - View.TemporarilyIsolateCategory
 - All Placed Element Types Of Category now supports linked documents
 - BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
