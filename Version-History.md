@@ -89,6 +89,7 @@ See [1.34.0](#1340)
    - Category.Subcategories
    - Category.Type
    - Document.ContainsElementsOfCategory
+   - Document.ProjectParametersByCategory
    - Element.IsOfCategory
    - Room.InsertsOfBoundariesByCategory
    - View.CategoryIsVisible
