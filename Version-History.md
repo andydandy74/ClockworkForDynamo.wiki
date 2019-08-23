@@ -90,6 +90,7 @@ See [1.34.0](#1340)
    - Category.Type
    - Document.ContainsElementsOfCategory
    - Element.IsOfCategory
+   - Room.InsertsOfBoundariesByCategory
    - View.CategoryIsVisible
    - View.PermanentlyIsolateCategory
    - View.TemporarilyIsolateCategory
