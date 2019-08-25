@@ -97,7 +97,7 @@ See [1.34.0](#1340)
    - View.TemporarilyIsolateCategory
 - All Placed Element Types Of Category and Document.ContainsElementsOfCategory now support linked documents
 - BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
-- Document.ProjectParameters now has an additional output for BuiltInCategories
+- Document.ProjectParameters and Element.Category+ now have an additional output for BuiltInCategories
 - Element.SetName now supports the renaming of worksets.
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
