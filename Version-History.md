@@ -9,8 +9,46 @@
 
 ## 2.3.0
 (Not yet published)
-
-See [1.34.0](#1340)
+### New nodes:
+- All Elements Of Category+
+- Color.ByName
+- Color.Name
+- FileSystem.FileCreated
+- FileSystem.FileLastAccessed
+- FileSystem.FileLastModified
+- ParameterElement.SetAllowVaryBetweenGroups
+- RevitLinkType.AttachmentType
+- RevitLinkType.PathType
+### Changes:
+- Key feature of this release: Most Clockwork nodes that have category inputs now not only support categories but also BuiltInCategories and BuiltInCategories as strings. That means that you can use them to query categories that are not supported by OOTB Dynamo nodes (e.g. Legends, Profiles etc.). Affected nodes:
+   - All Elements Of Category+
+   - All Families Of Category
+   - All Family Types Of Category
+   - All Intersecting Elements Of Category By BoundingBox
+   - All Intersecting Elements Of Category By Vector
+   - All Placed Family Types of Category
+   - All View-Dependent Family Instances Of Category
+   - Category.Material
+   - Category.Subcategories
+   - Category.Type
+   - Document.ContainsElementsOfCategory
+   - Document.ProjectParametersByCategory
+   - Element.IsOfCategory
+   - Room.InsertsOfBoundariesByCategory
+   - View.CategoryIsVisible
+   - View.PermanentlyIsolateCategory
+   - View.TemporarilyIsolateCategory
+- All Placed Element Types Of Category and Document.ContainsElementsOfCategory now support linked documents
+- BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
+- Document.ProjectParameters and Element.Category+ now have an additional output for BuiltInCategories
+- Element.SetName now supports the renaming of worksets.
+- Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
+   - Better performance when dealing with large numbers of groups.
+   - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
+### Bug fixes:
+- Fixed missing custom node reference in FibonacciSequence.FromValues
+- Fixed order of outputs for Document.ProjectParameteryByCategory
+- Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 
 ## 2.1.2
 ### Bug fixes:
@@ -105,8 +143,9 @@ See [1.34.0](#1340)
    - Better performance when dealing with large numbers of groups.
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 ### Bug fixes:
-- Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 - Fixed order of outputs for Document.ProjectParameteryByCategory
+- Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
+
 ## 1.33.1
 ### Bug fixes:
 - Fixed a bug in Element.SetName
