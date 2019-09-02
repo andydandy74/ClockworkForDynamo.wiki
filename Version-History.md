@@ -47,6 +47,7 @@
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 ### Bug fixes:
 - Fixed missing custom node reference in FibonacciSequence.FromValues
+- Fixed wrong Flatten reference in Grdi.FromFace and Pattern.Quadrilateral2byX
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 
