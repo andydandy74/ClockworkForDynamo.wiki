@@ -33,7 +33,6 @@
    - Category.Type
    - Document.ContainsElementsOfCategory
    - Document.ProjectParametersByCategory
-   - Element.IsOfCategory
    - Room.InsertsOfBoundariesByCategory
    - View.CategoryIsVisible
    - View.PermanentlyIsolateCategory
