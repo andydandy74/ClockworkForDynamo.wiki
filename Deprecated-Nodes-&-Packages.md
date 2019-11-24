@@ -10,7 +10,7 @@ Over time, some of the functionality developed for the Clockwork package has bec
 ## Clockwork for Dynamo 2.x
 The following nodes will be deprecated in Clockwork for Dynamo 2.x:
 - **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
-- **Element.IsOfCategory**: Use Clockwork's ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.
+- ~~**Element.IsOfCategory**: Use Clockwork's ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.~~ (re-added in 2.30)
 - **Material.Properties**: Use built-in nodes ```Material.Color```, ```Material.MaterialClass```, ```Material.Shininess```, ```Material.Smoothness``` & ```Material.Transparency``` instead.
 
 ## Clockwork for Dynamo 1.x
@@ -30,7 +30,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or
 - **Room.IsPointInside**: Use built-in node ```Room.IsInsideRoom``` instead.
 - **Room.IsUnbounded**: Use new Clockwork node ```Room.State``` instead and check if return value equals "Not enclosed".
 - **TextAlignFlags.Bottom**, **TextAlignFlags.Center**, **TextAlignFlags.Left**, **TextAlignFlags.Middle**, **TextAlignFlags.Right** & **TextAlignFlags.Top**: Use built-in nodes ```Select Horizontal Text Alignment``` && ```Select Vertical Text Alignment```instead.
-- ~~**TextElement.Text**: Use built-in node ```TextNote.Text``` instead.~~
+- ~~**TextElement.Text**: Use built-in node ```TextNote.Text``` instead.~~ (re-added in 1.32.0)
 - **TextNote.ByStringAndPosition**: Use built-in node ```TextNote.ByLocation``` instead.
 - **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
 - **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
