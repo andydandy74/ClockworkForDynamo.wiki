@@ -19,6 +19,7 @@
 - ParameterElement.SetAllowVaryBetweenGroups
 - RevitLinkType.AttachmentType
 - RevitLinkType.PathType
+- Solid.ByUnion+
 ### Changes:
 - Key feature of this release: Most Clockwork nodes that have category inputs now not only support categories but also BuiltInCategories and BuiltInCategories as strings. That means that you can use them to query categories that are not supported by OOTB Dynamo nodes (e.g. LegendComponents, Profiles etc.). Affected nodes:
    - All Elements Of Category+
@@ -117,6 +118,7 @@
 - ParameterElement.SetAllowVaryBetweenGroups
 - RevitLinkType.AttachmentType
 - RevitLinkType.PathType
+- Solid.ByUnion+
 ### Changes:
 - Key feature of this release: Most Clockwork nodes that have category inputs now not only support categories but also BuiltInCategories and BuiltInCategories as strings. That means that you can use them to query categories that are not supported by OOTB Dynamo nodes (e.g. LegendComponents, Profiles etc.). Affected nodes:
    - All Elements Of Category+
