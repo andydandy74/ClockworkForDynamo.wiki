@@ -16,6 +16,7 @@
 - FileSystem.FileCreated
 - FileSystem.FileLastAccessed
 - FileSystem.FileLastModified
+- FilledRegionType.FillPatterns
 - ParameterElement.SetAllowVaryBetweenGroups
 - RevitLinkType.AttachmentType
 - RevitLinkType.PathType
@@ -115,6 +116,7 @@
 - File.Created
 - File.LastAccessed
 - File.LastModified
+- FilledRegionType.FillPatterns
 - ParameterElement.SetAllowVaryBetweenGroups
 - RevitLinkType.AttachmentType
 - RevitLinkType.PathType
