@@ -13,6 +13,7 @@
 - All Elements Of Category+
 - Color.ByName
 - Color.Name
+- Element.CurtainGridLines
 - FileSystem.FileCreated
 - FileSystem.FileLastAccessed
 - FileSystem.FileLastModified
@@ -114,6 +115,7 @@
 - All Elements Of Category+
 - Color.ByName
 - Color.Name
+- Element.CurtainGridLines
 - File.Created
 - File.LastAccessed
 - File.LastModified
