@@ -54,6 +54,7 @@
 - Fixed wrong Flatten reference in Grid.FromFace and Pattern.Quadrilateral2byX
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
+- View.PrimaryView now works for all view types
 
 ## 2.1.2
 ### Bug fixes:
@@ -155,6 +156,7 @@
 - Element.Inserts will now return inserst correctly for a list of elements
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
+- View.PrimaryView now works for all view types
 
 ## 1.33.1
 ### Bug fixes:
