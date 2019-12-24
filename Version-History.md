@@ -14,6 +14,7 @@
 - Color.ByName
 - Color.Name
 - Element.CurtainGridLines
+- FamilyInstance.IsMirrored
 - FileSystem.FileCreated
 - FileSystem.FileLastAccessed
 - FileSystem.FileLastModified
@@ -117,6 +118,7 @@
 - Color.ByName
 - Color.Name
 - Element.CurtainGridLines
+- FamilyInstance.IsMirrored
 - File.Created
 - File.LastAccessed
 - File.LastModified
