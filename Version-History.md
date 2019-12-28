@@ -13,7 +13,9 @@
 - All Elements Of Category+
 - Color.ByName
 - Color.Name
+- Document.Enums
 - Element.CurtainGridLines
+- Enum.Values
 - FamilyInstance.IsMirrored
 - FileSystem.FileCreated
 - FileSystem.FileLastAccessed
@@ -117,7 +119,9 @@
 - All Elements Of Category+
 - Color.ByName
 - Color.Name
+- Document.Enums
 - Element.CurtainGridLines
+- Enum.Values
 - FamilyInstance.IsMirrored
 - File.Created
 - File.LastAccessed
