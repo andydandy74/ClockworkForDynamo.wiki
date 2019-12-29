@@ -59,6 +59,7 @@
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 ### Bug fixes:
 - Element.Inserts will now return inserts correctly for a list of elements
+- Elemen.Location+ will now return all curves of sketch-based elements
 - Fixed missing custom node reference in FibonacciSequence.FromValues
 - Fixed wrong Flatten reference in Grid.FromFace and Pattern.Quadrilateral2byX
 - Fixed order of outputs for Document.ProjectParameteryByCategory
@@ -171,6 +172,7 @@
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 ### Bug fixes:
 - Element.Inserts will now return inserst correctly for a list of elements
+- Elemen.Location+ will now return all curves of sketch-based elements
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 - View.PrimaryView now works for all view types
