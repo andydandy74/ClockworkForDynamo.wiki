@@ -15,6 +15,7 @@
 - Color.Name
 - Document.Enums
 - Element.CurtainGridLines
+- Element.Mirror
 - Enum.Values
 - FamilyInstance.IsMirrored
 - FileSystem.FileCreated
@@ -128,6 +129,7 @@
 - Color.Name
 - Document.Enums
 - Element.CurtainGridLines
+- Element.Mirror
 - Enum.Values
 - FamilyInstance.IsMirrored
 - File.Created
