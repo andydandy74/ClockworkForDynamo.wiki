@@ -46,6 +46,9 @@
 - The following nodes now support linked documents:
    - All Placed Element Types Of Category
    - Document.ContainsElementsOfCategory
+   - Element.AllInstances
+   - Element.AllInstancesAtLevel
+   - Element.AllViewDependentInstances
 - BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
 - Document.ProjectParameters and Element.Category+ now have an additional output for BuiltInCategories
 - Element.Panels now has an option to return panels ordered by rows
@@ -155,6 +158,9 @@
 - The following nodes now support linked documents:
    - All Placed Element Types Of Category
    - Document.ContainsElementsOfCategory
+   - Element.AllInstances
+   - Element.AllInstancesAtLevel
+   - Element.AllViewDependentInstances
 - BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
 - Document.ProjectParameters and Element.Category+ now have an additional output for BuiltInCategories
 - Element.Panels now has an option to return panels ordered by rows
