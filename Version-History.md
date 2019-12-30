@@ -15,6 +15,7 @@
 - Color.Name
 - Document.Enums
 - Element.CurtainGridLines
+- Element.DependentElements
 - Element.Mirror
 - Enum.Values
 - FamilyInstance.IsMirrored
@@ -130,6 +131,7 @@
 - Color.Name
 - Document.Enums
 - Element.CurtainGridLines
+- Element.DependentElements
 - Element.Mirror
 - Enum.Values
 - FamilyInstance.IsMirrored
