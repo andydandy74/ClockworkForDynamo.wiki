@@ -58,6 +58,7 @@
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
+- SpotCoordinate.ByPoint and SpotElevation.ByPoint now work on any type of reference (previously only faces)
 ### Bug fixes:
 - Element.Inserts will now return inserts correctly for a list of elements
 - Elemen.Location+ will now return all curves of sketch-based elements
@@ -172,6 +173,7 @@
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
    - Better performance when dealing with large numbers of groups.
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
+- SpotCoordinate.ByPoint and SpotElevation.ByPoint now work on any type of reference (previously only faces)
 ### Bug fixes:
 - Element.Inserts will now return inserst correctly for a list of elements
 - Elemen.Location+ will now return all curves of sketch-based elements
