@@ -19,6 +19,7 @@
 - Element.Mirror
 - Enum.Values
 - FamilyInstance.IsMirrored
+- FamilyParameter.SetFormula
 - FileSystem.FileCreated
 - FileSystem.FileLastAccessed
 - FileSystem.FileLastModified
@@ -135,6 +136,7 @@
 - Element.Mirror
 - Enum.Values
 - FamilyInstance.IsMirrored
+- FamilyParameter.SetFormula
 - File.Created
 - File.LastAccessed
 - File.LastModified
