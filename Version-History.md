@@ -73,6 +73,7 @@
 - Fixed wrong Flatten reference in Grid.FromFace and Pattern.Quadrilateral2byX
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 - Fixed a bug where SelectionSet.ByElements would return null in some odd cases
+- SharedParameterFile.Parse now supports older SP files as well that don't contain all columns (e.g. description and usermodifiable columns)
 - View.PrimaryView now works for all view types
 
 ## 2.1.2
@@ -189,6 +190,7 @@
 - Element.Location+ will now return all curves of sketch-based elements
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 - Fixed a bug where SelectionSet.ByElements would return null in some odd cases
+- SharedParameterFile.Parse now supports older SP files as well that don't contain all columns (e.g. description and usermodifiable columns)
 - View.PrimaryView now works for all view types
 
 ## 1.33.1
