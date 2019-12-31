@@ -61,6 +61,10 @@
    - Better performance when dealing with large numbers of groups.
    - Circumventing a bug where DynamoRevit will fail to instantiate TextNote elements contained in detail groups when run on top of non-English Revit.
 - SpotCoordinate.ByPoint and SpotElevation.ByPoint now work on any type of reference (previously only faces)
+- Entire package tested against Revit 2020.2 / Dynamo 2.3. Modified the following nodes for compatibility:
+   - Application.BasicFileInfo
+   - Point.IsOutOfPlane
+   - PointSequence.ContainsOutOfPlanePoints
 ### Bug fixes:
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Element.Inserts will now return inserts correctly for a list of elements
