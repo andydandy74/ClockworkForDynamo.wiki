@@ -63,8 +63,10 @@
 - SpotCoordinate.ByPoint and SpotElevation.ByPoint now work on any type of reference (previously only faces)
 - Entire package tested against Revit 2020.2 / Dynamo 2.3. Modified the following nodes for compatibility:
    - Application.BasicFileInfo
+   - Material.Assets
    - Point.IsOutOfPlane
    - PointSequence.ContainsOutOfPlanePoints
+   - ScopeIf+
 ### Bug fixes:
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Element.Inserts will now return inserts correctly for a list of elements
