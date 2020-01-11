@@ -182,6 +182,7 @@
    - Element.AllViewDependentInstances
 - BuiltInCategory.ByName and Document.BuiltInCategories now have an option to also return categories that are not supported by OOTB Dynamo nodes
 - Document.ProjectParameters and Element.Category+ now have an additional output for BuiltInCategories
+- Element.Location+ now returns the profiles of ExtrusionRoofs
 - Element.Panels now has an option to return panels ordered by rows
 - Element.SetName now supports the renaming of worksets.
 - Group.Ungroup now has a second output that reports success as a boolean. Additionally, returning the ungrouped elements can now be turned off for two reasons:
