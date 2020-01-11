@@ -75,6 +75,7 @@
 - Element.Location+ will now return all curves of sketch-based elements
 - Fixed missing custom node reference in FibonacciSequence.FromValues
 - Fixed wrong Flatten reference in Grid.FromFace and Pattern.Quadrilateral2byX
+- RevisionCloud.FromElements now works as expected again
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 - Fixed a bug where SelectionSet.ByElements would return null in some odd cases
 - SharedParameterFile.Parse now supports older SP files as well that don't contain all columns (e.g. description and usermodifiable columns)
@@ -193,6 +194,7 @@
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Element.Inserts will now return inserts correctly for a list of elements
 - Element.Location+ will now return all curves of sketch-based elements
+- RevisionCloud.FromElements now works as expected again
 - Room.State will now report rooms correctly as non-enclosed that only had their room-bounding elements removed during script execution.
 - Fixed a bug where SelectionSet.ByElements would return null in some odd cases
 - SharedParameterFile.Parse now supports older SP files as well that don't contain all columns (e.g. description and usermodifiable columns)
