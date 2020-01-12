@@ -16,6 +16,7 @@
 - Document.Enums
 - Element.CurtainGridLines
 - Element.DependentElements
+- Element.IsOfCategory (re-added to package)
 - Element.Mirror
 - Enum.Values
 - FamilyInstance.IsMirrored
