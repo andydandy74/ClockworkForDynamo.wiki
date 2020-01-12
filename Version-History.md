@@ -70,6 +70,7 @@
    - PointSequence.ContainsOutOfPlanePoints
    - ScopeIf+
 ### Bug fixes:
+- DirectShape.FromRevitGeometry is now also working in Revit 2018 and later 
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Element.Inserts will now return inserts correctly for a list of elements
 - Element.Location+ will now return all curves of sketch-based elements
