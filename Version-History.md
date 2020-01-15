@@ -70,6 +70,7 @@
    - PointSequence.ContainsOutOfPlanePoints
    - ScopeIf+
 ### Bug fixes:
+- Fixed a superweird bug in CustomNode.Properties where parts of the node's Python code would be changed when loading the node into Dynamo
 - DirectShape.FromRevitGeometry is now also working in Revit 2018 and later 
 - Fixed order of outputs for Document.ProjectParameteryByCategory
 - Element.Inserts will now return inserts correctly for a list of elements
