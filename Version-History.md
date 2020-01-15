@@ -8,7 +8,6 @@
 # Clockwork for Dynamo 2.x
 
 ## 2.3.0
-(Not yet published)
 ### New nodes:
 - All Elements Of Category+
 - Color.ByName
@@ -138,7 +137,6 @@
 # Clockwork for Dynamo 1.x
 
 ## 1.34.0
-(Not yet published)
 ### New nodes:
 - All Elements Of Category+
 - Color.ByName
