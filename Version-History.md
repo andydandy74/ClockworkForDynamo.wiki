@@ -7,6 +7,13 @@
 
 # Clockwork for Dynamo 2.x
 
+## 2.3.1
+(not yet published)
+### New nodes:
+### Changes:
+- Element.Location+ now also returns a view's origin
+### Bug fixes:
+
 ## 2.3.0
 ### New nodes:
 - All Elements Of Category+
@@ -136,6 +143,9 @@
 - CustomNode.Info now parses new JSON-based 2.x nodes as well
 
 # Clockwork for Dynamo 1.x
+
+## 1.34.1
+(not yet published)
 
 ## 1.34.0
 ### New nodes:
