@@ -11,6 +11,7 @@
 (not yet published)
 ### New nodes:
 ### Changes:
+- Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
 ### Bug fixes:
 
