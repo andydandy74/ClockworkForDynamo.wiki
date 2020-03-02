@@ -13,6 +13,7 @@
 ### Changes:
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
+- FamilyParameter.Properties now returns GUIDs as strings
 ### Bug fixes:
 
 ## 2.3.0
