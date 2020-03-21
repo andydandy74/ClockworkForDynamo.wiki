@@ -150,6 +150,14 @@
 
 ## 1.34.1
 (not yet published)
+### New nodes:
+### Changes:
+- Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
+- Element.Location+ now also returns a view's origin
+- FamilyParameter.Properties now returns GUIDs as strings
+### Bug fixes:
+- Element.SetName now supports renaming archi-lab Worksets again
+- Element.Level now stable when fed Null values
 
 ## 1.34.0
 ### New nodes:
