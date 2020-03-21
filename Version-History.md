@@ -16,6 +16,7 @@
 - FamilyParameter.Properties now returns GUIDs as strings
 ### Bug fixes:
 - Element.SetName now supports renaming archi-lab Worksets again
+- Element.Level now stable when fed Null values
 
 ## 2.3.0
 ### New nodes:
