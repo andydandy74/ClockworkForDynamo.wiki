@@ -15,6 +15,7 @@
 - Element.Location+ now also returns a view's origin
 - FamilyParameter.Properties now returns GUIDs as strings
 ### Bug fixes:
+- Element.SetName now supports renaming archi-lab Worksets again
 
 ## 2.3.0
 ### New nodes:
