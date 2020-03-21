@@ -10,6 +10,7 @@
 ## 2.3.1
 (not yet published)
 ### New nodes:
+- ParameterFilterElement.FilterRuleString
 - SharedParameterElement.GUID
 ### Changes:
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
@@ -152,6 +153,7 @@
 ## 1.34.1
 (not yet published)
 ### New nodes:
+- ParameterFilterElement.FilterRuleString
 - SharedParameterElement.GUID
 ### Changes:
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
