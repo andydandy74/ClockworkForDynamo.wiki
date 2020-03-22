@@ -10,10 +10,12 @@
 ## 2.3.1
 (not yet published)
 ### New nodes:
+- CardinalDirectionFromAngle
 - Document.ComputeVolumes
 - Document.SetComputeVolumes
 - ParameterFilterElement.FilterRuleString
 - SharedParameterElement.GUID
+- Vector.CardinalDirection
 ### Changes:
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
@@ -157,8 +159,10 @@
 ### New nodes:
 - Document.ComputeVolumes
 - Document.SetComputeVolumes
+- Math.CardinalDirectionFromAngle
 - ParameterFilterElement.FilterRuleString
 - SharedParameterElement.GUID
+- Vector.CardinalDirection
 ### Changes:
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
