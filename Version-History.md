@@ -10,6 +10,8 @@
 ## 2.3.1
 (not yet published)
 ### New nodes:
+- Document.ComputeVolumes
+- Document.SetComputeVolumes
 - ParameterFilterElement.FilterRuleString
 - SharedParameterElement.GUID
 ### Changes:
@@ -153,6 +155,8 @@
 ## 1.34.1
 (not yet published)
 ### New nodes:
+- Document.ComputeVolumes
+- Document.SetComputeVolumes
 - ParameterFilterElement.FilterRuleString
 - SharedParameterElement.GUID
 ### Changes:
