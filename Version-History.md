@@ -10,6 +10,7 @@
 ## 2.3.1
 (not yet published)
 ### New nodes:
+- All Elements of Type+
 - CardinalDirectionFromAngle
 - Document.ComputeVolumes
 - Document.SetComputeVolumes
@@ -157,6 +158,7 @@
 ## 1.34.1
 (not yet published)
 ### New nodes:
+- All Elements of Type+
 - Document.ComputeVolumes
 - Document.SetComputeVolumes
 - Math.CardinalDirectionFromAngle
