@@ -14,6 +14,7 @@
 - CardinalDirectionFromAngle
 - Document.ComputeVolumes
 - Document.SetComputeVolumes
+- Family.IsEditable
 - ParameterFilterElement.FilterRuleString
 - SharedParameterElement.GUID
 - Vector.CardinalDirection
@@ -154,24 +155,6 @@
 - CustomNode.Info now parses new JSON-based 2.x nodes as well
 
 # Clockwork for Dynamo 1.x
-
-## 1.34.1
-(not yet published)
-### New nodes:
-- All Elements of Type+
-- Document.ComputeVolumes
-- Document.SetComputeVolumes
-- Math.CardinalDirectionFromAngle
-- ParameterFilterElement.FilterRuleString
-- SharedParameterElement.GUID
-- Vector.CardinalDirection
-### Changes:
-- Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
-- Element.Location+ now also returns a view's origin
-- FamilyParameter.Properties now returns GUIDs as strings
-### Bug fixes:
-- Element.SetName now supports renaming archi-lab Worksets again
-- Element.Level now stable when fed Null values
 
 ## 1.34.0
 ### New nodes:
