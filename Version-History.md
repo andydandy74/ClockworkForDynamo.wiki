@@ -23,6 +23,7 @@
 - Element.Location+ now also returns a view's origin
 - FamilyParameter.Properties now returns GUIDs as strings
 ### Bug fixes:
+- Element.Category+ deals correctly with Null inputs again
 - Element.SetName now supports renaming archi-lab Worksets again
 - Element.Level now stable when fed Null values
 
