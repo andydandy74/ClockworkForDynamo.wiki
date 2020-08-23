@@ -24,9 +24,11 @@
 - Element.Location+ now also returns a view's origin
 - FamilyParameter.Properties now returns GUIDs as strings
 ### Bug fixes:
+- Document.DesignOptions now works in Revit 2021 as well
 - Element.Category+ deals correctly with Null inputs again
 - Element.SetName now supports renaming archi-lab Worksets again
 - Element.Level now stable when fed Null values
+- Hex.ToDecimal now works in Dynamo versions > 2.1 as well
 
 ## 2.3.0
 ### New nodes:
