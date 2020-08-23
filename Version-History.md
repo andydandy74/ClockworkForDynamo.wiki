@@ -7,7 +7,7 @@
 
 # Clockwork for Dynamo 2.x
 
-## 2.3.1
+## 2.4.0
 (not yet published)
 ### New nodes:
 - All Elements of Type+
@@ -19,6 +19,7 @@
 - SharedParameterElement.GUID
 - Vector.CardinalDirection
 ### Changes:
+- All nodes checked against Revit 2021.1 / Dynamo 2.6
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
 - FamilyParameter.Properties now returns GUIDs as strings
