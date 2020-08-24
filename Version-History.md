@@ -22,6 +22,7 @@
 - All nodes checked against Revit 2021.1 / Dynamo 2.6
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
+- Element.Location+ now also supports IndependentTags
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
 - FamilyParameter.Properties now returns GUIDs as strings
 ### Bug fixes:
