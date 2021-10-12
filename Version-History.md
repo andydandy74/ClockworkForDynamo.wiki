@@ -23,6 +23,8 @@
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
 - Element.Location+ now also supports IndependentTags
+- Element.Location+ now also supports BasePoints
+- Element.Location+ now also supports ReferencePoints
 - Element.Name+ now also supports performance advisor rules
 - Element.Name+ now also supports schedule fields
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
