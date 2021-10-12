@@ -26,6 +26,7 @@
 - Element.Name+ now also supports performance advisor rules
 - Element.Name+ now also supports schedule fields
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
+- ElementType.ByName performance improved
 - FamilyParameter.Properties now returns GUIDs as strings
 - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
