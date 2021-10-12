@@ -25,6 +25,7 @@
 - Element.Location+ now also supports IndependentTags
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
 - FamilyParameter.Properties now returns GUIDs as strings
+- SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
 - Document.DesignOptions now works in Revit 2021 as well
 - Element.Category+ deals correctly with Null inputs again
