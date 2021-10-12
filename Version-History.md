@@ -7,7 +7,7 @@
 
 # Clockwork for Dynamo 2.x
 
-## 2.3.1
+## 2.4.0
 (not yet published)
 ### New nodes:
 - All Elements of Type+
@@ -23,6 +23,8 @@
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
 - Element.Location+ now also supports IndependentTags
+- Element.Name+ now also supports performance advisor rules
+- Element.Name+ now also supports schedule fields
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
 - FamilyParameter.Properties now returns GUIDs as strings
 - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
