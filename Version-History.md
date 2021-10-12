@@ -16,6 +16,7 @@
 - Document.SetComputeVolumes
 - Family.IsEditable
 - ParameterFilterElement.FilterRuleString
+- RevitLinkType.IsNested
 - SharedParameterElement.GUID
 - Vector.CardinalDirection
 ### Changes:
