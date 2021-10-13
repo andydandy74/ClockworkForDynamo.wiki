@@ -14,6 +14,7 @@
 - CardinalDirectionFromAngle
 - Document.ComputeVolumes
 - Document.SetComputeVolumes
+- Element.MoveToPoint
 - Family.IsEditable
 - FamilyParameter.GetValueByFamilyType
 - ParameterFilterElement.FilterRuleString
