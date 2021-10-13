@@ -46,8 +46,9 @@
 - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
 - Element.Category+ deals correctly with Null inputs again
-- Element.SetName now supports renaming archi-lab Worksets again
 - Element.Level now stable when fed Null values
+- Element.Location+ now correctly returns sketch loops of roofs with multiple sketch loops 
+- Element.SetName now supports renaming archi-lab Worksets again
 - Hex.ToDecimal now works in Dynamo versions > 2.1 as well
 
 ## 2.3.0
