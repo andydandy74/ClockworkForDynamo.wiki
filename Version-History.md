@@ -43,6 +43,7 @@
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
 - ElementType.ByName performance improved
 - FamilyParameter.Properties now returns GUIDs as strings
+- FamilyType.SetCompoundLayerWidth now supports lists as inputs for layer indices and widths
 - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
 - Element.Category+ deals correctly with Null inputs again
