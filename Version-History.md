@@ -15,6 +15,7 @@
 - Document.ComputeVolumes
 - Document.SetComputeVolumes
 - Family.IsEditable
+- FamilyParameter.GetValueByFamilyType
 - ParameterFilterElement.FilterRuleString
 - Railing.ByPathTypeAndLevel
 - RevitLinkType.IsNested
