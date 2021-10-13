@@ -13,7 +13,9 @@
 - All Elements of Type+
 - CardinalDirectionFromAngle
 - Document.ComputeVolumes
+- Document.Schemas
 - Document.SetComputeVolumes
+- Element.ExtensibleStorageData
 - Element.MoveToPoint
 - Family.IsEditable
 - FamilyParameter.GetValueByFamilyType
@@ -22,6 +24,9 @@
 - RevitLinkType.IsNested
 - Schedule.Fields
 - ScheduleField.Type
+- Schema.Fields
+- Schema.Properties
+- SchemaField.Properties
 - SharedParameterElement.GUID
 - Vector.CardinalDirection
 ### Changes:
