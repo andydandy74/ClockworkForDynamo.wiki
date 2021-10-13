@@ -20,6 +20,8 @@
 - ParameterFilterElement.FilterRuleString
 - Railing.ByPathTypeAndLevel
 - RevitLinkType.IsNested
+- Schedule.Fields
+- ScheduleField.Type
 - SharedParameterElement.GUID
 - Vector.CardinalDirection
 ### Changes:
