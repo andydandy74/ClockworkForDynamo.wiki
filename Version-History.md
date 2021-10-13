@@ -26,6 +26,7 @@
 - Vector.CardinalDirection
 ### Changes:
 - All nodes checked against Revit 2021.1 / Dynamo 2.6
+   - Modified Document.DesignOptions for compatibility
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
 - Element.Location+ now also supports IndependentTags
@@ -38,7 +39,6 @@
 - FamilyParameter.Properties now returns GUIDs as strings
 - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
-- Document.DesignOptions now works in Revit 2021 as well
 - Element.Category+ deals correctly with Null inputs again
 - Element.SetName now supports renaming archi-lab Worksets again
 - Element.Level now stable when fed Null values
