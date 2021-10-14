@@ -48,6 +48,7 @@
 - FamilyType.SetCompoundLayerWidth now supports lists as inputs for layer indices and widths
 - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
+- Dynamo.Version now supports two-digit version numbers
 - Element.Category+ deals correctly with Null inputs again
 - Element.Level now stable when fed Null values
 - Element.Location+ now correctly returns sketch loops of roofs with multiple sketch loops 
