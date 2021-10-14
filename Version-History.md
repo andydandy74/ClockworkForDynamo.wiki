@@ -32,6 +32,7 @@
 ### Changes:
 - All nodes checked against Revit 2021.1 / Dynamo 2.6
    - Modified Document.DesignOptions for compatibility
+- All nodes checked against Revit 2022.1 / Dynamo 2.12
 - All Families of Category+ now returns families grouped by category
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
