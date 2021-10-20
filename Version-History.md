@@ -46,6 +46,7 @@
 - FamilyParameter.Properties now returns GUIDs as strings
 - FamilyType.SetCompoundLayerMaterial now supports lists as inputs for layer indices and widths
 - FamilyType.SetCompoundLayerWidth now supports lists as inputs for layer indices and widths
+- RoomTag.SetType now works with standard lacing
 - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
 - Dynamo.Version now supports two-digit version numbers
