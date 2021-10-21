@@ -55,6 +55,8 @@
 - Element.Location+ now correctly returns sketch loops of roofs with multiple sketch loops 
 - Element.SetName now supports renaming archi-lab Worksets again
 - Hex.ToDecimal now works in Dynamo versions > 2.1 as well
+### Other:
+- Complete overhaul of package samples
 
 ## 2.3.0
 ### New nodes:
