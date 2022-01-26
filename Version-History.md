@@ -29,16 +29,19 @@
 - SchemaField.Properties
 - SharedParameterElement.GUID
 - Vector.CardinalDirection
-### Changes:
+### Revit version compatibility:
 - All nodes checked against Revit 2021.1 / Dynamo 2.6
    - Modified Document.DesignOptions for compatibility
+   - SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 - All nodes checked against Revit 2022.1 / Dynamo 2.12
    - Modified DisplayUnit.ToInternalUnit for compatibility
    - Modified Document.ProjectParameters for compatibility
    - Modified Document.ProjectParametersByCategory for compatibility
    - Modified Document.Document.UnitTypes for compatibility
+   - Element.Name+ now also supports ForgeTypeId objects
    - Modified InternalUnit.ToDisplayUnit for compatibility
    - Modified UnitType.DisplayUnitType for compatibility
+### Changes:
 - All Families of Category+ now returns families grouped by category
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
@@ -47,14 +50,12 @@
 - Element.Location+ now also supports ReferencePoints
 - Element.Name+ now also supports performance advisor rules
 - Element.Name+ now also supports schedule fields
-- Element.Name+ now also supports ForgeTypeId objects
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
 - ElementType.ByName performance improved
 - FamilyParameter.Properties now returns GUIDs as strings
 - FamilyType.SetCompoundLayerMaterial now supports lists as inputs for layer indices and widths
 - FamilyType.SetCompoundLayerWidth now supports lists as inputs for layer indices and widths
 - RoomTag.SetType now works with standard lacing
-- SharedParameterFile.Parse now supports the additional HideWhenNoValue column introduced with Revit 2021
 ### Bug fixes:
 - Dynamo.Version now supports two-digit version numbers
 - Element.Category+ deals correctly with Null inputs again
