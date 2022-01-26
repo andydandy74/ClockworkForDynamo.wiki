@@ -33,6 +33,12 @@
 - All nodes checked against Revit 2021.1 / Dynamo 2.6
    - Modified Document.DesignOptions for compatibility
 - All nodes checked against Revit 2022.1 / Dynamo 2.12
+   - Modified DisplayUnit.ToInternalUnit for compatibility
+   - Modified Document.ProjectParameters for compatibility
+   - Modified Document.ProjectParametersByCategory for compatibility
+   - Modified Document.Document.UnitTypes for compatibility
+   - Modified InternalUnit.ToDisplayUnit for compatibility
+   - Modified UnitType.DisplayUnitType for compatibility
 - All Families of Category+ now returns families grouped by category
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
 - Element.Location+ now also returns a view's origin
@@ -41,6 +47,7 @@
 - Element.Location+ now also supports ReferencePoints
 - Element.Name+ now also supports performance advisor rules
 - Element.Name+ now also supports schedule fields
+- Element.Name+ now also supports ForgeTypeId objects
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
 - ElementType.ByName performance improved
 - FamilyParameter.Properties now returns GUIDs as strings
