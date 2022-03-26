@@ -15,6 +15,7 @@
 - Document.ComputeVolumes
 - Document.Schemas
 - Document.SetComputeVolumes
+- Element.DesignOption
 - Element.ExtensibleStorageData
 - Element.MoveToPoint
 - Family.IsEditable
