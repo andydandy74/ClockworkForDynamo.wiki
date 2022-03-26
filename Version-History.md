@@ -37,10 +37,18 @@
    - Modified DisplayUnit.ToInternalUnit for compatibility
    - Modified Document.ProjectParameters for compatibility
    - Modified Document.ProjectParametersByCategory for compatibility
-   - Modified Document.Document.UnitTypes for compatibility
+   - Modified Document.ProjectProjectPosition for compatibility
+   - Modified Document.UnitTypes for compatibility
    - Element.Name+ now also supports ForgeTypeId objects
+   - Modified FamilyParameter.GetValueByFamilyType for compatibility
+   - Modified FamilyParameter.Properties for compatibility
    - Modified InternalUnit.ToDisplayUnit for compatibility
    - Modified UnitType.DisplayUnitType for compatibility
+   - These changes also solve compatibility issues for the following nodes:
+      - Element.Area
+      - FamilyType.CompoundStructureLayers
+      - FamilyType.SetCompoundLayerWidth
+      - Room.Finishes
 ### Changes:
 - All Families of Category+ now returns families grouped by category
 - Element.Category+ now also returns categories of view filters (ParameterFilterElement objects)
