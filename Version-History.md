@@ -72,6 +72,7 @@
 - Element.Level now stable when fed Null values
 - Element.Location+ now correctly returns sketch loops of roofs with multiple sketch loops 
 - Element.SetName now supports renaming archi-lab Worksets again
+- Element.SetSubcategory now works with native Revit subcategories as well as Dynamo-wrapped subcategories
 - Hex.ToDecimal now works in Dynamo versions > 2.1 as well
 ### Other:
 - Complete overhaul of package samples
