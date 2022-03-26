@@ -18,6 +18,7 @@
 - Element.ExtensibleStorageData
 - Element.MoveToPoint
 - Family.IsEditable
+- Family.Types+
 - FamilyParameter.GetValueByFamilyType
 - ParameterFilterElement.FilterRuleString
 - Railing.ByPathTypeAndLevel
