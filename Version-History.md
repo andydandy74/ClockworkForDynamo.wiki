@@ -39,7 +39,7 @@
    - Modified DisplayUnit.ToInternalUnit for compatibility
    - Modified Document.ProjectParameters for compatibility
    - Modified Document.ProjectParametersByCategory for compatibility
-   - Modified Document.ProjectProjectPosition for compatibility
+   - Modified Document.ProjectPosition for compatibility
    - Modified Document.UnitTypes for compatibility
    - Element.Name+ now also supports ForgeTypeId objects
    - Modified FamilyParameter.GetValueByFamilyType for compatibility
