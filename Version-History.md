@@ -61,7 +61,7 @@
 - Element.Name+ now also supports performance advisor rules
 - Element.Name+ now also supports schedule fields
 - Element.SubComponents now also supports GeometryCombinations (family editor only)
-- ElementType.ByName performance improved
+- ElementType.ByName performance improved (contribution by [Deniz Maral](https://github.com/denizmaral))
 - FamilyParameter.Properties now returns GUIDs as strings
 - FamilyType.SetCompoundLayerMaterial now supports lists as inputs for layer indices and widths
 - FamilyType.SetCompoundLayerWidth now supports lists as inputs for layer indices and widths
