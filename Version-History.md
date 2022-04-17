@@ -8,7 +8,6 @@
 # Clockwork for Dynamo 2.x
 
 ## 2.4.0
-(not yet published)
 ### New nodes:
 - All Elements of Type+
 - CardinalDirectionFromAngle
