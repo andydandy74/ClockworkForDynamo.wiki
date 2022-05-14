@@ -13,6 +13,7 @@
 - All nodes checked against Revit 2023 / Dynamo 2.13
    - Modified Document.ProjectParameters for compatibility
    - Modified Document.ProjectParametersByCategory for compatibility
+   - Modified FamilyParameter.Properties for compatibility
 ### Changes:
 - Fixed node naming for all nested nodes
 
