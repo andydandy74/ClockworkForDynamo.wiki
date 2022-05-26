@@ -18,6 +18,7 @@
 
 ### Changes:
 - Fixed node naming for all nested nodes
+- Assembly.Members now works with assemblies in linked models as well
 - Room.Boundaries now correctly identifies room bounding elements for all segments of walls protruding into a room
 
 ## 2.4.0
