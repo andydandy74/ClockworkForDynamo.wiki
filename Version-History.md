@@ -21,6 +21,21 @@
 - Assembly.Members now works with assemblies in linked models as well
 - Room.Boundaries now correctly identifies room bounding elements for all segments of walls protruding into a room
 
+### Bug fixes:
+- Fixed an issue in hidden nodes Category.FromInput and BuiltInCategory.FromInput that had previously caused graphs to crash on subsequent runs (contribution by [Deniz Maral](https://github.com/denizmaral)). Affected nodes (most nodes with category inputs):
+   - All Elements Of Category+
+   - All Families Of Category
+   - All Family Types Of Category
+   - All Intersecting Elements of Category By BoundingBox
+   - All View-Dependent Family Instances Of Category
+   - Category.Material
+   - Category.Subcategories
+   - Category.Type
+   - Document.ProjectParametersByCategory
+   - Element.IsOfCategory
+   - View.CategoryIsVisible
+   - View.TemporarilyIsolateCategory
+
 ## 2.4.0
 ### New nodes:
 - All Elements of Type+
