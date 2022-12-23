@@ -36,7 +36,7 @@
    - Element.IsOfCategory
    - View.CategoryIsVisible
    - View.TemporarilyIsolateCategory
-- Element.Name+ now correctly returns the names of areas and topograohy elements
+- Element.Name+ now correctly returns the names of areas and topography elements
 
 ## 2.4.0
 ### New nodes:
