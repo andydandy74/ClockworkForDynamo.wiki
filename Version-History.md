@@ -37,6 +37,7 @@
    - View.CategoryIsVisible
    - View.TemporarilyIsolateCategory
 - Element.Name+ now correctly returns the names of areas and topography elements
+- ParameterFilterElement.FilterRuleString now discards system parameters with unresolvable names
 
 ## 2.4.0
 ### New nodes:
