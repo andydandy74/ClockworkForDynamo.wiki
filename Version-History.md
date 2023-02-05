@@ -10,6 +10,8 @@
 ## 2.6.0
 (not published yet)
 ### New nodes:
+- Category.ResetMaterial
+- Category.SetMaterial
 - FamilyDocument.Properties
 - ParameterFilterElement.Parameters
 - View3D.SetSectionBox
