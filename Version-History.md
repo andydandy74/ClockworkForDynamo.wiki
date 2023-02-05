@@ -10,7 +10,7 @@
 ## 2.4.1
 (not published yet)
 ### New nodes:
-- Family.Properties
+- FamilyDocument.Properties
 ### Revit version compatibility:
 - Modified SchemaField.Properties for Revit 2022+ compatibility
 - All nodes checked against Revit 2023 / Dynamo 2.13
