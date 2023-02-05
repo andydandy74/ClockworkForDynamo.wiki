@@ -7,7 +7,7 @@
 
 # Clockwork for Dynamo 2.x
 
-## 2.4.1
+## 2.6.0
 (not published yet)
 ### New nodes:
 - FamilyDocument.Properties
