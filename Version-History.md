@@ -12,6 +12,7 @@
 ### New nodes:
 - FamilyDocument.Properties
 - ParameterFilterElement.Parameters
+- View3D.SetSectionBox
 ### Revit version compatibility:
 - Modified SchemaField.Properties for Revit 2022+ compatibility
 - All nodes checked against Revit 2023 / Dynamo 2.13
