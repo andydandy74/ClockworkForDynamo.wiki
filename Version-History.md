@@ -15,7 +15,7 @@
 - View3D.SetSectionBox
 ### Revit version compatibility:
 - Modified SchemaField.Properties for Revit 2022+ compatibility
-- All nodes checked against Revit 2023 / Dynamo 2.13
+- All nodes checked against Revit 2023.1 / Dynamo 2.16
    - Modified Document.ProjectParameters for compatibility
    - Modified Document.ProjectParametersByCategory for compatibility
    - Modified FamilyParameter.Properties for compatibility
