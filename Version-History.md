@@ -11,6 +11,7 @@
 (not published yet)
 ### New nodes:
 - FamilyDocument.Properties
+- ParameterFilterElement.Parameters
 ### Revit version compatibility:
 - Modified SchemaField.Properties for Revit 2022+ compatibility
 - All nodes checked against Revit 2023 / Dynamo 2.13
