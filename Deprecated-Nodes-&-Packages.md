@@ -7,6 +7,9 @@
 
 Over time, some of the functionality developed for the Clockwork package has become available as built-in Dynamo functionality. Whenever that happens, I deprecate the respective Clockwork node.
 
+## Future candidates for deprecation
+See [DeprecationCandidates.xlsx](https://github.com/andydandy74/ClockworkForDynamo/blob/master/DeprecationCandidates.xlsx)
+
 ## Clockwork for Dynamo 2.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or not migrated from the previous package version at all:
 - **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
