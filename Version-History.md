@@ -9,6 +9,7 @@
 
 ## 2.6.0
 (Not yet published)
+
 This version supports the node document browser view extension.
 
 ### New nodes:
