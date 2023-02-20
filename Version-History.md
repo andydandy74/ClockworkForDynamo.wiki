@@ -8,13 +8,15 @@
 # Clockwork for Dynamo 2.x
 
 ## 2.6.0
-(not published yet)
+This version supports the node document browser view extension.
+
 ### New nodes:
 - Category.ResetMaterial
 - Category.SetMaterial
 - FamilyDocument.Properties
 - ParameterFilterElement.Parameters
 - View3D.SetSectionBox
+
 ### Revit version compatibility:
 - Modified SchemaField.Properties for Revit 2022+ compatibility
 - All nodes checked against Revit 2023.1 / Dynamo 2.16
