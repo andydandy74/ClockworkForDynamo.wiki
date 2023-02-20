@@ -8,6 +8,7 @@
 # Clockwork for Dynamo 2.x
 
 ## 2.6.0
+(Not yet published)
 This version supports the node document browser view extension.
 
 ### New nodes:
