@@ -10,8 +10,6 @@
 ## 2.6.0
 (Not yet published)
 
-This version supports the node document browser view extension.
-
 ### New nodes:
 - Category.ResetMaterial
 - Category.SetMaterial
@@ -27,6 +25,7 @@ This version supports the node document browser view extension.
    - Modified FamilyParameter.Properties for compatibility
 
 ### Changes:
+- Support for documentation browser view extension
 - Fixed node naming for all nested nodes
 - Assembly.Members now works with assemblies in linked models as well
 - Element.SetName now automatically replaces illegal characters in names
