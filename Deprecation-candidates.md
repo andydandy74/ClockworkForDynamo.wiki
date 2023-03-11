@@ -31,10 +31,10 @@ Revit.Elements | Roof.SlabShapeByPoints | Roof.AddPoint | OOTB node is broken | 
 Revit.Elements | TextElement.SetText | TextNote.SetText | OOTB node doesn't support ModelText |  
 Revit.Elements | TextElement.Text | ModelText.Text & TextNote.Text | Identical as of Revit 2021 – will be removed in 2023 |  
 Revit.Elements | WallType.Kind | WallType.Kind | Identical as of Revit 2021 – will be removed in 2023 |  
-Revit.Selection.Collectors | All Elements of Category+ | All Elements of Category | OOTB node does not support 'exotic' categories like Legend Components and collecting from linked models |  
-Revit.Selection.Collectors | All Elements of Family Type+ | All Elements of Family Type | OOTB node does not support system families and collecting from linked models |  
-Revit.Selection.Collectors | All Elements of Type+ | All Elements of Type | OOTB node does not support collecting from linked models and has no SchemaGUID filter |  
-Revit.Selection.Miscellaneous | Element.ByID | Element By Id | OOTB node does not support collecting from linked models |  
+Revit.Selection. Collectors | All Elements of Category+ | All Elements of Category | OOTB node does not support 'exotic' categories like Legend Components and collecting from linked models |  
+Revit.Selection. Collectors | All Elements of Family Type+ | All Elements of Family Type | OOTB node does not support system families and collecting from linked models |  
+Revit.Selection. Collectors | All Elements of Type+ | All Elements of Type | OOTB node does not support collecting from linked models and has no SchemaGUID filter |  
+Revit.Selection. Miscellaneous | Element.ByID | Element By Id | OOTB node does not support collecting from linked models |  
 Revit.Views | Sheet.Schedules | Sheet.Schedules | Identical as of Revit 2022 – will be removed in 2024 |  
 Revit.Views | View.Duplicate | View.DuplicateView | OOTB node has no input for new view name (instead works with prefix/suffix) |  
 Revit.Views | View.DuplicateAsDependent | View.DuplicateView | OOTB node has no input for new view name (instead works with prefix/suffix) |  
