@@ -46,6 +46,7 @@
    - Element.IsOfCategory
    - View.CategoryIsVisible
    - View.TemporarilyIsolateCategory
+- Element.Category+ now processes list correctly that contain SketchPlane objects
 - Element.Name+ now correctly returns the names of areas and topography elements
 - ParameterFilterElement.FilterRuleString now discards system parameters with unresolvable names
 
