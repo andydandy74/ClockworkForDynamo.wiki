@@ -30,6 +30,7 @@
 - Assembly.Members now works with assemblies in linked models as well
 - Element.SetName now automatically replaces illegal characters in names
 - Room.Boundaries now correctly identifies room bounding elements for all segments of walls protruding into a room
+- Room.Finishes now supports room bounding elements in linked models
 - Renamed "All Elements Of Type+", "Document.ElementTypes" and "ElementType.ByName" to "All Elements Of Class+", "Document.ElementClasses" and "ElementClass.ByName" to reflect nomenclature changes in OOTB Dynamo introduced with the Revit 2023 version
 
 ### Bug fixes:
