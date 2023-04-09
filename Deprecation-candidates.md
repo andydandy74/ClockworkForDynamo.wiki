@@ -1,3 +1,5 @@
+- [Deprecation schedule](#deprecation-schedule)
+- [Deprecation candidates](#deprecation-candidates)
 ## Deprecation schedule
 Category | Clockwork node | OOTB node | When to switch to OOTB node | Deprecation scheduled for
 -- | -- | -- | -- | --
