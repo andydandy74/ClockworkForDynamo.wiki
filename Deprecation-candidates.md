@@ -8,10 +8,10 @@ List.Inspect | Booleans.AnyTrue | AnyTrue | Revit 2022 | 2024
 Revit.Elements | Element.SuperComponent | Element.GetParentElement | Revit 2022 | 2024
 Revit.Elements | FamilyType.FamilyName | ElementType.FamilyName | Revit 2021 | 2023
 Revit.Elements | Group.Members | Group.GetMembers | Revit 2021 | 2023
-Revit.Elements | TextElement.Text | ModelText.Text & TextNote.Text | Revit 2021 | 2023
+Revit.Elements | TextElement.Text | ModelText.Text / TextNote.Text | Revit 2021 | 2023
 Revit.Elements | WallType.Kind | WallType.Kind | Revit 2021 | 2023
 Revit.Views | Sheet.Schedules | Sheet.Schedules | Revit 2022 | 2024
-Revit.Views | View.CategoryIsVisible | View.IsCategoryHidden | Revit 2023 | 2025
+Revit.Views | View.CategoryIsVisible | View.IsCategoryHidden & Not | Revit 2023 | 2025
 Revit.Views | View.Direction | View.Direction | Revit 2022 | 2024
 Revit.Views | View.Scale | View.Scale | Revit 2022 | 2024
 Revit.Views | View.TemporarilyIsolateCategory | View.IsolateCategoriesTemporary | Revit 2022 | 2024
