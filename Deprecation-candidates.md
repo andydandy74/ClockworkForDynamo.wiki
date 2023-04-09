@@ -59,6 +59,7 @@ Revit.Selection.Collectors | All Elements of Category+ | All Elements of Categor
 Revit.Selection.Collectors | All Elements of Class+ | All Elements of Class | OOTB node does not support collecting from linked models and has no SchemaGUID filter
 Revit.Selection.Collectors | All Elements of Family Type+ | All Elements of Family Type / FamilyInstance.ByFamilyType | OOTB node does not support system families and collecting from linked models
 Revit.Selection.Miscellaneous | Element.ByID | Element By Id | OOTB node does not support collecting from linked models
+Revit.Views | Schedule.Fields | Schedule.Fields | OOTB node returns non-unwrappable object that has no useful properties
 Revit.Views | View.Duplicate | View.DuplicateView | OOTB node has no input for new view name (instead works with prefix/suffix)
 Revit.Views | View.DuplicateAsDependent | View.DuplicateView | OOTB node has no input for new view name (instead works with prefix/suffix)
 Revit.Views | View.DuplicateWithDetailing | View.DuplicateView | OOTB node has no input for new view name (instead works with prefix/suffix)
@@ -68,4 +69,3 @@ Revit.Views | View.ResetElementOverrides | Element.OverrideInView | OOTB node is
 Script.ControlFlow | Passthrough | --- | No OOTB implemented yet<br>https://github.com/DynamoDS/DynamoWishlist/issues/61
 String.Modify | String.Replace+ | String.Replace | OOTB node can only replace one search term at a time
 String.Modify | String.ReplaceMultiple | String.Replace | OOTB node can only replace one search term at a time
-Revit.Views | Schedule.Fields | Schedule.Fields | OOTB node returns non-unwrappable object that has no useful properties
