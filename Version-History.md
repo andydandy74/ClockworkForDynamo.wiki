@@ -15,6 +15,7 @@
 - Category.SetMaterial
 - FamilyDocument.Properties
 - ParameterFilterElement.Parameters
+- VersionNumber.Compare (replaces VersionNumber.ToInteger)
 - View3D.SetSectionBox
 
 ### Revit version compatibility:
