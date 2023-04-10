@@ -32,7 +32,35 @@
 - Element.SetName now automatically replaces illegal characters in names
 - Room.Boundaries now correctly identifies room bounding elements for all segments of walls protruding into a room
 - Room.Finishes now supports room bounding elements in linked models
-- Renamed "All Elements Of Type+", "Document.ElementTypes" and "ElementType.ByName" to "All Elements Of Class+", "Document.ElementClasses" and "ElementClass.ByName" to reflect nomenclature changes in OOTB Dynamo introduced with the Revit 2023 version
+- Renamed "All Elements Of Type+", "Document.ElementTypes" and "ElementType.ByName" to "All Elements Of Class+", "Document.ElementClasses" and "ElementClass.ByName" to reflect nomenclature changes in OOTB nodes introduced with the Revit 2023 version
+- Rewrote many nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
+   - Array.AssociatedFamilyParameter
+   - Assembly.Disassemble
+   - Assembly.Members
+   - Dimension.AssociatedFamilyParameter
+   - Element.AssociatedFamilyParameters
+   - Element.ElementType+
+   - Element.IsRelatedToMass
+   - Family.HasRoomCalculationPoint
+   - FileSystem.FileSize
+   - FootingType.BreaksAtInserts
+   - Group.Members
+   - GroupType.Groups
+   - ImportInstance.IsLinked
+   - List.ReplaceItemAtIndex+
+   - Object.Members
+   - Object.MembersByName
+   - Part.SourceElement
+   - RoomTag.Room
+   - SelectionSet.Elements
+   - Sheet.Scale
+   - Sheet.Schedules
+   - String.ReplaceIllegalFilenameCharacters
+   - String.ReplaceIllegalRevitCharacters
+   - Topography.IsSubregion
+   - View.IsPerspective
+   - View.IsViewTemplate+
+   - View.Scale
 
 ### Bug fixes:
 - Fixed a stability issue that had previously caused graphs to crash when being re-run (contribution by [Deniz Maral](https://github.com/denizmaral)). Affected nodes (most nodes with category inputs):
