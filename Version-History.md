@@ -73,6 +73,7 @@
    - Category.Subcategories
    - Category.Type
    - Document.ProjectParametersByCategory
+   - Element.Category+
    - Element.IsOfCategory
    - View.CategoryIsVisible
    - View.TemporarilyIsolateCategory
