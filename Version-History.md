@@ -27,6 +27,7 @@
 
 ### Changes:
 - Support for documentation browser view extension
+- Added deprecation warnings to node descriptions
 - Fixed node naming for all nested nodes
 - Assembly.Members now works with assemblies in linked models as well
 - Element.SetName now automatically replaces illegal characters in names
