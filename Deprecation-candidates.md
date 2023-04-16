@@ -5,7 +5,6 @@ Category | Clockwork node | OOTB node | When to switch to OOTB node | Deprecatio
 -- | -- | -- | -- | --
 List.Inspect | Booleans.AnyFalse | AnyFalse | Revit 2022 | 2024
 List.Inspect | Booleans.AnyTrue | AnyTrue | Revit 2022 | 2024
-Revit.Elements | Element.SuperComponent | Element.GetParentElement | Revit 2022 | 2024
 Revit.Elements | FamilyType.FamilyName | ElementType.FamilyName | Revit 2021 | 2023
 Revit.Elements | Group.Members | Group.GetMembers | Revit 2021 | 2023
 Revit.Elements | TextElement.Text | ModelText.Text / TextNote.Text | Revit 2021 | 2023
@@ -45,6 +44,7 @@ Revit.Elements | Element.Materials+ | Element.GetMaterials | OOTB node does not 
 Revit.Elements | Element.Name+ | Element.Name etc. | OOTB node doesn’t support all element types (hence multiple OOTB nodes for retrieving names) and doesn’t return localized names (if available)
 Revit.Elements | Element.Panels | CurtainPanel.ByElement | OOTB node fails when curtain wall contains doors or windows<br>https://github.com/DynamoDS/DynamoRevit/issues/2302
 Revit.Elements | Element.SubComponents | Element.GetChildElements | OOTB node doesn’t support combined geometry elements in families
+Revit.Elements | Element.SuperComponent | Element.GetParentElement | OOTB node doesn't support topography subregions
 Revit.Elements | ElevationMarker.Views | ElevationMarker.GetView | OOTB node requires user to specify index of view
 Revit.Elements | Family.Types+ | Family.Types | OOTB node doesn't support elements in linked models
 Revit.Elements | FamilyParameter. GetValueByFamilyType | FamilyDocument. GetParameterValueByName | OOTB node doesn’t automatically use the current FamilyDocument, instead requires a FamilyDocument object as input
