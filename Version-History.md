@@ -15,6 +15,7 @@
 - Category.SetMaterial
 - FamilyDocument.Properties
 - ParameterFilterElement.Parameters
+- ScheduleField.Parameter
 - VersionNumber.Compare (replaces VersionNumber.ToInteger)
 - View3D.SetSectionBox
 
