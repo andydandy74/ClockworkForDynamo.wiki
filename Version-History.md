@@ -14,6 +14,7 @@
 - Category.ResetMaterial
 - Category.SetMaterial
 - FamilyDocument.Properties
+- GenericForm.IsSolid
 - ParameterFilterElement.Parameters
 - ScheduleField.Parameter
 - VersionNumber.Compare (replaces VersionNumber.ToInteger)
