@@ -34,7 +34,7 @@
 - Assembly.Members now works with assemblies in linked models as well
 - Element.SetName now automatically replaces illegal characters in names
 - Element.SuperComponent now also supports topography subregions
-- Room.Boundaries now correctly identifies room bounding elements for all segments of walls protruding into a room
+- Room.Boundaries now correctly identifies room bounding elements for all segments of walls or columns protruding into a room
 - Room.Finishes now supports room bounding elements in linked models
 - Renamed "All Elements Of Type+", "Document.ElementTypes" and "ElementType.ByName" to "All Elements Of Class+", "Document.ElementClasses" and "ElementClass.ByName" to reflect nomenclature changes in OOTB nodes introduced with the Revit 2023 version
 - Rewrote many nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
