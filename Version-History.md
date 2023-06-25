@@ -83,7 +83,7 @@
    - View.TemporarilyIsolateCategory
 - Element.Category+ now processes list correctly that contain SketchPlane objects
 - Element.Name+ now correctly returns the names of areas and topography elements
-- Fixed an issue in Element.Location+ where the node would fail when processing locations of super short line-based elements. It will now return a their location as a Point instead of a Curve.
+- Fixed an issue in Element.Location+ where the node would fail when processing locations of super short line-based elements. It will now return their location as a Point instead of a Curve.
 - ParameterFilterElement.FilterRuleString now discards system parameters with unresolvable names
 
 ## 2.4.0
