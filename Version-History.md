@@ -8,8 +8,6 @@
 # Clockwork for Dynamo 2.x
 
 ## 2.6.0
-(Not yet published)
-
 ### New nodes:
 - Category.ResetMaterial
 - Category.SetMaterial
