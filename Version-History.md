@@ -7,6 +7,11 @@
 
 # Clockwork for Dynamo 2.x
 
+## 2.12.0
+(not yet released)
+### Changes:
+- System.Version now supports Windows 11
+
 ## 2.6.0
 ### New nodes:
 - Category.ResetMaterial
