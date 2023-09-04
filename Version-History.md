@@ -5,6 +5,9 @@
 ### Changes:
 - System.Version now supports Windows 11
 
+### Bug fixes:
+- Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when passed an in-place floor / roof family 
+
 ## 2.6.0
 ### New nodes:
 - Category.ResetMaterial
