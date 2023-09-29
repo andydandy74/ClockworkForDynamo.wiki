@@ -3,6 +3,7 @@
 ## 2.12.0
 (not yet released)
 ### Changes:
+- Element.SubComponents now supports MultiSegmentGrids
 - System.Version now supports Windows 11
 
 ### Bug fixes:
