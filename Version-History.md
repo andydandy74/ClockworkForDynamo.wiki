@@ -2,6 +2,9 @@
 
 ## 2.12.0
 (not yet released)
+### Revit version compatibility:
+- All nodes checked against Revit 2024.1 / Dynamo 2.18
+
 ### Changes:
 - Element.Level now supports ramps
 - Element.SubComponents now supports MultiSegmentGrids
