@@ -8,7 +8,8 @@
 - System.Version now supports Windows 11
 
 ### Bug fixes:
-- Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when passed an in-place floor / roof family 
+- Element.Category now will not fail when receiving an element with an empty Category property
+- Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 
 ## 2.6.0
 ### New nodes:
