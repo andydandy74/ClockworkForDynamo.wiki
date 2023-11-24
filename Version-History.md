@@ -15,6 +15,7 @@
 - Element.Category now will not fail when receiving an element with an empty Category property
 - Element.SuperComponent now should support beams in beam systems again
 - Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
+- List.ReplaceItemAtndex+ will now replace multiple indices with a singleton again
 
 ## 2.6.0
 ### New nodes:
