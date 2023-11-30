@@ -7,13 +7,14 @@
 
 ### Changes:
 - Element.Level now supports ramps
+- Element.Location+ now supports rectangular wall openings
 - Element.SubComponents now supports MultiSegmentGrids
 - Element.SuperComponent now supports MultiSegmentGrids
 - System.Version now supports Windows 11
 
 ### Bug fixes:
 - Element.Category now will not fail when receiving an element with an empty Category property
-- Element.SuperComponent now should support beams in beam systems again
+- Element.SuperComponent now supports beams in beam systems again
 - Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - List.ReplaceItemAtndex+ will now replace multiple indices with a singleton again
 
