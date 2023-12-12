@@ -17,6 +17,7 @@
 - Element.SuperComponent now supports beams in beam systems again
 - Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - List.ReplaceItemAtndex+ will now replace multiple indices with a singleton again
+- List.ReplaceItemAtndex+ will now return the original list whenn passed a null index
 
 ## 2.6.0
 ### New nodes:
