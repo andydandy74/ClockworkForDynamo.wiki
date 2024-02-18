@@ -16,7 +16,8 @@
 - Element.Category now will not fail when receiving an element with an empty Category property
 - Element.SuperComponent now supports beams in beam systems again
 - Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
-- Grid.Plane will now function properly again
+- Grid.Plane will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
+- List.ReplaceEmptyLists will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
 - List.ReplaceItemAtIndex+ will now replace multiple indices with a singleton again
 - List.ReplaceItemAtIndex+ will now return the original list when passed a null index
 
