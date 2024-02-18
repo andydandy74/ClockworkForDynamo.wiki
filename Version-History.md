@@ -11,6 +11,9 @@
 - Element.SubComponents now supports MultiSegmentGrids
 - Element.SuperComponent now supports MultiSegmentGrids
 - System.Version now supports Windows 11
+- These duplication nodes now automatically replace illegal characters in names:
+   - FamilyType.Duplicate
+   - Material.Duplicate
 - Rewrote more nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
    - FamilyType.Duplicate
    - Material.Duplicate 
