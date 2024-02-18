@@ -3,7 +3,7 @@
 ## 2.12.0
 (not yet released)
 ### Revit version compatibility:
-- All nodes checked against Revit 2024.1 / Dynamo 2.18
+- All nodes checked against Revit 2024.2 / Dynamo 2.19
 
 ### Changes:
 - Element.Level now supports ramps
