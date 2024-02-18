@@ -11,6 +11,9 @@
 - Element.SubComponents now supports MultiSegmentGrids
 - Element.SuperComponent now supports MultiSegmentGrids
 - System.Version now supports Windows 11
+- Rewrote more nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
+   - FamilyType.Duplicate
+   - Material.Duplicate 
 
 ### Bug fixes:
 - Element.Category now will not fail when receiving an element with an empty Category property
