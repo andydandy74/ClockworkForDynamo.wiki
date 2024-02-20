@@ -12,14 +12,18 @@
 - Element.SuperComponent now supports MultiSegmentGrids
 - System.Version now supports Windows 11
 - CODE BREAKING CHANGE - These separator nodes have been simplified in that the SketchPlane input has been removed:
+   - AreaSeparator.FromCurve
    - RoomSeparator.FromCurve
+   - SpaceSeparator.FromCurve
 - These duplication nodes now automatically replace illegal characters in names:
    - FamilyType.Duplicate
    - Material.Duplicate
 - Rewrote more nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
+   - AreaSeparator.FromCurve
    - FamilyType.Duplicate
    - Material.Duplicate 
    - RoomSeparator.FromCurve
+   - SpaceSeparator.FromCurve
 
 ### Bug fixes:
 - Element.Category now will not fail when receiving an element with an empty Category property
