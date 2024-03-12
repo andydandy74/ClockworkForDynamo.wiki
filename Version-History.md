@@ -26,7 +26,8 @@
    - SpaceSeparator.FromCurve
 
 ### Bug fixes:
-- Element.Category now will not fail when receiving an element with an empty Category property
+- Element.Category+ now will not fail when receiving an element with an empty Category property
+- Element.Category+ now will not fail when receiving an empty list
 - Element.SuperComponent now supports beams in beam systems again
 - Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - Grid.Plane will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
