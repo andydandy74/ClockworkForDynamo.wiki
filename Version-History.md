@@ -6,6 +6,7 @@
 - All nodes checked against Revit 2024.2 / Dynamo 2.19
 
 ### Changes:
+- Document.SaveAs can now save project and family templates, too
 - Element.Level now supports ramps
 - Element.Location+ now supports rectangular wall openings
 - Element.SubComponents now supports MultiSegmentGrids
