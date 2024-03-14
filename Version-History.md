@@ -6,6 +6,7 @@
 - All nodes checked against Revit 2024.2 / Dynamo 2.19
 
 ### Changes:
+- Dimension.ReferencedElements now returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model).
 - Document.SaveAs can now save project and family templates, too
 - Element.Level now supports ramps
 - Element.Location+ now supports rectangular wall openings
