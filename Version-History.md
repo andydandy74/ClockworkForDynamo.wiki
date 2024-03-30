@@ -20,6 +20,9 @@
 - These duplication nodes now automatically replace illegal characters in names:
    - FamilyType.Duplicate
    - Material.Duplicate
+   - View.duplicate
+   - View.DuplicateAsDependent
+   - View.DuplicateWithDetailing
 - Rewrote more nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
    - AreaSeparator.FromCurve
    - FamilyType.Duplicate
