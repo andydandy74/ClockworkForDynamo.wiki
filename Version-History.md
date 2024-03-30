@@ -24,6 +24,7 @@
    - View.DuplicateAsDependent
    - View.DuplicateWithDetailing
 - Rewrote more nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
+   - All Families of Category
    - AreaSeparator.FromCurve
    - FamilyType.Duplicate
    - Material.Duplicate 
@@ -31,6 +32,8 @@
    - SpaceSeparator.FromCurve
 
 ### Bug fixes:
+- All Families Of Category now will return an empty list instead of null if no families of the given category are found
+- All Families Of Category now will return an empty list instead of null when passed an invalid category
 - Element.Category+ now will not fail when receiving an element with an empty Category property
 - Element.Category+ now will not fail when receiving an empty list
 - Element.SuperComponent now supports beams in beam systems again
