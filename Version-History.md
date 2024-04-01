@@ -6,6 +6,7 @@
 - All nodes checked against Revit 2024.2 / Dynamo 2.19
 - Added support for TopoSolids in these nodes:
    - Element.Host+
+   - Element.Location+
    - Element.SubComponents
    - Element.SuperComponent
 
@@ -15,6 +16,7 @@
 - Element.Host+ now supports Toposurface subregions
 - Element.Level now supports ramps
 - Element.Location+ now supports rectangular wall openings
+- Element.Location+ now has improved support for sketch-based elements
 - Element.SubComponents now supports MultiSegmentGrids and Toposurfaces
 - Element.SuperComponent now supports MultiSegmentGrids
 - System.Version now supports Windows 11
