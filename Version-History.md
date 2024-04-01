@@ -17,11 +17,11 @@
 - Element.SubComponents now supports MultiSegmentGrids and Toposurfaces
 - Element.SuperComponent now supports MultiSegmentGrids
 - System.Version now supports Windows 11
-- CODE BREAKING CHANGE - These separator nodes have been simplified in that the SketchPlane input has been removed:
+- CODE BREAKING CHANGE - The separator nodes have been simplified in that the SketchPlane input has been removed (SketchPlane will now automatically be derived from given floor/area plan). Any curves passed to the nodes will now automatically be projected on the SketchPlane. Affected nodes:
    - AreaSeparator.FromCurve
    - RoomSeparator.FromCurve
    - SpaceSeparator.FromCurve
-- These duplication nodes now automatically replace illegal characters in names:
+- The duplication nodes now automatically replace illegal characters in names:
    - FamilyType.Duplicate
    - Material.Duplicate
    - View.duplicate
