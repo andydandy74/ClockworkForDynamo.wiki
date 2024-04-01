@@ -4,9 +4,10 @@
 (not yet released)
 ### Revit version compatibility:
 - All nodes checked against Revit 2024.2 / Dynamo 2.19
-- Element.Host+ now supports TopoSolid subdivisions
-- Element.SubComponents now supports TopoSolids
-- Element.SuperComponent now supports TopoSolid subdivisions
+- Added support for TopoSolids in these nodes:
+   - Element.Host+
+   - Element.SubComponents
+   - Element.SuperComponent
 
 ### Changes:
 - Dimension.ReferencedElements now returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model).
