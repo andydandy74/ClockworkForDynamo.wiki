@@ -16,8 +16,7 @@
 - Document.SaveAs can now save project and family templates, too (suggested by [jake1108](https://github.com/jake1108))
 - Element.Host+ now supports Toposurface subregions
 - Element.Level now supports ramps
-- Element.Location+ now supports rectangular wall openings
-- Element.Location+ now has improved support for sketch-based elements
+- Element.Location+ now supports rectangular wall openings and has improved support for sketch-based elements
 - Element.SubComponents now supports MultiSegmentGrids and Toposurfaces
 - Element.SuperComponent now supports MultiSegmentGrids
 - System.Version now supports Windows 11
@@ -43,17 +42,14 @@
 ### Bug fixes:
 - All Elements Of Category+ now will return an empty list instead of null when passed an invalid category
 - All Elements Of Family Type now will return an empty list instead of null when passed an invalid element type
-- All Families Of Category now will return an empty list instead of null if no families of the given category are found
-- All Families Of Category now will return an empty list instead of null when passed an invalid category
+- All Families Of Category now will return an empty list instead of null if no families of the given category are found or when passed an invalid category
 - All Family Types Of Category+ now will return an empty list instead of null when passed an invalid category
-- Element.Category+ now will not fail when receiving an element with an empty Category property
-- Element.Category+ now will not fail when receiving an empty list
+- Element.Category+ now will not fail when receiving an empty list or an element with an empty Category property
 - Element.SuperComponent now supports beams in beam systems again
 - Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - Grid.Plane will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
 - List.ReplaceEmptyLists will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
-- List.ReplaceItemAtIndex+ will now replace multiple indices with a singleton again
-- List.ReplaceItemAtIndex+ will now return the original list when passed a null index
+- List.ReplaceItemAtIndex+ will now replace multiple indices with a singleton again and return the original list when passed a null index
 
 ## 2.6.0
 ### New nodes:
