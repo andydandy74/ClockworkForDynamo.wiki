@@ -15,6 +15,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or
 - **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
 - ~~**Element.IsOfCategory**: Use Clockwork's ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.~~ (re-added in 2.3.0)
 - **Material.Properties**: Use built-in nodes ```Material.Color```, ```Material.MaterialClass```, ```Material.Shininess```, ```Material.Smoothness``` & ```Material.Transparency``` instead.
+- **Topography.IsSubregion**: Use Clockwork's ```Element.SuperComponent``` and compare result against ```null```.
 - **VersionNumber.ToInteger**: Use new Clockwork node ```VersionNumber.Compare``` instead.
 
 ## Clockwork for Dynamo 1.x
