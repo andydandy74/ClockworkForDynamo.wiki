@@ -33,6 +33,7 @@
 - Rewrote more nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
    - All Families of Category
    - AreaSeparator.FromCurve
+   - Element.Location+
    - FamilyType.Duplicate
    - Material.Duplicate 
    - RoomSeparator.FromCurve
