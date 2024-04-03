@@ -15,6 +15,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or
 - **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
 - ~~**Element.IsOfCategory**: Use Clockwork's ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.~~ (re-added in 2.3.0)
 - **FamilyType.FamilyName**: Use built-in node ```ElementType.FamilyName``` instead.
+- **Floor.ResetSlabShape**: Use Clockwork's ```Element.ResetSlabShape``` (formerly ```Roof.ResetSlabShape```) instead.
 - **Group.Members**: Use built-in node ```Group.GetMembers``` instead.
 - **Material.Properties**: Use built-in nodes ```Material.Color```, ```Material.MaterialClass```, ```Material.Shininess```, ```Material.Smoothness``` & ```Material.Transparency``` instead.
 - **TextElement.Text**: Use built-in nodes ```ModelText.Text``` and ```TextNote.Text``` respectively instead.
