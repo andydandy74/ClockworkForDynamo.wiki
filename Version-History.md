@@ -51,7 +51,7 @@
 - List.ReplaceEmptyLists will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
 - List.ReplaceItemAtIndex+ will now replace multiple indices with a singleton again and return the original list when passed a null index
 
-### Deprecation
+### Deprecation:
 The following nodes were removed:
 - FamilyType.FamilyName
 - Group.Members
