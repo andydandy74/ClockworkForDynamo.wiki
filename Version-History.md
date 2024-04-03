@@ -8,6 +8,7 @@
 - Added support for TopoSolids in these nodes:
    - Element.Host+
    - Element.Location+
+   - Element.ResetSlabShape
    - Element.SubComponents
    - Element.SuperComponent
 
@@ -35,6 +36,7 @@
    - All Families of Category
    - AreaSeparator.FromCurve
    - Element.Location+
+   - Element.ResetSlabShape
    - FamilyInstance.ByPointInView
    - FamilyType.Duplicate
    - Material.Duplicate 
@@ -56,6 +58,7 @@
 ### Deprecation:
 The following nodes were removed:
 - FamilyType.FamilyName
+- Floor.ResetSlabShape
 - Group.Members
 - TextElement.Text
 - Topography.IsSubregion
