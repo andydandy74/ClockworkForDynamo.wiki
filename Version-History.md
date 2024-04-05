@@ -24,11 +24,11 @@
 - Element.SuperComponent now supports MultiSegmentGrids
 - FamilyInstance.ByPointInView now supports placing family instances in multiple views (suggested by [saw31](https://github.com/saw31)) using multiple family types
 - System.Version now supports Windows 11
-- CODE BREAKING CHANGE - The separator nodes have been simplified in that the SketchPlane input has been removed (SketchPlane will now automatically be derived from given floor/area plan). Any curves passed to the nodes will now automatically be projected on the SketchPlane. Affected nodes:
+- CODE BREAKING CHANGE - All separator nodes have been simplified in that the SketchPlane input has been removed (SketchPlane will now automatically be derived from given floor/area plan). Aditionally, any curves passed to the nodes will now automatically be projected onto the sketchplane. Affected nodes:
    - AreaSeparator.FromCurve
    - RoomSeparator.FromCurve
    - SpaceSeparator.FromCurve
-- The duplication nodes now automatically replace illegal characters in names:
+- All duplication nodes now automatically replace illegal characters in names. Affected nodes:
    - FamilyType.Duplicate
    - Material.Duplicate
    - View.duplicate
