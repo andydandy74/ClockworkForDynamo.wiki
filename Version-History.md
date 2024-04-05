@@ -9,6 +9,7 @@
    - Element.Host+
    - Element.Location+
    - Element.ResetSlabShape
+   - Element.SlabShapeByPoints
    - Element.SlabShapeHasBeenModified
    - Element.SubComponents
    - Element.SuperComponent
@@ -60,6 +61,7 @@
 The following nodes were removed:
 - FamilyType.FamilyName
 - Floor.ResetSlabShape
+- Floor.SlabShapeByPoints
 - Floor.SlabShapeHasBeenModified
 - Group.Members
 - TextElement.Text
