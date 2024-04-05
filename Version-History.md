@@ -41,6 +41,8 @@
    - Element.ResetSlabShape
    - FamilyInstance.ByPointInView
    - FamilyType.Duplicate
+   - FamilyType.SetCompoundLayerMaterial
+   - GroupType.Groups
    - Material.Duplicate 
    - RoomSeparator.FromCurve
    - SpaceSeparator.FromCurve
