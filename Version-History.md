@@ -9,6 +9,7 @@
    - Element.Host+
    - Element.Location+
    - Element.ResetSlabShape
+   - Element.SlabShapeHasBeenModified
    - Element.SubComponents
    - Element.SuperComponent
 
@@ -49,8 +50,8 @@
 - All Families Of Category now will return an empty list instead of null if no families of the given category are found or when passed an invalid category
 - All Family Types Of Category+ now will return an empty list instead of null when passed an invalid category
 - Element.Category+ now will not fail when receiving an empty list or an element with an empty Category property
+- Element.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - Element.SuperComponent now supports beams in beam systems again
-- Floor.SlabShapeHasBeenModified and Roof.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - Grid.Plane will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
 - List.ReplaceEmptyLists will now function properly again (cause was an issue in a nested List.ReplaceItemAtIndex+ node)
 - List.ReplaceItemAtIndex+ will now replace multiple indices with a singleton again and return the original list when passed a null index
@@ -59,6 +60,7 @@
 The following nodes were removed:
 - FamilyType.FamilyName
 - Floor.ResetSlabShape
+- Floor.SlabShapeHasBeenModified
 - Group.Members
 - TextElement.Text
 - Topography.IsSubregion
