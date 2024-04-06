@@ -42,6 +42,7 @@
    - Element.CopyByVector
    - Element.CopyToLevel
    - Element.Location+
+   - Element.Materials+
    - Element.ResetSlabShape
    - FamilyInstance.ByPointInView
    - FamilyType.Duplicate
