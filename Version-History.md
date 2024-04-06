@@ -18,6 +18,7 @@
 - Dimension.ReferencedElements now better supports linked models. It returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model).
 - Document.SaveAs can now save project and family templates, too (suggested by [jake1108](https://github.com/jake1108))
 - Element.CopyByVector now supports single elements and multiple vectors
+- Element.CopyToLevel now supports single elements and multiple levels
 - Element.Host+ now supports Toposurface subregions
 - Element.Level now supports ramps
 - Element.Location+ now supports rectangular wall openings and has improved support for sketch-based elements
@@ -39,6 +40,7 @@
    - All Families of Category
    - AreaSeparator.FromCurve
    - Element.CopyByVector
+   - Element.CopyToLevel
    - Element.Location+
    - Element.ResetSlabShape
    - FamilyInstance.ByPointInView
