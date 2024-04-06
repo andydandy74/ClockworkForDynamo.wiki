@@ -24,7 +24,7 @@
 - Element.Location+ now supports rectangular wall openings and has improved support for sketch-based elements
 - Element.SubComponents now supports MultiSegmentGrids and Toposurfaces
 - Element.SuperComponent now supports MultiSegmentGrids
-- FamilyInstance.ByPointInView now supports placing family instances in multiple views (suggested by [saw31](https://github.com/saw31)) using multiple family types
+- FamilyInstance.ByPointInView now supports multiple views (suggested by [saw31](https://github.com/saw31)) and multiple family types
 - System.Version now supports Windows 11
 - CODE BREAKING CHANGE - All separator nodes have been simplified in that the SketchPlane input has been removed (SketchPlane will now automatically be derived from given floor/area plan). Aditionally, any curves passed to the nodes will now automatically be projected onto the sketchplane. Affected nodes:
    - AreaSeparator.FromCurve
