@@ -64,17 +64,16 @@
 - List.ReplaceItemAtIndex+ will now replace multiple indices with a singleton again and return the original list when passed a null index
 
 ### Deprecation:
-The following nodes were removed:
-- FamilyType.FamilyName
-- Floor.ResetSlabShape
-- Floor.SlabShapeByPoints
-- Floor.SlabShapeHasBeenModified
-- Group.Members
-- TextElement.Text
-- Topography.IsSubregion
-- WallType.Kind
-
-See https://github.com/andydandy74/ClockworkForDynamo/wiki/Deprecated-Nodes-&-Packages#clockwork-for-dynamo-2x for more information.
+- The following nodes were removed:
+   - FamilyType.FamilyName
+   - Floor.ResetSlabShape
+   - Floor.SlabShapeByPoints
+   - Floor.SlabShapeHasBeenModified
+   - Group.Members
+   - TextElement.Text
+   - Topography.IsSubregion
+   - WallType.Kind
+- See https://github.com/andydandy74/ClockworkForDynamo/wiki/Deprecated-Nodes-&-Packages#clockwork-for-dynamo-2x for more information.
 
 ## 2.6.0
 ### New nodes:
