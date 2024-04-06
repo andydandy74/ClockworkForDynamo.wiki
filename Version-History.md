@@ -36,7 +36,7 @@
    - View.duplicate
    - View.DuplicateAsDependent
    - View.DuplicateWithDetailing
-- Rewrote more nodes in an ongoing effort to get rid of nested TurnIntoList nodes:
+- Rewrote more nodes in an ongoing effort to get rid of nested custom nodes (mostly TurnIntoList & ReturnListOrSingleValue nodes):
    - All Families of Category
    - AreaSeparator.FromCurve
    - Element.CopyByVector
