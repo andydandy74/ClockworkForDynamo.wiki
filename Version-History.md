@@ -39,6 +39,7 @@
 - Rewrote more nodes in an ongoing effort to get rid of nested custom nodes (mostly TurnIntoList & ReturnListOrSingleValue nodes):
    - All Families of Category
    - AreaSeparator.FromCurve
+   - Element.Area
    - Element.CopyByVector
    - Element.CopyToLevel
    - Element.Location+
