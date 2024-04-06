@@ -47,7 +47,8 @@
    - FamilyType.Duplicate
    - FamilyType.SetCompoundLayerMaterial
    - GroupType.Groups
-   - Material.Duplicate 
+   - Material.Duplicate
+   - Room.Finishes
    - RoomSeparator.FromCurve
    - SpaceSeparator.FromCurve
 
