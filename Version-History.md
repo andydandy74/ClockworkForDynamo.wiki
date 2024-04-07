@@ -30,8 +30,9 @@
    - AreaSeparator.FromCurve
    - RoomSeparator.FromCurve
    - SpaceSeparator.FromCurve
-- All duplication nodes now automatically replace illegal characters in names. Affected nodes:
+- All nodes that include element naming now automatically replace illegal characters in names. Affected nodes:
    - FamilyType.Duplicate
+   - Group.FromElements
    - Material.Duplicate
    - View.Duplicate
    - View.DuplicateAsDependent
