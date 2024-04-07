@@ -47,8 +47,10 @@
    - Element.Materials+
    - Element.ResetSlabShape
    - FamilyInstance.ByPointInView
+   - FamilyType.CompoundStructureLayers
    - FamilyType.Duplicate
    - FamilyType.SetCompoundLayerMaterial
+   - FamilyType.SetCompoundLayerWidth
    - GroupType.Groups
    - Material.Duplicate
    - Room.Finishes
