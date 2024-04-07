@@ -33,7 +33,7 @@
 - All duplication nodes now automatically replace illegal characters in names. Affected nodes:
    - FamilyType.Duplicate
    - Material.Duplicate
-   - View.duplicate
+   - View.Duplicate
    - View.DuplicateAsDependent
    - View.DuplicateWithDetailing
 - Rewrote more nodes in an ongoing effort to get rid of nested custom nodes (mostly TurnIntoList & ReturnListOrSingleValue nodes):
