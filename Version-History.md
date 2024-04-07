@@ -34,6 +34,7 @@
    - FamilyType.Duplicate
    - Group.FromElements
    - Material.Duplicate
+   - Sheet.PlaceholderByNumberAndName
    - View.Duplicate
    - View.DuplicateAsDependent
    - View.DuplicateWithDetailing
@@ -56,6 +57,7 @@
    - Material.Duplicate
    - Room.Finishes
    - RoomSeparator.FromCurve
+   - Sheet.PlaceholderByNumberAndName
    - SpaceSeparator.FromCurve
 
 ### Bug fixes:
