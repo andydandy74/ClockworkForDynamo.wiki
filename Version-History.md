@@ -31,6 +31,7 @@
    - RoomSeparator.FromCurve
    - SpaceSeparator.FromCurve
 - All nodes that include element naming now automatically replace illegal characters in names. Affected nodes:
+   - Assembly.FromElements
    - FamilyType.Duplicate
    - Group.FromElements
    - Material.Duplicate
