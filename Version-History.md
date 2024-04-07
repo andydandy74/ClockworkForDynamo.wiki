@@ -34,6 +34,7 @@
    - FamilyType.Duplicate
    - Group.FromElements
    - Material.Duplicate
+   - SelectionSet.ByElements
    - Sheet.PlaceholderByNumberAndName
    - View.Duplicate
    - View.DuplicateAsDependent
