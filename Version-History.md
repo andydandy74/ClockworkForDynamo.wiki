@@ -15,6 +15,7 @@
    - Element.SuperComponent
 
 ### Changes:
+- Assembly.RemoveMembers now additionally outputs a boolean to indicate success/failure
 - Dimension.ReferencedElements now better supports linked models. It returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model).
 - Document.SaveAs can now save project and family templates, too (suggested by [jake1108](https://github.com/jake1108))
 - Element.CopyByVector now supports single elements and multiple vectors
@@ -43,6 +44,7 @@
 - Rewrote more nodes in an ongoing effort to get rid of nested custom nodes (mostly TurnIntoList & ReturnListOrSingleValue nodes):
    - All Families of Category
    - AreaSeparator.FromCurve
+   - Assembly.RemoveMembers
    - Document.ProjectPosition
    - Element.Area
    - Element.CopyByVector
