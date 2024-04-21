@@ -2,6 +2,9 @@
 
 ## 2.12.0
 (not yet released)
+### New nodes:
+- Element.Assembly
+
 ### Revit version compatibility:
 - All nodes checked against Revit 2024.2 / Dynamo 2.19
    - Fixed a transaction-related bug in Element.MoveToPoint (contribution by [Deniz Maral](https://github.com/denizmaral))
