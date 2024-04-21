@@ -17,8 +17,14 @@
    - Element.SubComponents
    - Element.SuperComponent
 
+### Code breaking changes:
+- Assembly.FromElements now either accepts a single name with a flat list of elements or a list of names with a nested list of elements
+- All separator nodes have been simplified in that the SketchPlane input has been removed (SketchPlane will now automatically be derived from given floor/area plan). Aditionally, any curves passed to the nodes will now automatically be projected onto the sketchplane. Affected nodes:
+   - AreaSeparator.FromCurve
+   - RoomSeparator.FromCurve
+   - SpaceSeparator.FromCurve
+
 ### Changes:
-- CODE BREAKING CHANGE - Assembly.FromElements now either accepts a single name with a flat list of elements or a list of names with a nested list of elements
 - Assembly.RemoveMembers now additionally outputs a boolean to indicate success/failure
 - Dimension.ReferencedElements now better supports linked models. It returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model).
 - Document.SaveAs can now save project and family templates, too (suggested by [jake1108](https://github.com/jake1108))
@@ -31,10 +37,6 @@
 - Element.SuperComponent now supports MultiSegmentGrids
 - FamilyInstance.ByPointInView now supports multiple views (suggested by [saw31](https://github.com/saw31)) and multiple family types
 - System.Version now supports Windows 11
-- CODE BREAKING CHANGE - All separator nodes have been simplified in that the SketchPlane input has been removed (SketchPlane will now automatically be derived from given floor/area plan). Aditionally, any curves passed to the nodes will now automatically be projected onto the sketchplane. Affected nodes:
-   - AreaSeparator.FromCurve
-   - RoomSeparator.FromCurve
-   - SpaceSeparator.FromCurve
 - All nodes that include element naming now automatically replace illegal characters in names. Affected nodes:
    - Assembly.FromElements
    - FamilyType.Duplicate
@@ -71,7 +73,7 @@
 
 ### Bug fixes:
 - All Elements Of Category+ now will return an empty list instead of null when passed an invalid category
-- All Elements Of Family Type now will return an empty list instead of null when passed an invalid element type
+- All Elements Of Family Type+ now will return an empty list instead of null when passed an invalid element type
 - All Families Of Category now will return an empty list instead of null if no families of the given category are found or when passed an invalid category
 - All Family Types Of Category+ now will return an empty list instead of null when passed an invalid category
 - Assembly.FromElements will return null instead of failing entirely if the assembly creation fails
