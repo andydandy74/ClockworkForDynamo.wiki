@@ -23,6 +23,7 @@
    - AreaSeparator.FromCurve
    - RoomSeparator.FromCurve
    - SpaceSeparator.FromCurve
+- Also see list of deprecated nodes below
 
 ### Changes:
 - Assembly.RemoveMembers now additionally outputs a boolean to indicate success/failure
@@ -33,6 +34,7 @@
 - Element.Host+ now supports Toposurface subregions
 - Element.Level now supports ramps
 - Element.Location+ now supports rectangular wall openings and has improved support for sketch-based elements
+- Element.SetType (formerly FamilyInstance.SetType) should now support most Revit element types
 - Element.SubComponents now supports MultiSegmentGrids and Toposurfaces
 - Element.SuperComponent now supports MultiSegmentGrids
 - FamilyInstance.ByPointInView now supports multiple views (suggested by [saw31](https://github.com/saw31)) and multiple family types
@@ -59,6 +61,7 @@
    - Element.Location+
    - Element.Materials+
    - Element.ResetSlabShape
+   - Element.SetType
    - FamilyInstance.ByPointInView
    - FamilyType.CompoundStructureLayers
    - FamilyType.Duplicate
@@ -87,11 +90,13 @@
 
 ### Deprecation:
 - The following nodes were removed:
+   - Dimension.SetType
    - FamilyType.FamilyName
    - Floor.ResetSlabShape
    - Floor.SlabShapeByPoints
    - Floor.SlabShapeHasBeenModified
    - Group.Members
+   - RoomTag.SetType
    - TextElement.Text
    - Topography.IsSubregion
    - WallType.Kind
