@@ -90,7 +90,6 @@
    - Floor.SlabShapeByPoints
    - Floor.SlabShapeHasBeenModified
    - Group.Members
-   - GroupType.Groups
    - TextElement.Text
    - Topography.IsSubregion
    - WallType.Kind
