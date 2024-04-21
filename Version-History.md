@@ -18,6 +18,7 @@
    - Element.SuperComponent
 
 ### Changes:
+- CODE BREAKING CHANGE - Assembly.FromElements now either accepts a single name with a flat list of elements or a list of names with a nested list of elements
 - Assembly.RemoveMembers now additionally outputs a boolean to indicate success/failure
 - Dimension.ReferencedElements now better supports linked models. It returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model).
 - Document.SaveAs can now save project and family templates, too (suggested by [jake1108](https://github.com/jake1108))
@@ -47,6 +48,7 @@
 - Rewrote more nodes in an ongoing effort to get rid of nested custom nodes (mostly TurnIntoList & ReturnListOrSingleValue nodes):
    - All Families of Category
    - AreaSeparator.FromCurve
+   - Assembly.FromElements
    - Assembly.RemoveMembers
    - Document.ProjectPosition
    - Element.Area
@@ -72,6 +74,8 @@
 - All Elements Of Family Type now will return an empty list instead of null when passed an invalid element type
 - All Families Of Category now will return an empty list instead of null if no families of the given category are found or when passed an invalid category
 - All Family Types Of Category+ now will return an empty list instead of null when passed an invalid category
+- Assembly.FromElements will return null instead of failing entirely if the assembly creation fails
+- Assembly.FromElements will no longer fail if an assembly with that name already exists
 - Element.Category+ now will not fail when receiving an empty list or an element with an empty Category property
 - Element.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - Element.SuperComponent now supports beams in beam systems again
