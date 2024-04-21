@@ -12,6 +12,7 @@ See [deprecation schedule](https://github.com/andydandy74/ClockworkForDynamo/wik
 
 ## Clockwork for Dynamo 2.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or not migrated from the previous package version at all:
+- **Dimension.SetType**: Use Clockwork's ```Element.SetType``` (formerly ```FamilyInstance.SetType```) instead.
 - **Directory.Contents+**: Use built-in node ```FileSystem.GetDirectoryContents``` instead.
 - ~~**Element.IsOfCategory**: Use Clockwork's ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead.~~ (re-added in 2.3.0)
 - **FamilyType.FamilyName**: Use built-in node ```ElementType.FamilyName``` instead.
@@ -20,6 +21,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or
 - **Floor.SlabShapeHasBeenModified**: Use Clockwork's ```Element.SlabShapeHasBeenModified``` (formerly ```Roof.SlabShapeHasBeenModified```) instead.
 - **Group.Members**: Use built-in node ```Group.GetMembers``` instead.
 - **Material.Properties**: Use built-in nodes ```Material.Color```, ```Material.MaterialClass```, ```Material.Shininess```, ```Material.Smoothness``` & ```Material.Transparency``` instead.
+- **RoomTag.SetType**: Use Clockwork's ```Element.SetType``` (formerly ```FamilyInstance.SetType```) instead.
 - **TextElement.Text**: Use built-in nodes ```ModelText.Text``` and ```TextNote.Text``` respectively instead.
 - **Topography.IsSubregion**: Use Clockwork's ```Element.SuperComponent``` and compare result against ```null```.
 - **VersionNumber.ToInteger**: Use new Clockwork node ```VersionNumber.Compare``` instead.
