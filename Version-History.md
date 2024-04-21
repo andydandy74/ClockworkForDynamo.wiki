@@ -19,6 +19,7 @@
 
 ### Code breaking changes:
 - Assembly.FromElements now either accepts a single name with a flat list of elements or a list of names with a nested list of elements
+- Document.AddLink now only returns the RevitLinkInstance (or null if the model couldn't be linked)
 - All separator nodes have been simplified in that the SketchPlane input has been removed (SketchPlane will now automatically be derived from given floor/area plan). Aditionally, any curves passed to the nodes will now automatically be projected onto the sketchplane. Affected nodes:
    - AreaSeparator.FromCurve
    - RoomSeparator.FromCurve
@@ -52,8 +53,10 @@
 - Rewrote more nodes in an ongoing effort to get rid of nested custom nodes (mostly TurnIntoList & ReturnListOrSingleValue nodes):
    - All Families of Category
    - AreaSeparator.FromCurve
+   - Assembly.AddMembers
    - Assembly.FromElements
    - Assembly.RemoveMembers
+   - Document.AddLink
    - Document.ProjectPosition
    - Element.Area
    - Element.CopyByVector
