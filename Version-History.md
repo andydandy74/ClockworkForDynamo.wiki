@@ -4,6 +4,7 @@
 (not yet released)
 ### New nodes:
 - Element.Assembly
+- RoomTag.IsInRoom
 
 ### Revit version compatibility:
 - All nodes checked against Revit 2024.2 / Dynamo 2.19
