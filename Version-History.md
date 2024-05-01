@@ -80,6 +80,7 @@
    - RoomSeparator.FromCurve
    - Sheet.PlaceholderByNumberAndName
    - SpaceSeparator.FromCurve
+   - View.SetDesignOption
    - View.SetPhase
 
 ### Bug fixes:
