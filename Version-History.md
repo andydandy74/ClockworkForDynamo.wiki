@@ -68,6 +68,7 @@
    - Element.ResetSlabShape
    - Element.SetType
    - FamilyInstance.ByPointInView
+   - FamilyInstance.CopingElements
    - FamilyType.CompoundStructureLayers
    - FamilyType.Duplicate
    - FamilyType.SetCompoundLayerMaterial
