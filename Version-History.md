@@ -80,6 +80,7 @@
    - RoomSeparator.FromCurve
    - Sheet.PlaceholderByNumberAndName
    - SpaceSeparator.FromCurve
+   - View.SetPhase
 
 ### Bug fixes:
 - All Elements Of Category+ now will return an empty list instead of null when passed an invalid category
