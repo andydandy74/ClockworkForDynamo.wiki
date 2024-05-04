@@ -67,6 +67,7 @@
    - Element.Materials+
    - Element.ResetSlabShape
    - Element.SetType
+   - Element.SetWorkset
    - FamilyInstance.ByPointInView
    - FamilyInstance.CopingElements
    - FamilyInstance.HandOrientation
