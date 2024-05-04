@@ -66,6 +66,7 @@
    - Element.Location+
    - Element.Materials+
    - Element.ResetSlabShape
+   - Element.SetMaterialParameterByCategory
    - Element.SetType
    - Element.SetWorkset
    - FamilyInstance.ByPointInView
