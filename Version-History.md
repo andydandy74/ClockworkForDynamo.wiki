@@ -59,6 +59,7 @@
    - Assembly.FromElements
    - Assembly.RemoveMembers
    - Document.AddLink
+   - Document.ProjectParametersByCategory
    - Document.ProjectPosition
    - Element.Area
    - Element.CopyByVector
