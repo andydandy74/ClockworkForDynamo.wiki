@@ -73,6 +73,7 @@
    - FamilyInstance.ByPointInView
    - FamilyInstance.CopingElements
    - FamilyInstance.HandOrientation
+   - FamilyInstance.SetLevel
    - FamilyType.CompoundStructureLayers
    - FamilyType.Duplicate
    - FamilyType.SetCompoundLayerMaterial
