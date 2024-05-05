@@ -30,7 +30,7 @@
 ### Changes:
 - Assembly.AddMembers now supports adding multiple members to multiple assemblies
 - Assembly.RemoveMembers now additionally outputs a boolean to indicate success/failure
-- Dimension.ReferencedElements now better supports linked models. It returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model). Added another extra output port that returns a stable reference to the dimensioned element.
+- Dimension.ReferencedElements now better supports linked models. It returns the actual referenced element for references from linked models (not just the RevitLinkInstance). Added an extra output port that returns the RevitLinkInstance (or null if the referenced element is from the current model). Added another extra output port that returns a stable reference (string representation) to the dimensioned element.
 - Document.SaveAs can now save project and family templates, too (suggested by [jake1108](https://github.com/jake1108))
 - Element.CopyByVector now supports single elements and multiple vectors
 - Element.CopyToLevel now supports single elements and multiple levels
