@@ -41,6 +41,7 @@
 - Element.SubComponents now supports MultiSegmentGrids and Toposurfaces
 - Element.SuperComponent now supports MultiSegmentGrids
 - FamilyInstance.ByPointInView now supports multiple views (suggested by [saw31](https://github.com/saw31)) and multiple family types
+- RevitFaceReference.FromDynamoSurface now also returns a stable reference (string representation) to the face
 - System.Version now supports Windows 11
 - All nodes that include element naming now automatically replace illegal characters in names. Affected nodes:
    - Assembly.FromElements
@@ -81,6 +82,7 @@
    - GroupType.Groups
    - Material.Duplicate
    - RevitFace.FromDynamoSurface
+   - RevitFaceReference.FromDynamoSurface
    - Room.Finishes
    - RoomSeparator.FromCurve
    - Sheet.PlaceholderByNumberAndName
