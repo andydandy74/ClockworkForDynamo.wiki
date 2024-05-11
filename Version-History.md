@@ -80,6 +80,7 @@
    - FamilyType.SetCompoundLayerWidth
    - GroupType.Groups
    - Material.Duplicate
+   - RevitFace.FromDynamoSurface
    - Room.Finishes
    - RoomSeparator.FromCurve
    - Sheet.PlaceholderByNumberAndName
