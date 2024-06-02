@@ -38,6 +38,7 @@
 - Element.Host+ now supports Toposurface subregions
 - Element.Level now supports ramps
 - Element.Location+ now supports rectangular wall openings and has improved support for sketch-based elements
+- Element.Name+ now supports documents
 - Element.SetType (formerly FamilyInstance.SetType) should now support most Revit element types
 - Element.SubComponents now supports MultiSegmentGrids and Toposurfaces
 - Element.SuperComponent now supports MultiSegmentGrids
