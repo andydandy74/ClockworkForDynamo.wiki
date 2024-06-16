@@ -96,9 +96,8 @@
 - All Elements Of Category+ now will return an empty list instead of null when passed an invalid category
 - All Elements Of Family Type+ now will return an empty list instead of null when passed an invalid element type
 - All Families Of Category now will return an empty list instead of null if no families of the given category are found or when passed an invalid category
-- All Family Types Of Category+ now will return an empty list instead of null when passed an invalid category
-- Assembly.FromElements will return null instead of failing entirely if the assembly creation fails
-- Assembly.FromElements will no longer fail if an assembly with that name already exists
+- All Family Types Of Category now will return an empty list instead of null when passed an invalid category
+- Assembly.FromElements will return null instead of failing entirely if the assembly creation fails. It will also no longer fail if an assembly with that name already exists
 - Element.Category+ now will not fail when receiving an empty list or an element with an empty Category property
 - Element.SlabShapeHasBeenModified now will not fail when receiving an in-place floor / roof family
 - Element.SuperComponent now supports beams in beam systems again
