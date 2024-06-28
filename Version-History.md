@@ -1,3 +1,12 @@
+# Clockwork for Dynamo 3.x
+
+## 3.0.0
+(not yet released)
+### Revit version compatibility:
+- All nodes checked against Revit 2025.1 / Dynamo 3.0
+   - AlmostZero: Replaced an obsolete Formula node
+   - Booleans.CountBlocks: Replaced an obsolete Formula node
+
 # Clockwork for Dynamo 2.x
 
 ## 2.12.0
