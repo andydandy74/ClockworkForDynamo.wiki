@@ -38,7 +38,7 @@
    - Element.SlabShapeHasBeenModified
    - Element.SubComponents
    - Element.SuperComponent
-- Backported all [compatibility changes from 3.2.0 version](#320)
+- Backported all compatibility changes from [3.2.0 version](#320)
 
 ### Code breaking changes:
 - Assembly.FromElements now either accepts a single name with a flat list of elements or a list of names with a nested list of elements
