@@ -1,11 +1,19 @@
 # Clockwork for Dynamo 3.x
 
-## 3.0.0
+## 3.2.0
 (not yet released)
 ### Revit version compatibility:
-- All nodes checked against Revit 2025.1 / Dynamo 3.0
-   - AlmostZero: Replaced an obsolete Formula node
-   - Booleans.CountBlocks: Replaced an obsolete Formula node
+- All nodes checked against Revit 2025.2 / Dynamo 3.2 and made changes to the following nodes:
+   - AlmostZero
+   - Booleans.CountBlocks
+   - Buckyball.ByOriginAndRadius
+   - Document.ProjectParameters
+   - Document.ProjectParametersByCategory
+   - Document.SaveAs
+   - Element.Name+
+   - FamilyParameter.Properties
+   - Surface.FilterByOrientation
+   - Vector.IntersectWithPlane
 ### Deprecation:
 - The following nodes were removed:
    - ...
@@ -30,6 +38,7 @@
    - Element.SlabShapeHasBeenModified
    - Element.SubComponents
    - Element.SuperComponent
+- Backported all compatibility changes 
 
 ### Code breaking changes:
 - Assembly.FromElements now either accepts a single name with a flat list of elements or a list of names with a nested list of elements
