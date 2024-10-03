@@ -10,6 +10,10 @@ Over time, some of the functionality developed for the Clockwork package has bec
 ## Future candidates for deprecation
 See [deprecation schedule](https://github.com/andydandy74/ClockworkForDynamo/wiki/Deprecation-candidates#deprecation-schedule)
 
+## Clockwork for Dynamo 3.x
+The following nodes were at some point deprecated in Clockwork for Dynamo 3.x or not migrated from the previous package version at all:
+- ...
+
 ## Clockwork for Dynamo 2.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or not migrated from the previous package version at all:
 - **Dimension.SetType**: Use Clockwork's ```Element.SetType``` (formerly ```FamilyInstance.SetType```) instead.
