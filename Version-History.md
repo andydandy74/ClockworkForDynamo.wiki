@@ -6,7 +6,7 @@
 - All nodes checked against Revit 2025.1 / Dynamo 3.0
    - AlmostZero: Replaced an obsolete Formula node
    - Booleans.CountBlocks: Replaced an obsolete Formula node
-### Revit version compatibility:
+### Deprecation:
 - The following nodes were removed:
    - ...
 - See https://github.com/andydandy74/ClockworkForDynamo/wiki/Deprecated-Nodes-&-Packages#clockwork-for-dynamo-3x for more information.
