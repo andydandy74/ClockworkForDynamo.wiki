@@ -6,14 +6,11 @@
 - All nodes checked against Revit 2025.2 / Dynamo 3.2 and made changes to the following nodes:
    - AlmostZero
    - Booleans.CountBlocks
-   - Buckyball.ByOriginAndRadius
    - Document.ProjectParameters
    - Document.ProjectParametersByCategory
    - Document.SaveAs
    - Element.Name+
    - FamilyParameter.Properties
-   - Surface.FilterByOrientation
-   - Vector.IntersectWithPlane
 ### Deprecation:
 - The following nodes were removed:
    - ...
