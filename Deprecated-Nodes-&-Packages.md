@@ -12,7 +12,12 @@ See [deprecation schedule](https://github.com/andydandy74/ClockworkForDynamo/wik
 
 ## Clockwork for Dynamo 3.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 3.x or not migrated from the previous package version at all:
-- ...
+- **Booleans.AnyFalse**: Use built-in node ```List.AnyFalse``` instead.
+- **Booleans.AnyTrue**: Use built-in node ```List.AnyTrue``` instead.
+- **Sheet.Schedules**: Use built-in node ```Sheet.Schedules``` instead.
+- **View.Direction**: Use built-in node ```View.ViewDirection``` instead.
+- **View.Scale**: Use built-in node ```View.Scale``` instead.
+- **View.TemporarilyIsolateElement**: Use built-in node ```View.IsolateElementsTemporary``` instead.
 
 ## Clockwork for Dynamo 2.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or not migrated from the previous package version at all:
