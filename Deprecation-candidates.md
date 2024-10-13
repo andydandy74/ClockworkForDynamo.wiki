@@ -3,14 +3,8 @@
 ## Deprecation schedule
 Category | Clockwork node | OOTB node | When to switch to OOTB node | Deprecation scheduled for
 -- | -- | -- | -- | --
-List.Inspect | Booleans.AnyFalse | AnyFalse | Revit 2022 | 2024
-List.Inspect | Booleans.AnyTrue | AnyTrue | Revit 2022 | 2024
-Revit.Views | Sheet.Schedules | Sheet.Schedules | Revit 2022 | 2024
 Revit.Views | View.CategoryIsVisible | View.IsCategoryHidden & Not | Revit 2023 | 2025
-Revit.Views | View.Direction | View.Direction | Revit 2022 | 2024
-Revit.Views | View.Scale | View.Scale | Revit 2022 | 2024
 Revit.Views | View. TemporarilyIsolateCategory | View. IsolateCategoriesTemporary | Revit 2022 | 2024
-Revit.Views | View. TemporarilyIsolateElement | View. IsolateElementsTemporary | Revit 2022 | 2024
 Script.ControlFlow | ScopeIf+ | ScopeIf / If | Revit 2022 | 2024
 
 ## Deprecation candidates
