@@ -4,7 +4,6 @@
 Category | Clockwork node | OOTB node | When to switch to OOTB node | Deprecation scheduled for
 -- | -- | -- | -- | --
 Revit.Views | View.CategoryIsVisible | View.IsCategoryHidden & Not | Revit 2023 | 2025
-Revit.Views | View. TemporarilyIsolateCategory | View. IsolateCategoriesTemporary | Revit 2022 | 2024
 
 ## Deprecation candidates
 Category | Clockwork Node | OOTB Node | Difference between implementations / Related issue
