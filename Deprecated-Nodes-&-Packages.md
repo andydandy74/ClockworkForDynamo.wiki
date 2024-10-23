@@ -19,6 +19,7 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 3.x or
 - **View.Direction**: Use built-in node ```View.ViewDirection``` instead.
 - **View.Scale**: Use built-in node ```View.Scale``` instead.
 - **View.TemporarilyIsolateElement**: Use built-in node ```View.IsolateElementsTemporary``` instead.
+- **View.TemporarilyIsolateCategory**: Use built-in node ```View.IsolateCategoriesTemporary``` instead.
 
 ## Clockwork for Dynamo 2.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or not migrated from the previous package version at all:
