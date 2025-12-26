@@ -1,3 +1,5 @@
+- [Clockwork for Dynamo 4.x](#clockwork-for-dynamo-4x)
+- [Clockwork for Dynamo 3.x](#clockwork-for-dynamo-3x)
 - [Clockwork for Dynamo 2.x](#clockwork-for-dynamo-2x)
 - [Clockwork for Dynamo 1.x](#clockwork-for-dynamo-1x)
 - [Clockwork for Dynamo 0.9.x](#clockwork-for-dynamo-09x)
@@ -9,6 +11,9 @@ Over time, some of the functionality developed for the Clockwork package has bec
 
 ## Future candidates for deprecation
 See [deprecation schedule](https://github.com/andydandy74/ClockworkForDynamo/wiki/Deprecation-candidates#deprecation-schedule)
+
+## Clockwork for Dynamo 4.x
+...
 
 ## Clockwork for Dynamo 3.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 3.x or not migrated from the previous package version at all:
