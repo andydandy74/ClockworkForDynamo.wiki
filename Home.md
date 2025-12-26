@@ -1,5 +1,3 @@
-Welcome to the Clockwork For Dynamo wiki!
-
 # Version history
 - [4.x](https://github.com/andydandy74/ClockworkForDynamo/wiki/4.x-Version-History)
 - [3.x](https://github.com/andydandy74/ClockworkForDynamo/wiki/3.x-Version-History)
