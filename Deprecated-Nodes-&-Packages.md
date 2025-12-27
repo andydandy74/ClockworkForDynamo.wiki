@@ -16,59 +16,90 @@ See [deprecation schedule](https://github.com/andydandy74/ClockworkForDynamo/wik
 ...
 
 ## Clockwork for Dynamo 3.x
-See https://github.com/andydandy74/ClockworkForDynamo/wiki/3.x-Deprecated-Nodes
+The following nodes were at some point deprecated in Clockwork for Dynamo 3.x or not migrated from the previous package version at all:
+Node | Replacement
+-- | --
+Booleans.AnyFalse | Use built-in node ```List.AnyFalse``` instead
+Booleans.AnyTrue | Use built-in node ```List.AnyTrue``` instead
+ScopeIf+ | Use built-in nodes ```ScopeIf``` (only inside custom nodes) or (refactored) ```If``` instead
+Sheet.Schedules | Use built-in node ```Sheet.Schedules``` instead
+View.Direction | Use built-in node ```View.ViewDirection``` instead
+View.Scale | Use built-in node ```View.Scale``` instead
+View.TemporarilyIsolateCategory | Use built-in node ```View.IsolateCategoriesTemporary``` instead
+View.TemporarilyIsolateElement | Use built-in node ```View.IsolateElementsTemporary``` instead
 
 ## Clockwork for Dynamo 2.x
-See https://github.com/andydandy74/ClockworkForDynamo/wiki/2.x-Deprecated-Nodes
+The following nodes were at some point deprecated in Clockwork for Dynamo 2.x or not migrated from the previous package version at all:
+| Node | Replacement |
+|--|--|
+| Dimension.SetType | Use Clockwork's ```Element.SetType``` (formerly ```FamilyInstance.SetType```) instead |
+| Directory.Contents+ | Use built-in node ```FileSystem.GetDirectoryContents``` instead |
+| ~~Element.IsOfCategory~~ | ~~Use Clockwork's ```Element.Category+``` or built-in node ```Element.GetCategory``` with built-in node ```List.Equals``` instead~~ <br>(re-added in 2.3.0) |
+| FamilyType.FamilyName | Use built-in node ```ElementType.FamilyName``` instead |
+| Floor.ResetSlabShape | Use Clockwork's ```Element.ResetSlabShape``` (formerly ```Roof.ResetSlabShape```) instead |
+| Floor.SlabShapeByPoints | Use Clockwork's ```Element.SlabShapeByPoints``` (formerly ```Roof.SlabShapeByPoints```) instead |
+| Floor.SlabShapeHasBeenModified | Use Clockwork's ```Element.SlabShapeHasBeenModified``` (formerly ```Roof.SlabShapeHasBeenModified```) instead |
+| Group.Members | Use built-in node ```Group.GetMembers``` instead |
+| Material.Properties | Use built-in nodes ```Material.Color```, ```Material.MaterialClass```, ```Material.Shininess```, ```Material.Smoothness``` & ```Material.Transparency``` instead |
+| RoomTag.SetType | Use Clockwork's ```Element.SetType``` (formerly ```FamilyInstance.SetType```) instead |
+| TextElement.Text | Use built-in nodes ```ModelText.Text``` and ```TextNote.Text``` respectively instead |
+| Topography.IsSubregion | Use Clockwork's ```Element.SuperComponent``` and compare result against ```null``` |
+| VersionNumber.ToInteger | Use new Clockwork node ```VersionNumber.Compare``` instead |
+| WallType.Kind | Use built-in node ```WallType.Kind``` instead |
 
 ## Clockwork for Dynamo 1.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 1.x or not migrated from the previous package version at all:
-- **BoundingBox.ByElement**: Use built-in node ```Element.BoundingBox``` instead. If you need a Revit BoundingBox convert with Clockwork's ```RevitBoundingBox.FromDynamoBoundingBox```.
-- **CurtainSystem.ByFace**: Use built-in node ```CurtainSystem.ByFace``` instead.
-- **DetailLevel.Coarse**, **DetailLevel.Fine** & **DetailLevel.Medium**: Use built-in node ```Detail Level``` instead.
-- **DimensionType.Style**: Use built-in node ```DimensionType.StyleType``` instead.
-- **Document.LinksAndImports**: Use built-in nodes ```Element Types``` (set to ```ImportInstance```) and ```All Elements of Type``` as well as Clockwork's ```ImportInstance.IsLinked``` instead.
-- **Element.ParameterIsReadOnly**: Use built-in nodes ```Parameter.ParameterByName``` and ```Parameter.IsReadOnly``` instead.
-- **Elements.GroupByHost**: Use Clockwork's ```Element.Host+```and built-in node ```List.GroupByKey``` instead.
-- **GlobalParameter.GetValue**: Use built-in node ```GlobalParameter.Value``` instead.
-- **List.RepeatItemsByLengths**: Use built-in node ```List.OfRepeatedItem``` instead with both inputs set to ```@L1```.
-- **List.SublistLengths**: Use built-in node ```List.Count``` with input set to ```@L2```.
-- **List.SublistsContain**: Use built-in node ```List.ContainsItem``` with "list" input set to ```@L2```.
-- **RevisionCloud.FromCurves**: Use built-in node ```RevisionCloud.ByCurve``` instead.
-- **Room.IsPointInside**: Use built-in node ```Room.IsInsideRoom``` instead.
-- **Room.IsUnbounded**: Use new Clockwork node ```Room.State``` instead and check if return value equals "Not enclosed".
-- **TextAlignFlags.Bottom**, **TextAlignFlags.Center**, **TextAlignFlags.Left**, **TextAlignFlags.Middle**, **TextAlignFlags.Right** & **TextAlignFlags.Top**: Use built-in nodes ```Select Horizontal Text Alignment``` && ```Select Vertical Text Alignment```instead.
-- ~~**TextElement.Text**: Use built-in node ```TextNote.Text``` instead.~~ (re-added in 1.32.0)
-- **TextNote.ByStringAndPosition**: Use built-in node ```TextNote.ByLocation``` instead.
-- **UV.IsInsidePolygon**: Use built-in node ```Polygon.ContainmentTest``` instead.
-- **Wall.ByFace**: Use built-in node ```Wall.ByFace``` instead.
-- **WallLocationLine.CoreCenterline**, **WallLocationLine.CoreExterior**, **WallLocationLine.CoreInterior**, **WallLocationLine.FinishFaceExterior**, **WallLocationLine.FinishFaceInterior** & **WallLocationLine.WallCenterline**: Use built-in node ```Wall Location``` instead.
+| Node | Replacement |
+|--|--|
+| BoundingBox.ByElement | Use built-in node ```Element.BoundingBox``` instead. <br>If you need a Revit BoundingBox convert with Clockwork's ```RevitBoundingBox.FromDynamoBoundingBox``` |
+| CurtainSystem.ByFace | Use built-in node ```CurtainSystem.ByFace``` instead |
+| DetailLevel.Coarse, DetailLevel.Fine & DetailLevel.Medium | Use built-in node ```Detail Level``` instead |
+| DimensionType.Style | Use built-in node ```DimensionType.StyleType``` instead |
+| Document.LinksAndImports | Use built-in nodes ```Element Types``` (set to ```ImportInstance```) and ```All Elements of Type``` as well as Clockwork's ```ImportInstance.IsLinked``` instead |
+| Element.ParameterIsReadOnly | Use built-in nodes ```Parameter.ParameterByName``` and ```Parameter.IsReadOnly``` instead |
+| Elements.GroupByHost | Use Clockwork's ```Element.Host+```and built-in node ```List.GroupByKey``` instead |
+| GlobalParameter.GetValue | Use built-in node ```GlobalParameter.Value``` instead |
+| List.RepeatItemsByLengths | Use built-in node ```List.OfRepeatedItem``` instead with both inputs set to ```@L1``` |
+| List.SublistLengths | Use built-in node ```List.Count``` with input set to ```@L2``` |
+| List.SublistsContain | Use built-in node ```List.ContainsItem``` with "list" input set to ```@L2``` |
+| RevisionCloud.FromCurves | Use built-in node ```RevisionCloud.ByCurve``` instead |
+| Room.IsPointInside | Use built-in node ```Room.IsInsideRoom``` instead |
+| Room.IsUnbounded | Use new Clockwork node ```Room.State``` instead and check if return value equals "Not enclosed" |
+| TextAlignFlags.Bottom, TextAlignFlags.Center, TextAlignFlags.Left, TextAlignFlags.Middle, TextAlignFlags.Right & TextAlignFlags.Top | Use built-in nodes ```Select Horizontal Text Alignment``` && ```Select Vertical Text Alignment```instead |
+| ~~TextElement.Text~~ | ~~Use built-in node ```TextNote.Text``` instead~~ <br>(re-added in 1.32.0) |
+| TextNote.ByStringAndPosition | Use built-in node ```TextNote.ByLocation``` instead |
+| UV.IsInsidePolygon | Use built-in node ```Polygon.ContainmentTest``` instead |
+| Wall.ByFace | Use built-in node ```Wall.ByFace``` instead |
+| WallLocationLine.CoreCenterline, WallLocationLine.CoreExterior, WallLocationLine.CoreInterior, WallLocationLine.FinishFaceExterior, WallLocationLine.FinishFaceInterior & WallLocationLine.WallCenterline | Use built-in node ```Wall Location``` instead |
 
 ## Clockwork for Dynamo 0.9.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.9.x or not migrated from the previous package version at all:
-- **Document.Path**: Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead.
-- ~~**List.ChopByLengths**: Use built-in node ```List.Chop``` instead.~~ (re-added in 1.0.3)
-- **SolarAnalysisType.Average**, **SolarAnalysisType.Cumulative** & **SolarAnalysisType.Peak**: Not needed anymore due to changes in package ```Solar Analysis for Dynamo```
+| Node | Replacement |
+|------|-------------|
+| Document.Path | Use built-in nodes ```Document.Current```, ```Document.FilePath``` and ```FilePath.DirectoryName``` instead |
+| ~~List.ChopByLengths~~ | ~~Use built-in node ```List.Chop``` instead~~ <br>(re-added in 1.0.3) |
+| SolarAnalysisType.Average, SolarAnalysisType.Cumulative & SolarAnalysisType.Peak | Not needed anymore due to changes in package ```Solar Analysis for Dynamo``` |
 
 ## Clockwork for Dynamo 0.8.2
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.8.2 or not migrated from the previous package version at all:
-- **Buckyball.Coordinates**, **Buckyball.Struts** & **Buckyball.Surfaces**: These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed.
-- **Document.DimensionTypes**: Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead
-- **DoorOrWindow.ExitsToOneRoomOnly**: Functionality is now more or less integrated into Clockwork's ```Door.Rooms```
- and ```Window.Rooms``` nodes (```roomCount``` output)
-- **Element.Type (LinkedFile)**: Use Clockwork's ```Element.Type``` instead
-- **HostedObject.FacingOrientation**: Use built-in node ```FamilyInstance.FacingOrientation``` instead.
-- **Roof.CreationMethodIsByExtrusion**, **Roof.CreationMethodIsByFace**, **Roof.CreationMethodIsByFootprint** & **Roof.CreationMethodIsInPlace**: Use Clockwork's ```Roof.CreationMethod``` and string comparison instead
-- **Roof.KindIsBasic** & **Roof.KindIsGlazed**: Use Clockwork's ```Roof.Kind``` and string comparison instead
-- **StructuralFoundation.KindIsIsolated**, **StructuralFoundation.KindIsSlab** & **StructuralFoundation.KindIsWallFooting**: Use Clockwork's ```StructuralFoundation.Kind``` and string comparison instead
-- **Surface.Vertices**: Use built-in nodes ```Face.Vertices``` and ```Vertex.PointGeometry``` instead
-- **UnitType.FromDynamoUnitType**: Functionality is now integrated into Clockwork's ```UnitType.DisplayUnitType```
-- **Centimeters.ToFeet**, **CubicFeet.ToCubicMeters**, **CubicMeters.ToCubicFeet**, **Feet.ToCentimeters**, **Feet.ToMeters**, **Feet.ToMillimeters**, **Meters.ToFeet**, **Millimeters.ToFeet**, **SquareFeet.ToSquareMeters** & **SquareMeters.ToSquareFeet**: Use built-in node ```Convert Between Units``` instead
-- **View.DetailLevelIsCoarse**, **View.DetailLevelIsFine** & **View.DetailLevelIsMedium**: Use Clockwork's ```View.DetailLevel``` and string comparison instead
-- **View.TypeIs3D**, **View.TypeIsAreaPlan**, **View.TypeIsCeilingPlan**, **View.TypeIsDetail**, **View.TypeIsDraftingView**, **View.TypeIsElevation**, **View.TypeIsFloorPlan**, **View.TypeIsLegend**, **View.TypeIsRendering**, **View.TypeIsSchedule**, **View.TypeIsSection** & **View.TypeIsWalkthrough**: Use Clockwork's ```View.Type``` and string comparison instead
-- **Wall.CreationMethodIsByFace**, **Wall.CreationMethodIsInPlace** & **Wall.CreationMethodIsStandard**: Use Clockwork's ```Wall.CreationMethod``` and string comparison instead
-- **WallType.FunctionIsCoreShaft**, **WallType.FunctionIsExterior**, **WallType.FunctionIsFoundation**, **WallType.FunctionIsInterior**, **WallType.FunctionIsRetaining** & **WallType.FunctionIsSoffit**: Use Clockwork's ```WallType.Function``` and string comparison instead
-- **WallType.KindIsBasicWall**, **WallType.KindIsCurtainWall** & **WallType.KindIsStackedWall**: Use Clockwork's ```WallType.Kind``` and string comparison instead
+| Node | Replacement |
+|------|-------------|
+| Buckyball.Coordinates, Buckyball.Struts & Buckyball.Surfaces | These nodes have been integrated into Clockwork's ```Buckyball.ByOriginAndRadius``` and are no longer needed |
+| Document.DimensionTypes | Use built-in nodes ```Element Types``` (set to ```DimensionTypes```) and ```All Elements of Type``` instead |
+| DoorOrWindow.ExitsToOneRoomOnly | Functionality is now more or less integrated into Clockwork's ```Door.Rooms``` and ```Window.Rooms``` nodes (```roomCount``` output) |
+| Element.Type (LinkedFile) | Use Clockwork's ```Element.Type``` instead |
+| HostedObject.FacingOrientation | Use built-in node ```FamilyInstance.FacingOrientation``` instead |
+| Roof.CreationMethodIsByExtrusion, Roof.CreationMethodIsByFace, Roof.CreationMethodIsByFootprint & Roof.CreationMethodIsInPlace | Use Clockwork's ```Roof.CreationMethod``` and string comparison instead |
+| Roof.KindIsBasic & Roof.KindIsGlazed | Use Clockwork's ```Roof.Kind``` and string comparison instead |
+| StructuralFoundation.KindIsIsolated, StructuralFoundation.KindIsSlab & StructuralFoundation.KindIsWallFooting | Use Clockwork's ```StructuralFoundation.Kind``` and string comparison instead |
+| Surface.Vertices | Use built-in nodes ```Face.Vertices``` and ```Vertex.PointGeometry``` instead |
+| UnitType.FromDynamoUnitType | Functionality is now integrated into Clockwork's ```UnitType.DisplayUnitType``` |
+| Centimeters.ToFeet, CubicFeet.ToCubicMeters, CubicMeters.ToCubicFeet, Feet.ToCentimeters, Feet.ToMeters, Feet.ToMillimeters, Meters.ToFeet, Millimeters.ToFeet, SquareFeet.ToSquareMeters & SquareMeters.ToSquareFeet | Use built-in node ```Convert Between Units``` instead |
+| View.DetailLevelIsCoarse, View.DetailLevelIsFine & View.DetailLevelIsMedium | Use Clockwork's ```View.DetailLevel``` and string comparison instead |
+| View.TypeIs3D, View.TypeIsAreaPlan, View.TypeIsCeilingPlan, View.TypeIsDetail, View.TypeIsDraftingView, View.TypeIsElevation, View.TypeIsFloorPlan, View.TypeIsLegend, View.TypeIsRendering, View.TypeIsSchedule, View.TypeIsSection & View.TypeIsWalkthrough | Use Clockwork's ```View.Type``` and string comparison instead |
+| Wall.CreationMethodIsByFace, Wall.CreationMethodIsInPlace & Wall.CreationMethodIsStandard | Use Clockwork's ```Wall.CreationMethod``` and string comparison instead |
+| WallType.FunctionIsCoreShaft, WallType.FunctionIsExterior, WallType.FunctionIsFoundation, WallType.FunctionIsInterior, WallType.FunctionIsRetaining & WallType.FunctionIsSoffit | Use Clockwork's ```WallType.Function``` and string comparison instead |
+| WallType.KindIsBasicWall, WallType.KindIsCurtainWall & WallType.KindIsStackedWall | Use Clockwork's ```WallType.Kind``` and string comparison instead |
 
 ## Clockwork for Dynamo 0.7.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x or not migrated from the previous package version at all:
