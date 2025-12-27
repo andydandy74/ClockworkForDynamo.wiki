@@ -103,92 +103,63 @@ The following nodes were at some point deprecated in Clockwork for Dynamo 0.8.2 
 
 ## Clockwork for Dynamo 0.7.x
 The following nodes were at some point deprecated in Clockwork for Dynamo 0.7.x or not migrated from the previous package version at all:
-- **Accumulate List**: Use ```LunchBox Mass Addition``` in package ```LunchBox``` instead
-- **All Placed Loadable Family Types of Category**: Use Clockwork's ```All Placed Family Types of Category``` instead
-- **Angle Between Vectors**: Use ```LunchBox Vector Angle``` in package ```LunchBox``` instead
-- **Combine List With Nested List** & **Combine Two Nested Lists**: Use built-in node ```List.Combine``` instead
-- **Count True And False**: Use built-in nodes ```CountTrue``` & ```CountFalse``` instead
-- **CurtainSystem.Type**, **Dimension.Type**, **Floor.Type**, **Roof.Type**, **StructuralFoundation.FootingType** & **Wall.Type** (aka Get Curtain System Type, Get Dimension Type, Get Floor Type, Get Roof Type, Get Footing Type & Get Wall Type in 0.6.3): Use Clockwork's ```Element.Type``` instead
-- **Curve Array**: Curve arrays now need to be created inside the python nodes that will use them, so a separate node is useless
-- **Degrees To Radians**: Use built-in node ```Math.DegreesToRadians``` instead
-- **Directory.FromFilePath** (aka Get Directory From File Path in 0.6.3): Use built-in node ```Directory.FromPath``` instead
-- **Dispatch**: Use built-in node ```List.FilterByBoolMask``` instead
-- **Elements.RemoveDuplicates** (aka Duplicate Revit Elements From List in 0.6.3): Use built-in node ``` List.UniqueItems``` instead
-- **False For All (Booleans)**: Use built-in node ```AllFalse``` instead
-- **Filter List By Category**: Use Clockwork's ```Element.IsOfCategory``` in conjunction with the built-in node ```List.FilterByBoolMask``` instead
-- **Filter List By Regular Expression Matches**: Use Clockwork's ```String.MatchRegularExpression``` in conjunction with the built-in node ```List.Filter``` instead
-- **Filter Roofs By Creation Method**: This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```: 
-    - ```Roof.CreationMethod```
-    - ```Roof.CreationMethodIsByExtrusion```
-    - ```Roof.CreationMethodIsByFace```
-    - ```Roof.CreationMethodIsByFootprint```
-    - ```Roof.CreationMethodIsInPlace```
-- **Filter Roofs By Kind**: This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:  
-    - ```Roof.Kind```
-    - ```Roof.KindIsBasic```
-    - ```Roof.KindIsGlazed```
-- **Filter Structural Foundations By Kind**: This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:  
-    - ```StructuralFoundation.Kind```
-    - ```StructuralFoundation.KindIsIsolated```
-    - ```StructuralFoundation.KindIsSlab```
-    - ```StructuralFoundation.KindIsWallFooting```
-- **Filter Views By Detail Level**: This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```: 
-    - ```View.DetailLevel```
-    - ```View.DetailLevelIsCoarse```
-    - ```View.DetailLevelIsFine```
-    - ```View.DetailLevelIsMedium```
-- **Filter Walls By Creation Method**: This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```: 
-    - ```Wall.CreationMethod```
-    - ```Wall.CreationMethodIsByFace```
-    - ```Wall.CreationMethodIsInPlace```
-    - ```Wall.CreationMethodIsStandard```
-- **Filter Wall Types By Function**: This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```: 
-    - ```WallType.Function```
-    - ```WallType.FunctionIsCoreShaft```
-    - ```WallType.FunctionIsExterior```
-    - ```WallType.FunctionIsFoundation```
-    - ```WallType.FunctionIsInterior```
-    - ```WallType.FunctionIsRetaining```
-    - ```WallType.FunctionIsSoffit```
-- **Filter Wall Types By Kind**: This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```: 
-    - ```WallType.Kind```
-    - ```WallType.KindIsBasicWall```
-    - ```WallType.KindIsCurtainWall```
-    - ```WallType.KindIsStackedWall```
-- **Get Faces From Solid**: Use built-in node ```Geometry.Explode``` instead
-- **Get Family From Family Type**: Use built-in node ```FamilySymbol.Family``` instead
-- **Get Family Instances By Category**: Use built-in node ```All Elements Of Category``` instead
-- **Get Family Instances By Category And Name**: Use built-in node ```All Elements Of Category``` and Clockwork's ```All Elements of Name``` instead
-- **Get Family Symbols From Family**: Use built-in node ```Family.Symbols``` instead
-- **Get Family Type**: Use built-in node ```FamilyInstance.Symbol``` instead
-- **Get First Four Indices**: Use code block instead (```mylist[0..3]```)
-- **Get First Three Indices**: Use code block instead (```mylist[0..2]```)
-- **Get Highest And Lowest From List**: Use built-in nodes ```List.MaximumItem``` & ```List.MinimumItem``` instead
-- **Get Phase By Name**: Use Clockwork's ```All Elements Of Name``` in conjunction with Clockwork's ```Document.Phases``` instead
-- **If Empty Replace With New Value**: ```<Empty>``` items do not appear anymore in 0.7.x
-- **If X Equal**, **If X Greater Than**, **If X Greater Than Or Equal**, **If X Less Than** & **If X Less Than Or Equal**: Use Formula node (```if(condition,val_if_true,val_if_false)```) or code block (```condition ? val_if_true : val_if_false```) instead
-- **Is Empty**: ```<Empty>``` items do not appear anymore in 0.7.x
-- **LibG Vector Components**: Use built-in nodes ```Vector.X```, ```Vector.Y``` & ```Vector.Z``` instead
-- **List.BinaryToDecimal** - Use Clockwork's ```String.BinaryToDecimal``` instead
-- **Mesh From Face**: This was a Revit-specific method. Meshes now use ASM geometry so this node no longer serves a purpose.
-- **Plane By Reference Or Sketch Plane**: Use built-in nodes ```ReferencePlane.Plane``` & ```SketchPlane.Plane``` instead
-- **Plane Properties**: Use built-in nodes ```Plane.Normal```, ```Plane.Origin```, ```Plane.Xaxis``` & ```Plane.Yaxis``` instead
-- **Radians To Degrees**: Use built-in node ```Math.RadiansToDegrees``` instead
-- **Recursive Boolean Difference**: Use built-in node ```Solid.DifferenceAll``` instead
-- **Remove Duplicates From List**: Use built-in node ```List.UniqueItems``` instead
-- **Remove Duplicate Uvs Or XYZ From List**: Use built-in nodes ```Point.PruneDuplicates``` & ```List.UniqueItems``` instead
-- **Replace Substring**: Use built-in node ```String.Replace``` instead
-- **Select Subcategory By Name**: Use Clockwork's ```All Elements Of Name``` in conjunction with Clockwork's ```Category.Subcategories``` instead
-- **SolarRadiationCSV.Parse** (aka Parse Solar Radiation CSV in 0.6.3): This node was used for processing CSV files generated by the Solar Radiation Analysis tool in Autodesk Vasari. This functionality is now available in package ```Solar Analysis for Dynamo```.
-- **Topo To Mesh**: Use built-in node ```Topo.Mesh``` instead
-- **Transform Curve Loop**: This was a Revit-specific method that is no longer needed.
-- **Triangles From Mesh**: This node was replaced by ```Mesh.FaceVertices```
-- **True For All (Booleans)**: Use built-in node ```AllTrue``` instead
-- **UV Components**: Use built-in nodes ```UV.U``` & ```UV.V``` instead
-- **UV Or XYZ Is In List**: Use built-in node ```List.ContainsItem``` instead
-- **Vectors Are Parallel**: Use built-in node ```Vector.IsParallel``` instead
-- **XYZs Almost Equal**: Use built-in node ```Geometry.IsAlmostEqualTo``` instead
-- **XYZs From MeshTriangle**: This node was replaced by ```Mesh.FaceVertices```
+| Node | Replacement |
+|------|-------------|
+| Accumulate List | Use ```LunchBox Mass Addition``` in package ```LunchBox``` instead |
+| All Placed Loadable Family Types of Category | Use Clockwork's ```All Placed Family Types of Category``` instead |
+| Angle Between Vectors | Use ```LunchBox Vector Angle``` in package ```LunchBox``` instead |
+| Combine List With Nested List & Combine Two Nested Lists | Use built-in node ```List.Combine``` instead |
+| Count True And False | Use built-in nodes ```CountTrue``` & ```CountFalse``` instead |
+| CurtainSystem.Type, Dimension.Type, Floor.Type, Roof.Type, StructuralFoundation.FootingType & Wall.Type <br>(aka Get Curtain System Type, Get Dimension Type, Get Floor Type, Get Roof Type, Get Footing Type & Get Wall Type in 0.6.3) | Use Clockwork's ```Element.Type``` instead |
+| Curve Array | Curve arrays now need to be created inside the python nodes that will use them, so a separate node is useless |
+| Degrees To Radians | Use built-in node ```Math.DegreesToRadians``` instead |
+| Directory.FromFilePath <br>(aka Get Directory From File Path in 0.6.3) | Use built-in node ```Directory.FromPath``` instead |
+| Dispatch | Use built-in node ```List.FilterByBoolMask``` instead |
+| Elements.RemoveDuplicates <br>(aka Duplicate Revit Elements From List in 0.6.3) | Use built-in node ```List.UniqueItems``` instead |
+| False For All (Booleans) | Use built-in node ```AllFalse``` instead |
+| Filter List By Category | Use Clockwork's ```Element.IsOfCategory``` in conjunction with the built-in node ```List.FilterByBoolMask``` instead |
+| Filter List By Regular Expression Matches | Use Clockwork's ```String.MatchRegularExpression``` in conjunction with the built-in node ```List.Filter``` instead |
+| Filter Roofs By Creation Method | This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:<br> ```Roof.CreationMethod```, ```Roof.CreationMethodIsByExtrusion```, ```Roof.CreationMethodIsByFace```, ```Roof.CreationMethodIsByFootprint```, ```Roof.CreationMethodIsInPlace``` |
+| Filter Roofs By Kind | This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:<br> ```Roof.Kind```, ```Roof.KindIsBasic```, ```Roof.KindIsGlazed``` |
+| Filter Structural Foundations By Kind | This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:<br> ```StructuralFoundation.Kind```, ```StructuralFoundation.KindIsIsolated```, ```StructuralFoundation.KindIsSlab```, ```StructuralFoundation.KindIsWallFooting``` |
+| Filter Views By Detail Level | This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:<br> ```View.DetailLevel```, ```View.DetailLevelIsCoarse```, ```View.DetailLevelIsFine```, ```View.DetailLevelIsMedium``` |
+| Filter Walls By Creation Method | This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:<br> ```Wall.CreationMethod```, ```Wall.CreationMethodIsByFace```, ```Wall.CreationMethodIsInPlace```, ```Wall.CreationMethodIsStandard``` |
+| Filter Wall Types By Function | This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:<br> ```WallType.Function```, ```WallType.FunctionIsCoreShaft```, ```WallType.FunctionIsExterior```, ```WallType.FunctionIsFoundation```, ```WallType.FunctionIsInterior```, ```WallType.FunctionIsRetaining```, ```WallType.FunctionIsSoffit``` |
+| Filter Wall Types By Kind | This node was split up into several nodes that can be used in conjunction with the built-in node ```List.Filter```:<br> ```WallType.Kind```, ```WallType.KindIsBasicWall```, ```WallType.KindIsCurtainWall```, ```WallType.KindIsStackedWall``` |
+| Get Faces From Solid | Use built-in node ```Geometry.Explode``` instead |
+| Get Family From Family Type | Use built-in node ```FamilySymbol.Family``` instead |
+| Get Family Instances By Category | Use built-in node ```All Elements Of Category``` instead |
+| Get Family Instances By Category And Name | Use built-in node ```All Elements Of Category``` and Clockwork's ```All Elements of Name``` instead |
+| Get Family Symbols From Family | Use built-in node ```Family.Symbols``` instead |
+| Get Family Type | Use built-in node ```FamilyInstance.Symbol``` instead |
+| Get First Four Indices | Use code block instead (```mylist[0..3]```) |
+| Get First Three Indices | Use code block instead (```mylist[0..2]```) |
+| Get Highest And Lowest From List | Use built-in nodes ```List.MaximumItem``` & ```List.MinimumItem``` instead |
+| Get Phase By Name | Use Clockwork's ```All Elements Of Name``` in conjunction with Clockwork's ```Document.Phases``` instead |
+| If Empty Replace With New Value | ```<Empty>``` items do not appear anymore in 0.7.x |
+| If X Equal, If X Greater Than, If X Greater Than Or Equal, If X Less Than & If X Less Than Or Equal | Use Formula node (```if(condition,val_if_true,val_if_false)```) or code block (```condition ? val_if_true : val_if_false```) instead |
+| Is Empty | ```<Empty>``` items do not appear anymore in 0.7.x |
+| LibG Vector Components | Use built-in nodes ```Vector.X```, ```Vector.Y``` & ```Vector.Z``` instead |
+| List.BinaryToDecimal | Use Clockwork's ```String.BinaryToDecimal``` instead |
+| Mesh From Face | This was a Revit-specific method. Meshes now use ASM geometry so this node no longer serves a purpose |
+| Plane By Reference Or Sketch Plane | Use built-in nodes ```ReferencePlane.Plane``` & ```SketchPlane.Plane``` instead |
+| Plane Properties | Use built-in nodes ```Plane.Normal```, ```Plane.Origin```, ```Plane.Xaxis``` & ```Plane.Yaxis``` instead |
+| Radians To Degrees | Use built-in node ```Math.RadiansToDegrees``` instead |
+| Recursive Boolean Difference | Use built-in node ```Solid.DifferenceAll``` instead |
+| Remove Duplicates From List | Use built-in node ```List.UniqueItems``` instead |
+| Remove Duplicate Uvs Or XYZ From List | Use built-in nodes ```Point.PruneDuplicates``` & ```List.UniqueItems``` instead |
+| Replace Substring | Use built-in node ```String.Replace``` instead |
+| Select Subcategory By Name | Use Clockwork's ```All Elements Of Name``` in conjunction with Clockwork's ```Category.Subcategories``` instead |
+| SolarRadiationCSV.Parse <br>(aka Parse Solar Radiation CSV in 0.6.3) | This node was used for processing CSV files generated by the Solar Radiation Analysis tool in Autodesk Vasari. <br>This functionality is now available in package ```Solar Analysis for Dynamo``` |
+| Topo To Mesh | Use built-in node ```Topo.Mesh``` instead |
+| Transform Curve Loop | This was a Revit-specific method that is no longer needed |
+| Triangles From Mesh | This node was replaced by ```Mesh.FaceVertices``` |
+| True For All (Booleans) | Use built-in node ```AllTrue``` instead |
+| UV Components | Use built-in nodes ```UV.U``` & ```UV.V``` instead |
+| UV Or XYZ Is In List | Use built-in node ```List.ContainsItem``` instead |
+| Vectors Are Parallel | Use built-in node ```Vector.IsParallel``` instead |
+| XYZs Almost Equal | Use built-in node ```Geometry.IsAlmostEqualTo``` instead |
+| XYZs From MeshTriangle | This node was replaced by ```Mesh.FaceVertices``` |
 
 ## Pre-Clockwork Packages
 If you have installed Clockwork or are planning to do so, you should uninstall *all* of my previous 0.6.3 packages (that is if you had those installed at all, of course). As a rule of thumb, uninstall everything that is organized in the ```CAAD_RWTH``` category in the node browser. Here's a (hopefully) complete list of all deprecated 0.6.3 packages:
