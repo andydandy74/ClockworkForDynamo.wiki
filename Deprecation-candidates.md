@@ -11,6 +11,8 @@ Category | Clockwork Node | OOTB Node | Difference between implementations / Rel
 Geometry.Solids | Solid.ByUnion+ | Solid.ByUnion | OOTB returns null when failing to join all solids
 ImportExport | Data.ExportCSV+ | Data.ExportCSV | OOTB node doesn’t support custom delimiters
 ImportExport | Data.ImportCSV+ | Data.ImportCSV | OOTB node doesn’t support custom delimiters
+List.Generate | RandomList.AsElements | List.Shuffle | ToDo: Compare nodes
+List.Generate | RandomList.AsIntegers | Math.RandomList | ToDo: Compare nodes
 List.Modify | List.Chop+ | List.Chop | OOTB node processes all items in list, not just the specified amount.
 List.Modify | List.ReplaceItemAtIndex+ | List.ReplaceItemAtIndex | OOTB does not support replacing multiple indices
 Math.Functions | Rounding.Ceiling+ | Math.Ceiling | OOTB node can't define precision
