@@ -9,12 +9,13 @@ Revit.Views | View.CategoryIsVisible | View.IsCategoryHidden & Not | Revit 2023 
 Category | Clockwork Node | OOTB Node | Difference between implementations / Related issue
 -- | -- | -- | -- 
 Geometry.Solids | Solid.ByUnion+ | Solid.ByUnion | OOTB returns null when failing to join all solids
+Geometry.Tesselation.Paneling | Pattern.&lt;Various&gt; | PanelSurface.&lt;Various&gt; | **ToDo: Compare nodes**
 ImportExport | Data.ExportCSV+ | Data.ExportCSV | OOTB node doesn’t support custom delimiters
 ImportExport | Data.ImportCSV+ | Data.ImportCSV | OOTB node doesn’t support custom delimiters
-List.Generate | RandomList.AsElements | List.Shuffle | ToDo: Compare nodes
-List.Generate | RandomList.AsIntegers | Math.RandomList | ToDo: Compare nodes
+List.Generate | RandomList.AsElements | List.Shuffle | **ToDo: Compare nodes**
+List.Generate | RandomList.AsIntegers | Math.RandomList | **ToDo: Compare nodes**
 List.Modify | List.Chop+ | List.Chop | OOTB node processes all items in list, not just the specified amount.
-List.Modify | List.ReplaceItemAtIndex+ | List.ReplaceItemAtIndex | OOTB does not support replacing multiple indices
+List.Modify | List.ReplaceItemAtIndex+ | List.ReplaceItemAtIndices | **ToDo: Compare nodes**
 Math.Functions | Rounding.Ceiling+ | Math.Ceiling | OOTB node can't define precision
 Math.Functions | Rounding.Floor+ | Math.Floor | OOTB node can't define precision
 Math.Functions | Rounding.Round+ | Math.Round | OOTB node can define precision only by number of digits
